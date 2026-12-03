@@ -1,5 +1,5 @@
 // @ts-check
-// World settings, registered during init.
+// World and client settings, registered during init.
 
 import { SYSTEM_ID } from './constants.js';
 
@@ -32,4 +32,28 @@ export function registerSettings() {
     type: Boolean,
     default: false,
   });
+
+  game.settings.register(SYSTEM_ID, 'uiTheme', {
+    name: 'SYNTERRA.Settings.UiTheme.Name',
+    hint: 'SYNTERRA.Settings.UiTheme.Hint',
+    scope: 'client',
+    config: true,
+    type: String,
+    choices: {
+      synterra: 'SYNTERRA.Settings.UiTheme.synterra',
+      foundry: 'SYNTERRA.Settings.UiTheme.foundry',
+    },
+    default: 'synterra',
+    onChange: applyUiTheme,
+  });
+  applyUiTheme(game.settings.get(SYSTEM_ID, 'uiTheme'));
+}
+
+/**
+ * Turns the Synterra interface colors (medium blue with silver text) on or off for this browser.
+ *
+ * @param {string} theme - "synterra" or "foundry".
+ */
+export function applyUiTheme(theme) {
+  document.body.classList.toggle('synterra-ui', theme === 'synterra');
 }

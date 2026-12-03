@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.1 (2026-12-03)
+
+### Added
+
+- Synterra blue interface colors: Foundry's windows, sidebar, chat and controls in medium blue with silver text. On
+  by default; each player can switch back under Configure Settings → Synterra → Interface colors.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.2.0 (2026-12-03)
 
 First playable sheets and tests rolled to chat.

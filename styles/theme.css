@@ -1,0 +1,193 @@
+/*
+ * Synterra blue: a medium-blue interface with silver text.
+ * Active when <body> has the class "synterra-ui" (client setting "Interface colors").
+ * Foundry's own variables are overridden for both light and dark themes, then the main surfaces are painted directly
+ * so anything that doesn't read a variable still matches.
+ */
+
+body.synterra-ui {
+  --synterra-blue-900: #142a47;
+  --synterra-blue-800: #1b3a63;
+  --synterra-blue-700: #23497c;
+  --synterra-blue-600: #2c5a96;
+  --synterra-blue-500: #3a6fb3;
+  --synterra-blue-400: #5a8bc9;
+  --synterra-silver-100: #eef1f5;
+  --synterra-silver-200: #d9dee6;
+  --synterra-silver-300: #c0c7d1;
+  --synterra-silver-400: #9fa8b5;
+  --synterra-silver-500: #7f8a99;
+}
+
+body.synterra-ui,
+body.synterra-ui .theme-dark,
+body.synterra-ui .theme-light,
+body.synterra-ui.theme-dark,
+body.synterra-ui.theme-light {
+  color-scheme: dark;
+
+  /* Text */
+  --color-text-primary: var(--synterra-silver-200);
+  --color-text-secondary: var(--synterra-silver-300);
+  --color-text-emphatic: var(--synterra-silver-100);
+  --color-text-subtle: var(--synterra-silver-400);
+  --color-text-light-highlight: var(--synterra-silver-100);
+  --color-text-light-heading: var(--synterra-silver-100);
+  --color-text-light-primary: var(--synterra-silver-200);
+  --color-text-dark-primary: var(--synterra-silver-200);
+  --color-text-dark-secondary: var(--synterra-silver-300);
+  --color-text-dark-header: var(--synterra-silver-100);
+  --color-text-hyperlink: #b9d4f5;
+  --color-form-label: var(--synterra-silver-200);
+  --color-form-label-hover: var(--synterra-silver-100);
+  --color-form-hint: var(--synterra-silver-400);
+  --color-form-hint-hover: var(--synterra-silver-300);
+
+  /* Lines */
+  --color-border: var(--synterra-silver-500);
+  --color-border-light: var(--synterra-silver-400);
+  --color-border-dark: var(--synterra-blue-900);
+  --color-fieldset-border: var(--synterra-silver-500);
+  --color-tabs-border: var(--synterra-silver-500);
+  --color-underline-header: var(--synterra-silver-400);
+  --color-shadow-primary: var(--synterra-blue-400);
+  --color-shadow-highlight: var(--synterra-silver-300);
+
+  /* Surfaces */
+  --background: var(--synterra-blue-700);
+  --color-bg-primary: var(--synterra-blue-700);
+  --color-cool-3: var(--synterra-blue-600);
+  --color-cool-4: var(--synterra-blue-700);
+  --color-cool-5: var(--synterra-blue-800);
+  --color-cool-5-75: rgb(27 58 99 / 75%);
+  --color-cool-5-90: rgb(27 58 99 / 90%);
+  --sidebar-background: rgb(27 58 99 / 92%);
+  --control-bg-color: var(--synterra-blue-800);
+  --control-fg-color: var(--synterra-silver-200);
+  --control-border-color: var(--synterra-silver-500);
+  --control-hover-bg-color: var(--synterra-blue-600);
+  --control-active-bg-color: var(--synterra-blue-500);
+
+  /* Buttons and inputs */
+  --button-background-color: var(--synterra-blue-800);
+  --button-border-color: var(--synterra-silver-500);
+  --button-text-color: var(--synterra-silver-200);
+  --button-hover-background-color: var(--synterra-blue-500);
+  --button-hover-border-color: var(--synterra-silver-300);
+  --button-hover-text-color: var(--synterra-silver-100);
+  --input-background-color: rgb(14 30 52 / 55%);
+  --input-border-color: var(--synterra-silver-500);
+  --input-text-color: var(--synterra-silver-100);
+  --input-placeholder-color: var(--synterra-silver-500);
+  --input-focus-outline-color: var(--synterra-silver-300);
+  --color-checkbox: var(--synterra-silver-300);
+}
+
+/* Windows */
+body.synterra-ui .application,
+body.synterra-ui .window-app,
+body.synterra-ui .app {
+  background: var(--synterra-blue-700);
+  color: var(--synterra-silver-200);
+  border-color: var(--synterra-silver-500);
+}
+
+body.synterra-ui .application .window-header,
+body.synterra-ui .window-app .window-header {
+  background: var(--synterra-blue-900);
+  color: var(--synterra-silver-100);
+  border-bottom: 1px solid var(--synterra-silver-500);
+}
+
+body.synterra-ui .application .window-content,
+body.synterra-ui .window-app .window-content {
+  background: transparent;
+  color: var(--synterra-silver-200);
+}
+
+/* Sidebar, chat and the HUD around the canvas */
+body.synterra-ui #sidebar,
+body.synterra-ui #sidebar-content,
+body.synterra-ui #sidebar-tabs,
+body.synterra-ui #chat-notifications,
+body.synterra-ui #players,
+body.synterra-ui #hotbar,
+body.synterra-ui #navigation,
+body.synterra-ui #scene-controls,
+body.synterra-ui #ui-left #controls {
+  --background: rgb(27 58 99 / 92%);
+  color: var(--synterra-silver-200);
+}
+
+body.synterra-ui #sidebar-content,
+body.synterra-ui #sidebar-tabs,
+body.synterra-ui #players,
+body.synterra-ui #hotbar #action-bar,
+body.synterra-ui .chat-form {
+  background: rgb(27 58 99 / 92%);
+}
+
+body.synterra-ui .chat-message {
+  background: var(--synterra-blue-800);
+  color: var(--synterra-silver-200);
+  border-color: var(--synterra-silver-500);
+}
+
+body.synterra-ui .chat-message .message-header,
+body.synterra-ui .chat-message .message-sender {
+  color: var(--synterra-silver-100);
+}
+
+body.synterra-ui .chat-message.whisper {
+  background: var(--synterra-blue-900);
+}
+
+/* Directory lists */
+body.synterra-ui .directory-list .directory-item:hover,
+body.synterra-ui .directory-list .entry:hover {
+  background: rgb(90 139 201 / 25%);
+}
+
+body.synterra-ui .directory .folder > .folder-header {
+  background: var(--synterra-blue-600);
+  color: var(--synterra-silver-100);
+}
+
+/* Shared controls */
+body.synterra-ui button,
+body.synterra-ui a.button {
+  background: var(--synterra-blue-800);
+  color: var(--synterra-silver-200);
+  border-color: var(--synterra-silver-500);
+}
+
+body.synterra-ui button:hover,
+body.synterra-ui a.button:hover {
+  background: var(--synterra-blue-500);
+  color: var(--synterra-silver-100);
+}
+
+body.synterra-ui input,
+body.synterra-ui select,
+body.synterra-ui textarea {
+  color: var(--synterra-silver-100);
+}
+
+body.synterra-ui select option {
+  background: var(--synterra-blue-800);
+  color: var(--synterra-silver-100);
+}
+
+body.synterra-ui nav.tabs [data-tab].active,
+body.synterra-ui nav.tabs .item.active {
+  color: var(--synterra-silver-100);
+  text-shadow: 0 0 6px var(--synterra-blue-400);
+}
+
+/* Synterra's own sheets and cards follow the palette. */
+body.synterra-ui .synterra {
+  --synterra-accent: var(--synterra-silver-300);
+  --synterra-accent-soft: rgb(90 139 201 / 30%);
+  --synterra-warning: #ffb08a;
+  --synterra-success: #9fe0a6;
+}

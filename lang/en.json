@@ -231,6 +231,12 @@
       "LearningByDoing": {
         "Name": "Learning by doing",
         "Hint": "Optional rule (Chapter 13): criticals and fumbles on trained skills can raise training at the end of a session."
+      },
+      "UiTheme": {
+        "Name": "Interface colors",
+        "Hint": "Synterra blue gives Foundry a medium-blue interface with silver text. Applies to this browser only.",
+        "synterra": "Synterra blue",
+        "foundry": "Foundry default"
       }
     },
     "Migration": {
