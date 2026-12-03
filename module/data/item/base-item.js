@@ -9,6 +9,9 @@ const fields = foundry.data.fields;
  * Base class for all Synterra item data.
  */
 export default class ItemData extends foundry.abstract.TypeDataModel {
+  /** Field labels live in lang/en.json under SYNTERRA.Fields.FIELDS.<field>.label. */
+  static LOCALIZATION_PREFIXES = ['SYNTERRA.Fields'];
+
   /** @override */
   static defineSchema() {
     return {

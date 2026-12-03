@@ -1,0 +1,40 @@
+<section class="tab {{tab.cssClass}}" data-tab="skills" data-group="primary">
+  <p class="hint">{{localize 'SYNTERRA.Sheet.SkillsHint'}}</p>
+  {{#each skillGroups}}
+    <h3>{{label}}</h3>
+    <table class="item-table skills">
+      <thead>
+        <tr>
+          <th>{{localize 'TYPES.Item.skill'}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Attr'}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Training'}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Rating'}}</th>
+          <th class="controls"></th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each skills}}
+          <tr data-item-id="{{id}}">
+            <td>
+              <a class="rollable" data-action="rollSkill" data-key="{{key}}" data-tooltip="{{localize 'SYNTERRA.Sheet.RollTest'}}">{{name}}</a>{{#if starred}}*{{/if}}
+              {{#if signature}}<span class="tag" data-tooltip="{{localize 'SYNTERRA.Sheet.Signature'}}">★</span>{{/if}}
+              {{#if adapted}}<span class="tag">{{localize 'SYNTERRA.Sheet.Adapted'}}</span>{{/if}}
+            </td>
+            <td>{{attr}}</td>
+            <td><input type="number" data-item-field="system.training" value="{{training}}" min="0" max="70" step="1" {{disabled (not @root.editable)}} /></td>
+            <td class="value">{{rating}}</td>
+            <td class="controls">
+              <a data-action="itemEdit" data-tooltip="{{localize 'SYNTERRA.Sheet.Edit'}}"><i class="fa-solid fa-pen"></i></a>
+              {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+            </td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  {{else}}
+    <p class="empty">{{localize 'SYNTERRA.Sheet.NoSkills'}}</p>
+  {{/each}}
+  {{#if @root.editable}}
+    <p><a class="button" data-action="itemCreate" data-type="skill"><i class="fa-solid fa-plus"></i> {{localize 'SYNTERRA.Sheet.CustomSkill'}}</a></p>
+  {{/if}}
+</section>

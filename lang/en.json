@@ -240,6 +240,1169 @@
     "Casting": {
       "NullTierTooHigh": "Only Tier 1 and 2 spells can be cast on a Null Earth.",
       "NullNoReserve": "Not enough Mana Reserve to cast on a Null Earth."
+    },
+    "Fields": {
+      "FIELDS": {
+        "attributes": {
+          "label": "Attributes",
+          "FIELDS": {
+            "str": {
+              "label": "STR",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "agi": {
+              "label": "AGI",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "tou": {
+              "label": "TOU",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "per": {
+              "label": "PER",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "int": {
+              "label": "INT",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "wil": {
+              "label": "WIL",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "pre": {
+              "label": "Pre",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            },
+            "res": {
+              "label": "Res",
+              "FIELDS": {
+                "initial": {
+                  "label": "Initial"
+                },
+                "advances": {
+                  "label": "Advances"
+                }
+              }
+            }
+          }
+        },
+        "health": {
+          "label": "Health",
+          "FIELDS": {
+            "value": {
+              "label": "Value"
+            }
+          }
+        },
+        "strain": {
+          "label": "Strain",
+          "FIELDS": {
+            "value": {
+              "label": "Value"
+            }
+          }
+        },
+        "fatigue": {
+          "label": "Fatigue"
+        },
+        "size": {
+          "label": "Size"
+        },
+        "bodyPlan": {
+          "label": "Body plan"
+        },
+        "movement": {
+          "label": "Movement",
+          "FIELDS": {
+            "fly": {
+              "label": "Fly"
+            },
+            "swim": {
+              "label": "Swim"
+            },
+            "climb": {
+              "label": "Climb"
+            },
+            "burrow": {
+              "label": "Burrow"
+            },
+            "mode": {
+              "label": "Mode"
+            },
+            "walk": {
+              "label": "Walk"
+            }
+          }
+        },
+        "notes": {
+          "label": "Notes"
+        },
+        "origin": {
+          "label": "Origin",
+          "FIELDS": {
+            "earth": {
+              "label": "Earth"
+            },
+            "era": {
+              "label": "Era"
+            }
+          }
+        },
+        "money": {
+          "label": "Money",
+          "FIELDS": {
+            "marks": {
+              "label": "Marks"
+            },
+            "dollars": {
+              "label": "Dollars"
+            },
+            "credits": {
+              "label": "Credits"
+            }
+          }
+        },
+        "manaReserve": {
+          "label": "Mana reserve",
+          "FIELDS": {
+            "value": {
+              "label": "Value"
+            }
+          }
+        },
+        "biography": {
+          "label": "Biography"
+        },
+        "age": {
+          "label": "Age"
+        },
+        "signatureSkill": {
+          "label": "Signature skill"
+        },
+        "anchor": {
+          "label": "Anchor",
+          "FIELDS": {
+            "text": {
+              "label": "Text"
+            },
+            "points": {
+              "label": "Points",
+              "FIELDS": {
+                "value": {
+                  "label": "Value"
+                }
+              }
+            }
+          }
+        },
+        "fraying": {
+          "label": "Fraying",
+          "FIELDS": {
+            "roll": {
+              "label": "Roll"
+            },
+            "story": {
+              "label": "Story"
+            }
+          }
+        },
+        "xp": {
+          "label": "XP",
+          "FIELDS": {
+            "earned": {
+              "label": "Earned"
+            },
+            "spent": {
+              "label": "Spent"
+            }
+          }
+        },
+        "drift": {
+          "label": "Drift",
+          "FIELDS": {
+            "currentEarth": {
+              "label": "Current earth"
+            },
+            "echoes": {
+              "label": "Echoes",
+              "element": {
+                "FIELDS": {
+                  "type": {
+                    "label": "Type"
+                  },
+                  "earth": {
+                    "label": "Earth"
+                  },
+                  "note": {
+                    "label": "Note"
+                  },
+                  "claimed": {
+                    "label": "Claimed"
+                  }
+                }
+              }
+            },
+            "echoLocked": {
+              "label": "Echo locked"
+            },
+            "stranded": {
+              "label": "Stranded"
+            }
+          }
+        },
+        "alternateSelves": {
+          "label": "Alternate selves",
+          "FIELDS": {
+            "bonus": {
+              "label": "Bonus"
+            },
+            "totalDos": {
+              "label": "Total dos"
+            }
+          }
+        },
+        "companions": {
+          "label": "Companions"
+        },
+        "role": {
+          "label": "Role"
+        },
+        "threat": {
+          "label": "Threat"
+        },
+        "xpBudget": {
+          "label": "Xp budget"
+        },
+        "wants": {
+          "label": "Wants"
+        },
+        "frayed": {
+          "label": "Frayed"
+        },
+        "kind": {
+          "label": "Kind"
+        },
+        "behavior": {
+          "label": "Behavior"
+        },
+        "natural": {
+          "label": "Natural",
+          "FIELDS": {
+            "kinetic": {
+              "label": "Kinetic"
+            },
+            "ballistic": {
+              "label": "Ballistic"
+            },
+            "energy": {
+              "label": "Energy"
+            }
+          }
+        },
+        "mount": {
+          "label": "Mount",
+          "FIELDS": {
+            "speed": {
+              "label": "Speed"
+            },
+            "handling": {
+              "label": "Handling"
+            }
+          }
+        },
+        "era": {
+          "label": "Era"
+        },
+        "skill": {
+          "label": "Skill"
+        },
+        "speed": {
+          "label": "Speed",
+          "FIELDS": {
+            "base": {
+              "label": "Base"
+            }
+          }
+        },
+        "handling": {
+          "label": "Handling",
+          "FIELDS": {
+            "base": {
+              "label": "Base"
+            }
+          }
+        },
+        "structure": {
+          "label": "Structure",
+          "FIELDS": {
+            "value": {
+              "label": "Value"
+            },
+            "max": {
+              "label": "Max"
+            }
+          }
+        },
+        "armor": {
+          "label": "Armor"
+        },
+        "crew": {
+          "label": "Crew"
+        },
+        "passengers": {
+          "label": "Passengers"
+        },
+        "remote": {
+          "label": "Remote"
+        },
+        "power": {
+          "label": "Power",
+          "FIELDS": {
+            "type": {
+              "label": "Type"
+            },
+            "charge": {
+              "label": "Charge"
+            }
+          }
+        },
+        "needsNetwork": {
+          "label": "Needs network"
+        },
+        "hits": {
+          "label": "Hits",
+          "FIELDS": {
+            "propulsion": {
+              "label": "Propulsion"
+            },
+            "controls": {
+              "label": "Controls"
+            }
+          }
+        },
+        "failedSystems": {
+          "label": "Failed systems"
+        },
+        "burning": {
+          "label": "Burning"
+        },
+        "occupants": {
+          "label": "Occupants",
+          "element": {
+            "FIELDS": {
+              "uuid": {
+                "label": "UUID"
+              },
+              "role": {
+                "label": "Role"
+              }
+            }
+          }
+        },
+        "price": {
+          "label": "Price",
+          "FIELDS": {
+            "marks": {
+              "label": "Marks"
+            },
+            "dollars": {
+              "label": "Dollars"
+            },
+            "credits": {
+              "label": "Credits"
+            }
+          }
+        },
+        "key": {
+          "label": "Key"
+        },
+        "description": {
+          "label": "Description"
+        },
+        "category": {
+          "label": "Category"
+        },
+        "attribute": {
+          "label": "Attribute"
+        },
+        "starred": {
+          "label": "Starred"
+        },
+        "specialty": {
+          "label": "Specialty"
+        },
+        "training": {
+          "label": "Training"
+        },
+        "adaptedSessions": {
+          "label": "Adapted sessions"
+        },
+        "learningTick": {
+          "label": "Learning tick"
+        },
+        "prerequisites": {
+          "label": "Prerequisites",
+          "element": {
+            "FIELDS": {
+              "type": {
+                "label": "Type"
+              },
+              "key": {
+                "label": "Key"
+              },
+              "min": {
+                "label": "Min"
+              }
+            }
+          }
+        },
+        "timesTaken": {
+          "label": "Times taken"
+        },
+        "maxTimes": {
+          "label": "Max times"
+        },
+        "choice": {
+          "label": "Choice"
+        },
+        "value": {
+          "label": "Value"
+        },
+        "detail": {
+          "label": "Detail"
+        },
+        "chain": {
+          "label": "Chain"
+        },
+        "tier": {
+          "label": "Tier"
+        },
+        "difficulty": {
+          "label": "Difficulty"
+        },
+        "usage": {
+          "label": "Usage"
+        },
+        "range": {
+          "label": "Range",
+          "FIELDS": {
+            "short": {
+              "label": "Short"
+            },
+            "long": {
+              "label": "Long"
+            }
+          }
+        },
+        "duration": {
+          "label": "Duration"
+        },
+        "element": {
+          "label": "Element"
+        },
+        "attack": {
+          "label": "Attack",
+          "FIELDS": {
+            "mode": {
+              "label": "Mode"
+            },
+            "defense": {
+              "label": "Defense"
+            },
+            "damage": {
+              "label": "Damage"
+            },
+            "damageType": {
+              "label": "Damage type"
+            },
+            "ap": {
+              "label": "AP"
+            },
+            "armorFactor": {
+              "label": "Armor factor"
+            },
+            "rider": {
+              "label": "Rider"
+            },
+            "riderMinDos": {
+              "label": "Rider min dos"
+            },
+            "targets": {
+              "label": "Targets"
+            },
+            "damageBonus": {
+              "label": "Damage bonus"
+            }
+          }
+        },
+        "tradition": {
+          "label": "Tradition"
+        },
+        "discipline": {
+          "label": "Discipline"
+        },
+        "resistedBy": {
+          "label": "Resisted by"
+        },
+        "enc": {
+          "label": "Enc"
+        },
+        "quantity": {
+          "label": "Quantity"
+        },
+        "restricted": {
+          "label": "Restricted"
+        },
+        "carried": {
+          "label": "Carried"
+        },
+        "containerId": {
+          "label": "Container id"
+        },
+        "damage": {
+          "label": "Damage"
+        },
+        "damageType": {
+          "label": "Damage type"
+        },
+        "ap": {
+          "label": "AP"
+        },
+        "reach": {
+          "label": "Reach"
+        },
+        "hands": {
+          "label": "Hands"
+        },
+        "ammo": {
+          "label": "Ammo",
+          "FIELDS": {
+            "kind": {
+              "label": "Kind"
+            },
+            "capacity": {
+              "label": "Capacity"
+            },
+            "loaded": {
+              "label": "Loaded"
+            },
+            "perShot": {
+              "label": "Per shot"
+            },
+            "reloadActions": {
+              "label": "Reload actions"
+            }
+          }
+        },
+        "loadedCell": {
+          "label": "Loaded cell"
+        },
+        "resistPenalty": {
+          "label": "Resist penalty"
+        },
+        "properties": {
+          "label": "Properties"
+        },
+        "class": {
+          "label": "Class"
+        },
+        "coverage": {
+          "label": "Coverage"
+        },
+        "values": {
+          "label": "Values",
+          "FIELDS": {
+            "kinetic": {
+              "label": "Kinetic"
+            },
+            "ballistic": {
+              "label": "Ballistic"
+            },
+            "energy": {
+              "label": "Energy"
+            }
+          }
+        },
+        "encUnpowered": {
+          "label": "Enc unpowered"
+        },
+        "skillPenalties": {
+          "label": "Skill penalties",
+          "element": {
+            "FIELDS": {
+              "target": {
+                "label": "Target"
+              },
+              "value": {
+                "label": "Value"
+              }
+            }
+          }
+        },
+        "requiresSkill": {
+          "label": "Requires skill"
+        },
+        "barding": {
+          "label": "Barding"
+        },
+        "uses": {
+          "label": "Uses",
+          "FIELDS": {
+            "value": {
+              "label": "Value"
+            },
+            "max": {
+              "label": "Max"
+            }
+          }
+        },
+        "toolFor": {
+          "label": "Tool for",
+          "FIELDS": {
+            "skill": {
+              "label": "Skill"
+            },
+            "penaltyWithout": {
+              "label": "Penalty without"
+            }
+          }
+        },
+        "cellType": {
+          "label": "Cell type"
+        },
+        "capacity": {
+          "label": "Capacity"
+        },
+        "accepts": {
+          "label": "Accepts"
+        },
+        "mountedOnly": {
+          "label": "Mounted only"
+        },
+        "integration": {
+          "label": "Integration"
+        },
+        "implantPower": {
+          "label": "Implant power"
+        },
+        "location": {
+          "label": "Location"
+        },
+        "installed": {
+          "label": "Installed"
+        },
+        "recoveringUntil": {
+          "label": "Recovering until"
+        },
+        "skills": {
+          "label": "Skills"
+        },
+        "military": {
+          "label": "Military"
+        },
+        "specialties": {
+          "label": "Specialties",
+          "element": {
+            "FIELDS": {
+              "name": {
+                "label": "Name"
+              },
+              "skills": {
+                "label": "Skills"
+              }
+            }
+          }
+        },
+        "terms": {
+          "label": "Terms"
+        },
+        "severity": {
+          "label": "Severity"
+        },
+        "bleeding": {
+          "label": "Bleeding"
+        },
+        "treated": {
+          "label": "Treated"
+        },
+        "healed": {
+          "label": "Healed"
+        },
+        "rating": {
+          "label": "Rating"
+        },
+        "onset": {
+          "label": "Onset"
+        },
+        "streak": {
+          "label": "Streak"
+        },
+        "symptom": {
+          "label": "Symptom"
+        },
+        "eras": {
+          "label": "Eras"
+        },
+        "mana": {
+          "label": "Mana"
+        },
+        "psiField": {
+          "label": "Psi field"
+        },
+        "infrastructure": {
+          "label": "Infrastructure",
+          "FIELDS": {
+            "powerGrid": {
+              "label": "Power grid"
+            },
+            "network": {
+              "label": "Network"
+            },
+            "fuel": {
+              "label": "Fuel"
+            }
+          }
+        },
+        "divergence": {
+          "label": "Divergence"
+        },
+        "strangest": {
+          "label": "Strangest"
+        },
+        "window": {
+          "label": "Window",
+          "FIELDS": {
+            "opensAt": {
+              "label": "Opens at"
+            },
+            "delayUses": {
+              "label": "Delay uses"
+            }
+          }
+        },
+        "echo": {
+          "label": "Echo",
+          "FIELDS": {
+            "historySimilar": {
+              "label": "History similar"
+            },
+            "records": {
+              "label": "Records"
+            },
+            "driftMarked": {
+              "label": "Drift marked"
+            }
+          }
+        },
+        "alternates": {
+          "label": "Alternates",
+          "element": {
+            "FIELDS": {
+              "character": {
+                "label": "Character"
+              },
+              "npc": {
+                "label": "Npc"
+              }
+            }
+          }
+        },
+        "known": {
+          "label": "Known",
+          "FIELDS": {
+            "mana": {
+              "label": "Mana"
+            },
+            "psiField": {
+              "label": "Psi field"
+            },
+            "window": {
+              "label": "Window"
+            }
+          }
+        },
+        "gmNotes": {
+          "label": "Gm notes"
+        },
+        "actor": {
+          "label": "Actor"
+        },
+        "item": {
+          "label": "Item"
+        },
+        "modifiers": {
+          "label": "Modifiers",
+          "element": {
+            "FIELDS": {
+              "label": {
+                "label": "Label"
+              },
+              "value": {
+                "label": "Value"
+              }
+            }
+          }
+        },
+        "result": {
+          "label": "Result",
+          "FIELDS": {
+            "roll": {
+              "label": "Roll"
+            },
+            "target": {
+              "label": "Target"
+            },
+            "success": {
+              "label": "Success"
+            },
+            "dos": {
+              "label": "DoS"
+            },
+            "dof": {
+              "label": "DoF"
+            },
+            "critical": {
+              "label": "Critical"
+            },
+            "fumble": {
+              "label": "Fumble"
+            },
+            "doubles": {
+              "label": "Doubles"
+            }
+          }
+        },
+        "anchorUses": {
+          "label": "Anchor uses"
+        },
+        "label": {
+          "label": "Label"
+        },
+        "mode": {
+          "label": "Mode"
+        },
+        "cast": {
+          "label": "Cast",
+          "FIELDS": {
+            "kind": {
+              "label": "Kind"
+            },
+            "strain": {
+              "label": "Strain"
+            },
+            "manaReserveCost": {
+              "label": "Mana reserve cost"
+            },
+            "localLaw": {
+              "label": "Local law"
+            },
+            "backlash": {
+              "label": "Backlash"
+            },
+            "feedbackDice": {
+              "label": "Feedback dice"
+            }
+          }
+        },
+        "reactions": {
+          "label": "Reactions",
+          "element": {
+            "FIELDS": {
+              "actor": {
+                "label": "Actor"
+              },
+              "type": {
+                "label": "Type"
+              },
+              "result": {
+                "label": "Result",
+                "FIELDS": {
+                  "roll": {
+                    "label": "Roll"
+                  },
+                  "target": {
+                    "label": "Target"
+                  },
+                  "success": {
+                    "label": "Success"
+                  },
+                  "dos": {
+                    "label": "DoS"
+                  },
+                  "dof": {
+                    "label": "DoF"
+                  },
+                  "critical": {
+                    "label": "Critical"
+                  },
+                  "fumble": {
+                    "label": "Fumble"
+                  },
+                  "doubles": {
+                    "label": "Doubles"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Currency": {
+      "marks": "Marks",
+      "dollars": "Dollars",
+      "credits": "Credits"
+    },
+    "Difficulty": {
+      "trivial": "Trivial",
+      "easy": "Easy",
+      "routine": "Routine",
+      "standard": "Standard",
+      "challenging": "Challenging",
+      "hard": "Hard",
+      "veryHard": "Very Hard",
+      "heroic": "Heroic"
+    },
+    "Modifier": {
+      "strain": "Strain",
+      "fatigue": "Fatigue",
+      "bloodied": "Bloodied",
+      "burdened": "Burdened",
+      "overloaded": "Overloaded",
+      "itemDifficulty": "Item difficulty",
+      "situational": "Situational",
+      "localLaws": "Local Laws"
+    },
+    "Encumbrance": {
+      "unencumbered": "Unencumbered",
+      "burdened": "Burdened",
+      "overloaded": "Overloaded",
+      "immobile": "Immobile"
+    },
+    "TestMode": {
+      "trained": "Trained",
+      "untrained": "Untrained",
+      "improvised": "Improvised",
+      "attribute": "Attribute"
+    },
+    "CastKind": {
+      "none": "None",
+      "spell": "Spell",
+      "power": "Power"
+    },
+    "Location": {
+      "body": "Body",
+      "controls": "Controls",
+      "head": "Head",
+      "hull": "Hull",
+      "leftArm": "Left Arm",
+      "leftForeleg": "Left Foreleg",
+      "leftHindLeg": "Left Hind Leg",
+      "leftLeg": "Left Leg",
+      "leftWing": "Left Wing",
+      "limb": "Limb",
+      "occupant": "Occupant",
+      "propulsion": "Propulsion",
+      "rightArm": "Right Arm",
+      "rightForeleg": "Right Foreleg",
+      "rightHindLeg": "Right Hind Leg",
+      "rightLeg": "Right Leg",
+      "rightWing": "Right Wing",
+      "sensors": "Sensors",
+      "systems": "Systems",
+      "tail": "Tail",
+      "torso": "Torso"
+    },
+    "Sheet": {
+      "CharacterSheet": "Synterra Character Sheet",
+      "ItemSheet": "Synterra Item Sheet",
+      "Tab": {
+        "main": "Main",
+        "skills": "Skills",
+        "gear": "Gear",
+        "abilities": "Abilities",
+        "drift": "Drift",
+        "notes": "Notes",
+        "description": "Description",
+        "details": "Details",
+        "effects": "Effects"
+      },
+      "SkillGroup": {
+        "universal": "Universal",
+        "iron": "Iron Era",
+        "signal": "Signal Era",
+        "lattice": "Lattice Era",
+        "language": "Languages",
+        "tradition": "Traditions",
+        "discipline": "Disciplines"
+      },
+      "Name": "Name",
+      "Health": "Health",
+      "Strain": "Strain",
+      "PermanentStrain": "({n} permanent)",
+      "AnchorPoints": "Anchor Points",
+      "Fatigue": "Fatigue",
+      "XpAvailable": "XP available",
+      "XpEarned": "XP earned",
+      "XpSpent": "XP spent",
+      "Attributes": "Attributes",
+      "Initial": "Initial",
+      "Advances": "Advances",
+      "Current": "Current",
+      "RollTest": "Roll a test",
+      "Derived": "Derived",
+      "DamageBonus": "Damage Bonus",
+      "Move": "Move",
+      "Yards": "yd",
+      "Initiative": "Initiative",
+      "Carry": "Carry",
+      "Integration": "Integration",
+      "PsychicArmor": "Psychic Armor",
+      "Weapons": "Weapons",
+      "Armor": "Armor",
+      "Gear": "Gear",
+      "Containers": "Containers",
+      "Cyberware": "Cyberware",
+      "Injuries": "Injuries",
+      "Delete": "Delete",
+      "Edit": "Edit",
+      "Add": "Add",
+      "Attack": "Attack",
+      "Rating": "Rating",
+      "Damage": "Damage",
+      "Ap": "AP",
+      "Range": "Range",
+      "Reach": "Reach",
+      "DropHint": "None yet. Drag one here from a compendium or click +.",
+      "SkillsHint": "Click a skill to roll it. Drag skills from the Skills compendium to learn them.",
+      "Attr": "Attr",
+      "Training": "Training",
+      "Signature": "Signature",
+      "Adapted": "Adapted",
+      "NoSkills": "No skills in this group.",
+      "CustomSkill": "Custom skill",
+      "NewItem": "New {type}",
+      "Qty": "Qty",
+      "Enc": "Enc",
+      "Carried": "Carried",
+      "InContainer": "In container",
+      "Money": "Money",
+      "Location": "Location",
+      "Facets": "Facets",
+      "PrerequisitesUnmet": "Prerequisites not met",
+      "ManaReserve": "Mana Reserve",
+      "Spells": "Spells",
+      "Powers": "Powers",
+      "Chain": "Chain",
+      "Tier": "Tier",
+      "Difficulty": "Difficulty",
+      "Cast": "Cast or manifest",
+      "Anchor": "Anchor",
+      "AnchorHint": "The person, place or thing that ties you to home",
+      "Fraying": "Fraying",
+      "FrayingRoll": "Fraying roll",
+      "CurrentEarth": "Current Earth",
+      "NoEarth": "Not set",
+      "Stranded": "Stranded",
+      "EchoLocked": "Echo-locked",
+      "Familiarity": "Familiarity with alternate selves",
+      "FamiliarityTotal": "Total DoS",
+      "FamiliarityBonus": "Bonus to next test",
+      "Echoes": "Echoes",
+      "EchoesClaimed": "({n} claimed)",
+      "EchoType": "Type",
+      "EchoEarth": "Earth",
+      "EchoNote": "Note",
+      "Claimed": "Claimed",
+      "NoEchoes": "No Echoes yet.",
+      "Background": "Background",
+      "Biography": "Biography",
+      "Notes": "Notes",
+      "CommaList": "Separate entries with commas.",
+      "ListSummary": "{label}: {n} entries",
+      "EffectsHint": "Effects here apply to the owner while the item is in use (worn, equipped and powered, or installed).",
+      "Disabled": "Disabled",
+      "NoEffects": "No effects.",
+      "AddEffect": "Add effect"
+    },
+    "Test": {
+      "DialogTitle": "{label} test",
+      "Roll": "Roll",
+      "Difficulty": "Difficulty",
+      "Situational": "Situational modifier",
+      "Versus": "vs",
+      "Outcome": {
+        "critical": "Critical success",
+        "success": "Success",
+        "failure": "Failure",
+        "fumble": "Fumble"
+      },
+      "Dos": "{n} DoS",
+      "Dof": "{n} DoF",
+      "Rating": "Rating",
+      "StrainPaid": "Strain paid: {n}",
+      "ReservePaid": "Mana Reserve spent: {n}",
+      "Backlash": "Backlash! Roll on the Backlash table.",
+      "Feedback": "Psychic Feedback: roll {n}d5 damage.",
+      "AnchorSpent": "Anchor Points spent",
+      "AttackLine": "Damage {damage}, AP {ap}",
+      "RollDamage": "Roll damage",
+      "SpendAnchor": "Spend an Anchor Point ({n} left):",
+      "NoAnchorPoints": "No Anchor Points left.",
+      "DamageFlavor": "{label}: {type} damage, AP {ap}",
+      "UnknownSkill": "No skill named \"{key}\".",
+      "StarredUntrained": "{skill} can't be used untrained.",
+      "NoAbilitySkill": "You have no Tradition or Discipline that can use {name}."
     }
   }
 }

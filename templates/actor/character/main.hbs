@@ -1,0 +1,49 @@
+<section class="tab {{tab.cssClass}}" data-tab="main" data-group="primary">
+  <h3>{{localize 'SYNTERRA.Sheet.Attributes'}}</h3>
+  <table class="attributes">
+    <thead>
+      <tr>
+        <th></th>
+        <th>{{localize 'SYNTERRA.Sheet.Initial'}}</th>
+        <th>{{localize 'SYNTERRA.Sheet.Advances'}}</th>
+        <th>{{localize 'SYNTERRA.Sheet.Current'}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each attributes}}
+        <tr>
+          <th><a class="rollable" data-action="rollAttribute" data-attribute="{{key}}" data-tooltip="{{localize 'SYNTERRA.Sheet.RollTest'}}">{{label}} ({{abbr}})</a></th>
+          <td><input type="number" name="system.attributes.{{key}}.initial" value="{{initial}}" min="0" {{disabled (not @root.editable)}} /></td>
+          <td><input type="number" name="system.attributes.{{key}}.advances" value="{{advances}}" min="0" max="10" {{disabled (not @root.editable)}} /></td>
+          <td class="value">{{#if (eq value null)}}—{{else}}{{value}}{{/if}}</td>
+        </tr>
+      {{/each}}
+    </tbody>
+  </table>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Derived'}}</h3>
+  <dl class="derived">
+    <dt>{{localize 'SYNTERRA.Sheet.DamageBonus'}}</dt><dd>+{{system.damageBonus}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Move'}}</dt><dd>{{system.movement.walk}} {{localize 'SYNTERRA.Sheet.Yards'}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Initiative'}}</dt><dd>1d10 + {{system.initiative}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Carry'}}</dt><dd>{{system.carry.total}} / {{system.carry.limit}} ({{localize (concat 'SYNTERRA.Encumbrance.' system.carry.state)}})</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Integration'}}</dt><dd>{{system.integration.used}} / {{system.integration.limit}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.PsychicArmor'}}</dt><dd>{{system.psychicArmor}}</dd>
+  </dl>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Weapons'}}</h3>
+  {{> "systems/synterra/templates/actor/character/weapon-table.hbs"}}
+
+  {{#if injuries.length}}
+    <h3>{{localize 'SYNTERRA.Sheet.Injuries'}}</h3>
+    <ul class="item-list">
+      {{#each injuries}}
+        <li data-item-id="{{id}}">
+          <a data-action="itemEdit">{{name}}</a>
+          <span class="tag">{{localize (concat 'SYNTERRA.Severity.' system.severity)}}</span>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </li>
+      {{/each}}
+    </ul>
+  {{/if}}
+</section>

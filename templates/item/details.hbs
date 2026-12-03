@@ -1,0 +1,7 @@
+<section class="tab {{tab.cssClass}} details" data-tab="details" data-group="primary">
+  {{#each detailRows}}
+    {{#if heading}}<h4 class="field-heading">{{localize heading}}</h4>{{/if}}
+    {{#if html}}{{{html}}}{{/if}}
+    {{#if note}}<p class="hint">{{note}}</p>{{/if}}
+  {{/each}}
+</section>

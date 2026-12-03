@@ -43,4 +43,7 @@ scene controls and run "Synterra: data models".
    - A player creates a character and edits attributes; derived values update on both clients.
    - A player's character takes damage applied by the GM; Bloodied and Down appear and clear on both clients.
    - A player can't open an Earth page the GM hasn't shared, so GM-only fields such as the Window stay hidden.
+   - A player rolls a skill from the character sheet; the card shows on both clients, but the Anchor Point and
+     damage buttons only on the player's (and the GM's).
+   - Spending an Anchor Point updates the card and the actor's Anchor Points on both clients.
 4. `CHANGELOG.md` records the version and any schema change.

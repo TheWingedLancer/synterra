@@ -1,0 +1,16 @@
+<section class="tab {{tab.cssClass}}" data-tab="effects" data-group="primary">
+  <p class="hint">{{localize 'SYNTERRA.Sheet.EffectsHint'}}</p>
+  <ul class="item-list effects">
+    {{#each effects}}
+      <li data-effect-id="{{id}}">
+        <img src="{{img}}" alt="" width="24" height="24" />
+        <a data-action="effectEdit">{{name}}</a>
+        {{#if disabled}}<span class="tag">{{localize 'SYNTERRA.Sheet.Disabled'}}</span>{{/if}}
+        {{#if @root.editable}}<a data-action="effectDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </li>
+    {{else}}
+      <li class="empty">{{localize 'SYNTERRA.Sheet.NoEffects'}}</li>
+    {{/each}}
+  </ul>
+  {{#if editable}}<a class="button" data-action="effectCreate"><i class="fa-solid fa-plus"></i> {{localize 'SYNTERRA.Sheet.AddEffect'}}</a>{{/if}}
+</section>

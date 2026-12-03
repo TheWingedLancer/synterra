@@ -1,0 +1,7 @@
+<header class="sheet-header">
+  <img class="portrait" src="{{item.img}}" alt="{{item.name}}" data-action="editImage" data-edit="img" />
+  <div class="identity">
+    <input class="name" type="text" name="name" value="{{item.name}}" placeholder="{{localize 'SYNTERRA.Sheet.Name'}}" {{disabled (not editable)}} />
+    <span class="type">{{typeLabel}}</span>
+  </div>
+</header>

@@ -1,0 +1,49 @@
+<section class="tab {{tab.cssClass}}" data-tab="drift" data-group="primary">
+  <div class="grid-2">
+    <div>
+      <h3>{{localize 'SYNTERRA.Sheet.Anchor'}}</h3>
+      <input type="text" name="system.anchor.text" value="{{source.anchor.text}}" placeholder="{{localize 'SYNTERRA.Sheet.AnchorHint'}}" {{disabled (not editable)}} />
+      <h3>{{localize 'SYNTERRA.Sheet.Fraying'}}</h3>
+      <label>{{localize 'SYNTERRA.Sheet.FrayingRoll'}} <input type="number" name="system.fraying.roll" value="{{source.fraying.roll}}" min="1" max="20" {{disabled (not editable)}} /></label>
+      {{formInput fields.fraying.fields.story name="system.fraying.story" value=source.fraying.story enriched=enriched.frayingStory toggled=true disabled=(not editable)}}
+    </div>
+    <div>
+      <h3>{{localize 'SYNTERRA.Sheet.CurrentEarth'}}</h3>
+      <p>{{#if currentEarth}}{{currentEarth}}{{else}}<span class="empty">{{localize 'SYNTERRA.Sheet.NoEarth'}}</span>{{/if}}</p>
+      <label><input type="checkbox" name="system.drift.stranded" {{checked source.drift.stranded}} {{disabled (not editable)}} /> {{localize 'SYNTERRA.Sheet.Stranded'}}</label>
+      <label><input type="checkbox" name="system.drift.echoLocked" {{checked source.drift.echoLocked}} {{disabled (not editable)}} /> {{localize 'SYNTERRA.Sheet.EchoLocked'}}</label>
+      <h3>{{localize 'SYNTERRA.Sheet.Familiarity'}}</h3>
+      <label>{{localize 'SYNTERRA.Sheet.FamiliarityTotal'}} <input type="number" name="system.alternateSelves.totalDos" value="{{source.alternateSelves.totalDos}}" min="0" {{disabled (not editable)}} /></label>
+      <label>{{localize 'SYNTERRA.Sheet.FamiliarityBonus'}} <input type="number" name="system.alternateSelves.bonus" value="{{source.alternateSelves.bonus}}" min="0" {{disabled (not editable)}} /></label>
+    </div>
+  </div>
+
+  <h3>
+    {{localize 'SYNTERRA.Sheet.Echoes'}} <span class="note">{{localize 'SYNTERRA.Sheet.EchoesClaimed' n=echoesClaimed}}</span>
+    {{#if editable}}<a data-action="addEcho" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}
+  </h3>
+  <table class="item-table echoes">
+    <thead>
+      <tr>
+        <th>{{localize 'SYNTERRA.Sheet.EchoType'}}</th>
+        <th>{{localize 'SYNTERRA.Sheet.EchoEarth'}}</th>
+        <th>{{localize 'SYNTERRA.Sheet.EchoNote'}}</th>
+        <th>{{localize 'SYNTERRA.Sheet.Claimed'}}</th>
+        <th class="controls"></th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each source.drift.echoes}}
+        <tr>
+          <td><select name="system.drift.echoes.{{@index}}.type" {{disabled (not @root.editable)}}>{{selectOptions @root.echoTypes selected=type}}</select></td>
+          <td><input type="text" name="system.drift.echoes.{{@index}}.earth" value="{{earth}}" {{disabled (not @root.editable)}} /></td>
+          <td><input type="text" name="system.drift.echoes.{{@index}}.note" value="{{note}}" {{disabled (not @root.editable)}} /></td>
+          <td><input type="checkbox" name="system.drift.echoes.{{@index}}.claimed" {{checked claimed}} {{disabled (not @root.editable)}} /></td>
+          <td class="controls">{{#if @root.editable}}<a data-action="removeEcho" data-index="{{@index}}" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+        </tr>
+      {{else}}
+        <tr><td colspan="5" class="empty">{{localize 'SYNTERRA.Sheet.NoEchoes'}}</td></tr>
+      {{/each}}
+    </tbody>
+  </table>
+</section>

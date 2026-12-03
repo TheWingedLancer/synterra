@@ -1,0 +1,61 @@
+<section class="tab {{tab.cssClass}}" data-tab="gear" data-group="primary">
+  <div class="money">
+    <h3>{{localize 'SYNTERRA.Sheet.Money'}}</h3>
+    <label>{{localize 'SYNTERRA.Currency.marks'}} <input type="number" name="system.money.marks" value="{{source.money.marks}}" min="0" step="0.25" {{disabled (not editable)}} /></label>
+    <label>{{localize 'SYNTERRA.Currency.dollars'}} <input type="number" name="system.money.dollars" value="{{source.money.dollars}}" min="0" step="0.01" {{disabled (not editable)}} /></label>
+    <label>{{localize 'SYNTERRA.Currency.credits'}} <input type="number" name="system.money.credits" value="{{source.money.credits}}" min="0" step="1" {{disabled (not editable)}} /></label>
+  </div>
+
+  <p class="carry">{{localize 'SYNTERRA.Sheet.Carry'}}: <strong>{{system.carry.total}} / {{system.carry.limit}}</strong> ({{localize (concat 'SYNTERRA.Encumbrance.' system.carry.state)}})</p>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Weapons'}}</h3>
+  {{> "systems/synterra/templates/actor/character/weapon-table.hbs"}}
+
+  <h3>{{localize 'SYNTERRA.Sheet.Armor'}}</h3>
+  {{> "systems/synterra/templates/actor/character/item-rows.hbs" items=armor type="armor"}}
+  <table class="armor-locations">
+    <thead>
+      <tr>
+        <th>{{localize 'SYNTERRA.Sheet.Location'}}</th>
+        <th>{{localize 'SYNTERRA.DamageType.kinetic'}}</th>
+        <th>{{localize 'SYNTERRA.DamageType.ballistic'}}</th>
+        <th>{{localize 'SYNTERRA.DamageType.energy'}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each armorLocations}}
+        <tr><td>{{label}}</td><td>{{kinetic}}</td><td>{{ballistic}}</td><td>{{energy}}</td></tr>
+      {{/each}}
+    </tbody>
+  </table>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Gear'}}</h3>
+  {{> "systems/synterra/templates/actor/character/item-rows.hbs" items=gear type="gear"}}
+
+  <h3>{{localize 'SYNTERRA.Sheet.Containers'}}</h3>
+  {{> "systems/synterra/templates/actor/character/item-rows.hbs" items=containers type="container"}}
+
+  <h3>{{localize 'SYNTERRA.Sheet.Cyberware'}}</h3>
+  <table class="item-table cyberware">
+    <thead>
+      <tr>
+        <th>{{localize 'TYPES.Item.cyberware'}}</th>
+        <th>{{localize 'SYNTERRA.Fields.FIELDS.integration.label'}}</th>
+        <th>{{localize 'SYNTERRA.Fields.FIELDS.installed.label'}}</th>
+        <th class="controls">{{#if editable}}<a data-action="itemCreate" data-type="cyberware" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each cyberware}}
+        <tr data-item-id="{{id}}">
+          <td><a data-action="itemEdit">{{name}}</a></td>
+          <td>{{system.integration}}</td>
+          <td><input type="checkbox" data-item-field="system.installed" {{checked system.installed}} {{disabled (not @root.editable)}} /></td>
+          <td class="controls">{{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+        </tr>
+      {{else}}
+        <tr><td colspan="4" class="empty">{{localize 'SYNTERRA.Sheet.DropHint'}}</td></tr>
+      {{/each}}
+    </tbody>
+  </table>
+</section>

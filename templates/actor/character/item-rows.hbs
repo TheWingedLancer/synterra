@@ -1,0 +1,31 @@
+{{!-- Rows for one physical item list. Context: items, type, showCarried --}}
+<table class="item-table physical">
+  <thead>
+    <tr>
+      <th>{{localize (concat 'TYPES.Item.' type)}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Qty'}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Enc'}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Carried'}}</th>
+      <th class="controls">{{#if @root.editable}}<a data-action="itemCreate" data-type="{{type}}" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each items}}
+      <tr data-item-id="{{id}}">
+        <td><a data-action="itemEdit">{{name}}</a>{{#if system.containerId}} <span class="tag">{{localize 'SYNTERRA.Sheet.InContainer'}}</span>{{/if}}</td>
+        <td><input type="number" data-item-field="system.quantity" value="{{system.quantity}}" min="0" {{disabled (not @root.editable)}} /></td>
+        <td>{{system.enc}}</td>
+        <td>
+          <select data-item-field="system.carried" {{disabled (not @root.editable)}}>
+            {{selectOptions @root.carriedOptions selected=system.carried}}
+          </select>
+        </td>
+        <td class="controls">
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </td>
+      </tr>
+    {{else}}
+      <tr><td colspan="5" class="empty">{{localize 'SYNTERRA.Sheet.DropHint'}}</td></tr>
+    {{/each}}
+  </tbody>
+</table>

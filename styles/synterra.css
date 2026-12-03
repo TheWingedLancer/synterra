@@ -1,4 +1,310 @@
-/* Synterra system styles. Sheet styles arrive with the ApplicationV2 sheets. */
+/* Synterra system styles. */
 .synterra {
   --synterra-accent: #2a5a64;
+  --synterra-accent-soft: rgb(42 90 100 / 15%);
+  --synterra-warning: #9a3b1c;
+  --synterra-success: #2f6b2f;
+}
+
+/* ---------- Sheets ---------- */
+.synterra.sheet .window-content {
+  padding: 0.5rem 0.75rem;
+  gap: 0.5rem;
+}
+
+.synterra.sheet .sheet-header {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.synterra.sheet .sheet-header .portrait {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border: 1px solid var(--synterra-accent);
+  border-radius: 4px;
+  cursor: pointer;
+  flex: none;
+}
+
+.synterra.sheet .sheet-header .identity {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.synterra.sheet .sheet-header .name {
+  font-size: 1.5rem;
+  height: auto;
+  font-family: var(--font-h1, inherit);
+}
+
+.synterra.sheet .sheet-header .origin {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.synterra.sheet .sheet-header .type {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.synterra.sheet .trackers {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  gap: 0.25rem 0.5rem;
+}
+
+.synterra.sheet .tracker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.synterra.sheet .tracker input {
+  width: 3.5em;
+  text-align: center;
+}
+
+.synterra.sheet .tracker .pair {
+  white-space: nowrap;
+}
+
+.synterra.sheet .tracker.bloodied span:first-child {
+  color: var(--synterra-warning);
+  font-weight: bold;
+}
+
+.synterra.sheet .tracker.down span:first-child {
+  text-decoration: underline;
+}
+
+.synterra.sheet h3 {
+  border-bottom: 1px solid var(--synterra-accent);
+  margin: 0.75rem 0 0.25rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.synterra.sheet h4.field-heading {
+  margin: 0.75rem 0 0.25rem;
+  color: var(--synterra-accent);
+}
+
+.synterra.sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+.synterra.sheet th,
+.synterra.sheet td {
+  padding: 2px 4px;
+  text-align: left;
+}
+
+.synterra.sheet td input[type='number'] {
+  width: 4em;
+}
+
+.synterra.sheet td.value,
+.synterra.sheet .value {
+  font-weight: bold;
+}
+
+.synterra.sheet .controls {
+  text-align: right;
+  white-space: nowrap;
+  width: 1%;
+}
+
+.synterra.sheet .controls a {
+  margin-left: 0.35rem;
+}
+
+.synterra.sheet a.rollable:hover {
+  color: var(--synterra-accent);
+  text-shadow: 0 0 4px var(--synterra-accent-soft);
+}
+
+.synterra.sheet .tag {
+  font-size: 0.75rem;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: var(--synterra-accent-soft);
+}
+
+.synterra.sheet .tag.warning,
+.synterra.sheet .warning {
+  color: var(--synterra-warning);
+}
+
+.synterra.sheet .empty,
+.synterra.sheet .hint,
+.synterra.sheet .note {
+  font-style: italic;
+  opacity: 0.75;
+  font-size: 0.85rem;
+}
+
+.synterra.sheet .item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.synterra.sheet .item-list li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 2px 0;
+}
+
+.synterra.sheet .item-list li > a:last-child {
+  margin-left: auto;
+}
+
+.synterra.sheet dl.derived {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content 1fr;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+}
+
+.synterra.sheet dl.derived dd {
+  margin: 0;
+  font-weight: bold;
+}
+
+.synterra.sheet .grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.synterra.sheet .money {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.synterra.sheet .money h3 {
+  flex-basis: 100%;
+}
+
+.synterra.sheet .money input {
+  width: 6em;
+}
+
+.synterra.sheet label {
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.synterra.sheet .tab {
+  overflow-y: auto;
+}
+
+.synterra.sheet .tab.details .form-group {
+  margin: 0.25rem 0;
+}
+
+.synterra.sheet prose-mirror,
+.synterra.sheet .editor {
+  min-height: 8rem;
+}
+
+/* ---------- Test dialog ---------- */
+.synterra.test-dialog .form-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Chat test card ---------- */
+.synterra.test-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.synterra.test-card h3 {
+  margin: 0;
+  border: none;
+}
+
+.synterra.test-card .numbers {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 1.6rem;
+  margin: 0.25rem 0;
+}
+
+.synterra.test-card .numbers .vs {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.synterra.test-card .outcome {
+  text-align: center;
+  font-weight: bold;
+  margin: 0;
+}
+
+.synterra.test-card.critical .outcome,
+.synterra.test-card.success .outcome {
+  color: var(--synterra-success);
+}
+
+.synterra.test-card.failure .outcome,
+.synterra.test-card.fumble .outcome {
+  color: var(--synterra-warning);
+}
+
+.synterra.test-card .modifiers {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0;
+  font-size: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+}
+
+.synterra.test-card .warning {
+  color: var(--synterra-warning);
+  font-weight: bold;
+}
+
+.synterra.test-card .note {
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.synterra.test-card .anchor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+
+.synterra.test-card .anchor-actions span {
+  flex-basis: 100%;
+  font-size: 0.8rem;
+}
+
+.synterra.test-card .anchor-actions button,
+.synterra.test-card button[data-damage] {
+  flex: 1;
+  line-height: 1.5rem;
 }

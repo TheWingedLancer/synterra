@@ -25,6 +25,8 @@ export default [
         Token: 'readonly',
         Scene: 'readonly',
         Roll: 'readonly',
+        fromUuid: 'readonly',
+        fromUuidSync: 'readonly',
       },
     },
   },

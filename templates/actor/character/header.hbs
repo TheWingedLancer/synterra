@@ -1,0 +1,35 @@
+<header class="sheet-header">
+  <img class="portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editImage" data-edit="img" />
+  <div class="identity">
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'SYNTERRA.Sheet.Name'}}" {{disabled (not editable)}} />
+    <div class="origin">
+      <input type="text" name="system.origin.earth" value="{{source.origin.earth}}" placeholder="{{localize 'SYNTERRA.Fields.FIELDS.origin.FIELDS.earth.label'}}" {{disabled (not editable)}} />
+      <select name="system.origin.era" {{disabled (not editable)}}>
+        {{selectOptions fields.origin.fields.era.choices selected=source.origin.era localize=true}}
+      </select>
+    </div>
+  </div>
+  <div class="trackers">
+    <label class="tracker {{#if system.bloodied}}bloodied{{/if}} {{#if system.down}}down{{/if}}">
+      <span>{{localize 'SYNTERRA.Sheet.Health'}}</span>
+      <span class="pair"><input type="number" name="system.health.value" value="{{source.health.value}}" {{disabled (not editable)}} /> / {{system.health.max}}</span>
+    </label>
+    <label class="tracker">
+      <span>{{localize 'SYNTERRA.Sheet.Strain'}}</span>
+      <span class="pair"><input type="number" name="system.strain.value" value="{{source.strain.value}}" min="0" {{disabled (not editable)}} /> / {{system.strain.threshold}}</span>
+      {{#if system.strain.permanent}}<span class="note">{{localize 'SYNTERRA.Sheet.PermanentStrain' n=system.strain.permanent}}</span>{{/if}}
+    </label>
+    <label class="tracker">
+      <span>{{localize 'SYNTERRA.Sheet.AnchorPoints'}}</span>
+      <span class="pair"><input type="number" name="system.anchor.points.value" value="{{source.anchor.points.value}}" min="0" {{disabled (not editable)}} /> / {{system.anchor.points.max}}</span>
+    </label>
+    <label class="tracker">
+      <span>{{localize 'SYNTERRA.Sheet.Fatigue'}}</span>
+      <input type="number" name="system.fatigue" value="{{source.fatigue}}" min="0" max="4" {{disabled (not editable)}} />
+    </label>
+    <label class="tracker">
+      <span>{{localize 'SYNTERRA.Sheet.XpAvailable'}}</span>
+      <span class="value">{{system.xp.available}}</span>
+    </label>
+  </div>
+</header>

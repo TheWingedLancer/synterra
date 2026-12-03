@@ -32,6 +32,9 @@ const fields = foundry.data.fields;
  * Base data model for living actors.
  */
 export default class LivingData extends foundry.abstract.TypeDataModel {
+  /** Field labels live in lang/en.json under SYNTERRA.Fields.FIELDS.<field>.label. */
+  static LOCALIZATION_PREFIXES = ['SYNTERRA.Fields'];
+
   /** @override */
   static defineSchema() {
     const attribute = () =>

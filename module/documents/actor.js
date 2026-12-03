@@ -3,6 +3,9 @@
 
 import { SYSTEM_ID } from '../constants.js';
 import { healthStatusChanges } from '../helpers/derived.js';
+import { castingModifiers } from '../helpers/magic.js';
+import { rollTest } from '../helpers/roll-test.js';
+import { skillUse } from '../helpers/tests.js';
 
 /**
  * Actor document class for every Synterra actor type.
@@ -40,6 +43,162 @@ export default class SynterraActor extends Actor {
     const owned = this.getSkill(key);
     if (owned) return { item: owned, owned: true };
     return { item: await SynterraActor.skillDefinition(key), owned: false };
+  }
+
+  /**
+   * Rolls a bare attribute test.
+   *
+   * @param {string} key - The attribute key.
+   * @returns {Promise<ChatMessage | null>} The test card.
+   */
+  async rollAttribute(key) {
+    const value = this.system.attributes?.[key]?.value;
+    if (value === null || value === undefined) return null;
+    return rollTest(this, {
+      label: game.i18n.localize(`SYNTERRA.Attribute.${key}`),
+      attribute: key,
+      rating: value,
+      mode: 'attribute',
+    });
+  }
+
+  /**
+   * Rolls a skill test, using the skill's rating, half the attribute untrained, or INT −40 to Improvise.
+   *
+   * @param {string} key - The skill key.
+   * @param {object} [extra] - Extra request fields (label, item, attack details).
+   * @returns {Promise<ChatMessage | null>} The test card.
+   */
+  async rollSkill(key, extra = {}) {
+    const { item, owned } = await this.resolveSkill(key);
+    if (!item) {
+      ui.notifications.warn(game.i18n.format('SYNTERRA.Test.UnknownSkill', { key }));
+      return null;
+    }
+    const skill = item.system;
+    const era = this.system.origin?.era;
+    const use = skillUse({
+      owned,
+      rating: owned ? skill.rating : 0,
+      attribute: this.system.attributes[skill.attribute]?.value ?? 0,
+      intellect: this.system.attributes.int?.value ?? 0,
+      starred: skill.starred,
+      sameEra: skill.era === 'universal' || skill.era === era,
+      jackOfAllWorlds: this.hasAbility('jack-of-all-worlds'),
+    });
+    if (!use.allowed) {
+      ui.notifications.warn(game.i18n.format(`SYNTERRA.Test.${use.reason}`, { skill: item.name }));
+      return null;
+    }
+    const name = skill.specialty ? `${item.name} (${skill.specialty})` : item.name;
+    return rollTest(this, {
+      label: name,
+      attribute: use.mode === 'improvised' ? 'int' : skill.attribute,
+      rating: use.rating,
+      mode: use.mode,
+      skill: key,
+      ...extra,
+    });
+  }
+
+  /**
+   * Attacks with a weapon: a test of its skill, with the damage details saved on the card.
+   *
+   * @param {string} itemId - The weapon's id.
+   * @returns {Promise<ChatMessage | null>} The test card.
+   */
+  async rollWeapon(itemId) {
+    const weapon = this.items.get(itemId);
+    if (!weapon || weapon.type !== 'weapon') return null;
+    const w = weapon.system;
+    const addsStrength = !w.ranged || w.properties.has('thrown');
+    return this.rollSkill(w.skill, {
+      label: weapon.name,
+      item: weapon,
+      attack: {
+        mode: 'single',
+        defense: w.ranged ? 'dodge' : 'parry',
+        damage: w.damage,
+        damageType: w.loadedCell === 'concussive' ? 'kinetic' : w.damageType,
+        ap: w.ap,
+        damageBonus: addsStrength ? (this.system.damageBonus ?? 0) : 0,
+      },
+    });
+  }
+
+  /**
+   * Casts a spell or uses a power: a test of the Tradition or Discipline with Local Laws and cyberware modifiers,
+   * then pays its Strain and any Mana Reserve whether it succeeds or fails (Chapters 9 and 10).
+   *
+   * @param {string} itemId - The spell or power's id.
+   * @returns {Promise<ChatMessage | null>} The test card.
+   */
+  async castAbility(itemId) {
+    const ability = this.items.get(itemId);
+    if (!ability || !['spell', 'power'].includes(ability.type)) return null;
+    const a = ability.system;
+    const skill = this.#abilitySkill(ability);
+    if (!skill) {
+      ui.notifications.warn(game.i18n.format('SYNTERRA.Test.NoAbilitySkill', { name: ability.name }));
+      return null;
+    }
+    const earth = SynterraActor.activeEarth();
+    const localLaw =
+      ability.type === 'spell' ? (earth?.system.mana ?? 'present') : (earth?.system.psiField ?? 'present');
+    const casting = castingModifiers({
+      kind: ability.type,
+      localLaw,
+      tier: a.tier,
+      integrationUsed: this.system.integration?.used ?? 0,
+      manaReserve: this.system.manaReserve?.value ?? 0,
+    });
+    if (!casting.allowed) {
+      ui.notifications.warn(game.i18n.localize(`SYNTERRA.Casting.${casting.reason}`));
+      return null;
+    }
+    const strain = a.strain * casting.strainMultiplier;
+    const message = await this.rollSkill(skill.system.key, {
+      label: ability.name,
+      item: ability,
+      fixedDifficulty: a.difficulty,
+      extraModifiers: casting.modifier ? [{ key: 'localLaws', value: casting.modifier }] : [],
+      attack: a.attack.mode === 'none' ? undefined : { ...a.attack, damageBonus: 0 },
+      cast: { kind: ability.type, strain, manaReserveCost: casting.manaReserveCost, localLaw },
+    });
+    if (message) {
+      const update = { 'system.strain.value': this.system.strain.value + strain };
+      if (casting.manaReserveCost) {
+        update['system.manaReserve.value'] = Math.max(0, this.system.manaReserve.value - casting.manaReserveCost);
+      }
+      await this.update(update);
+    }
+    return message;
+  }
+
+  /**
+   * The skill a spell or power is cast with: its own Tradition or Discipline, or for Unbound spells and Open Mind
+   * powers, the actor's best one.
+   *
+   * @param {Item} ability - The spell or power.
+   * @returns {Item | undefined} The skill item.
+   */
+  #abilitySkill(ability) {
+    const category = ability.type === 'spell' ? 'tradition' : 'discipline';
+    const key = ability.type === 'spell' ? ability.system.tradition : ability.system.discipline;
+    if (!ability.system.shared) return this.getSkill(key);
+    return this.items
+      .filter((item) => item.type === 'skill' && item.system.category === category)
+      .sort((a, b) => b.system.rating - a.system.rating)[0];
+  }
+
+  /**
+   * The journal page for the Earth the group is on, from the active Earth setting.
+   *
+   * @returns {JournalEntryPage | null} The page, or null when none is set.
+   */
+  static activeEarth() {
+    const uuid = game.settings.get(SYSTEM_ID, 'activeEarth');
+    return uuid ? fromUuidSync(uuid) : null;
   }
 
   /**

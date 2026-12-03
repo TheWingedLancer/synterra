@@ -1,0 +1,17 @@
+<section class="tab {{tab.cssClass}}" data-tab="notes" data-group="primary">
+  <div class="grid-2">
+    <label>{{localize 'SYNTERRA.Fields.FIELDS.age.label'}} <input type="number" name="system.age" value="{{source.age}}" min="0" {{disabled (not editable)}} /></label>
+    <label>{{localize 'SYNTERRA.Sheet.XpEarned'}} <input type="number" name="system.xp.earned" value="{{source.xp.earned}}" min="0" {{disabled (not editable)}} />
+      {{localize 'SYNTERRA.Sheet.XpSpent'}} <input type="number" name="system.xp.spent" value="{{source.xp.spent}}" min="0" {{disabled (not editable)}} /></label>
+  </div>
+  {{#if backgrounds.length}}
+    <h3>{{localize 'SYNTERRA.Sheet.Background'}}</h3>
+    <ul class="item-list">
+      {{#each backgrounds}}<li data-item-id="{{id}}"><a data-action="itemEdit">{{name}}</a></li>{{/each}}
+    </ul>
+  {{/if}}
+  <h3>{{localize 'SYNTERRA.Sheet.Biography'}}</h3>
+  {{formInput fields.biography name="system.biography" value=source.biography enriched=enriched.biography toggled=true disabled=(not editable)}}
+  <h3>{{localize 'SYNTERRA.Sheet.Notes'}}</h3>
+  {{formInput fields.notes name="system.notes" value=source.notes enriched=enriched.notes toggled=true disabled=(not editable)}}
+</section>

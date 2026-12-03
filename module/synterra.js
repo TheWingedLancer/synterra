@@ -7,8 +7,11 @@ import SynterraActiveEffect from './documents/active-effect.js';
 import SynterraActor from './documents/actor.js';
 import SynterraItem from './documents/item.js';
 import * as rules from './helpers/index.js';
+import { activateTestCard, rollTest } from './helpers/roll-test.js';
 import { migrateWorld } from './migrations/index.js';
 import { registerSettings } from './settings.js';
+import CharacterSheet from './sheets/character-sheet.js';
+import SynterraItemSheet from './sheets/item-sheet.js';
 
 const { SYSTEM_ID, STATUS_IDS, AUTOMATIC_STATUSES } = constants;
 
@@ -35,7 +38,7 @@ Hooks.once('init', () => {
   console.log(`${SYSTEM_ID} | Initializing Synterra`);
 
   CONFIG.SYNTERRA = constants;
-  game.synterra = { rules };
+  game.synterra = { rules, rollTest };
 
   CONFIG.Actor.documentClass = SynterraActor;
   CONFIG.Item.documentClass = SynterraItem;
@@ -63,12 +66,32 @@ Hooks.once('init', () => {
   CONFIG.Combat.initiative = { formula: '1d10 + @initiative', decimals: 0 };
 
   registerSettings();
+  registerSheets();
+  Hooks.on('renderChatMessageHTML', (message, html) => activateTestCard(message, html));
+  foundry.applications.handlebars.loadTemplates(PARTIALS);
 
   // In-Foundry tests load only in a development checkout with the Quench module active; releases don't ship tests/.
   if (game.modules.get('quench')?.active) {
     import('../tests/quench/index.js').catch(() => console.warn(`${SYSTEM_ID} | Quench is active, but no tests found`));
   }
 });
+
+/** Templates used as partials inside other templates. */
+const PARTIALS = [
+  `systems/${SYSTEM_ID}/templates/actor/character/weapon-table.hbs`,
+  `systems/${SYSTEM_ID}/templates/actor/character/item-rows.hbs`,
+];
+
+/** Registers the system's sheets as the defaults for their document types. */
+function registerSheets() {
+  const { Actors, Items } = foundry.documents.collections;
+  Actors.registerSheet(SYSTEM_ID, CharacterSheet, {
+    types: ['character'],
+    makeDefault: true,
+    label: 'SYNTERRA.Sheet.CharacterSheet',
+  });
+  Items.registerSheet(SYSTEM_ID, SynterraItemSheet, { makeDefault: true, label: 'SYNTERRA.Sheet.ItemSheet' });
+}
 
 Hooks.once('ready', async () => {
   await migrateWorld();

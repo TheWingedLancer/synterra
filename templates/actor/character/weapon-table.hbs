@@ -1,0 +1,29 @@
+<table class="item-table weapons">
+  <thead>
+    <tr>
+      <th>{{localize 'TYPES.Item.weapon'}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Rating'}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Damage'}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Ap'}}</th>
+      <th>{{localize 'SYNTERRA.Sheet.Range'}}</th>
+      <th class="controls">{{#if @root.editable}}<a data-action="itemCreate" data-type="weapon" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each weapons}}
+      <tr data-item-id="{{id}}">
+        <td><a class="rollable" data-action="rollWeapon" data-tooltip="{{localize 'SYNTERRA.Sheet.Attack'}}">{{name}}</a>{{#if cell}} <span class="tag">{{cell}}</span>{{/if}}</td>
+        <td>{{rating}}</td>
+        <td>{{damage}}</td>
+        <td>{{ap}}</td>
+        <td>{{range}}</td>
+        <td class="controls">
+          <a data-action="itemEdit" data-tooltip="{{localize 'SYNTERRA.Sheet.Edit'}}"><i class="fa-solid fa-pen"></i></a>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </td>
+      </tr>
+    {{else}}
+      <tr><td colspan="6" class="empty">{{localize 'SYNTERRA.Sheet.DropHint'}}</td></tr>
+    {{/each}}
+  </tbody>
+</table>

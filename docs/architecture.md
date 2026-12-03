@@ -206,7 +206,7 @@ flowchart TD
 
 | Module                   | Functions                                                                                                                                                                                                                                                                                                                                                |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `helpers/tests.js`       | `targetNumber`, `evaluateRoll`, `flipRoll`, `addDos`, `resolveOpposed`, `resolveAttack`, `addToExtended`, `untrainedRating`                                                                                                                                                                                                                              |
+| `helpers/tests.js`       | `targetNumber`, `evaluateRoll`, `flipRoll`, `addDos`, `resolveOpposed`, `resolveAttack`, `addToExtended`, `untrainedRating`, `standingModifiers`, `skillUse`                                                                                                                                                                                             |
 | `helpers/derived.js`     | `healthMax`, `damageBonus`, `initiativeBonus`, `moveMultiplier`, `baseMove`, `finalMove`, `strainThreshold`, `strainPenalty`, `anchorPointsMax`, `carryLimit`, `totalEnc`, `encumbrance`, `fatigueEffects`, `isBloodied`, `isDown`, `manaReserveMax`, `integrationLimit`, `integrationInterference`, `expandCoverage`, `armorByLocation`, `psychicArmor` |
 | `helpers/combat.js`      | `reverseDigits`, `hitLocation`, `vehicleHitLocation`, `damage`, `areaDamage`, `criticalWoundSeverity`, `sizeToHit`, `outnumberedPenalty`, `vehicleState`                                                                                                                                                                                                 |
 | `helpers/magic.js`       | `castingModifiers`, `wildManaBacklash`, `backlash`, `psychicFeedbackDice`, `triggersFeedback`, `feedbackCanTeach`, `tierRequirement`, `freeStartingAbilities`                                                                                                                                                                                            |
@@ -214,6 +214,34 @@ flowchart TD
 | `helpers/drift.js`       | `tellStage`, `echoChance`, `echoLockModifier`, `familiarityNeedsTest`, `updateFamiliarity`                                                                                                                                                                                                                                                               |
 
 All of them are available to macros as `game.synterra.rules.<module>.<function>`.
+
+### From the sheet to chat
+
+`helpers/roll-test.js` is the only rules code that touches Foundry. It runs the first half of the flowchart above:
+
+1. The actor works out what is being tested. `rollAttribute`, `rollSkill`, `rollWeapon` and `castAbility` on
+   `SynterraActor` pick the rating (`skillUse` decides between trained, untrained at half the attribute, and
+   improvised at INT −40), the defense a weapon's attack calls for, and casting costs from the active Earth's Local
+   Laws.
+2. `rollTest(actor, request)` asks for the difficulty and a situational modifier, adds `standingModifiers` (Strain,
+   Fatigue, Bloodied, Burdened, Overloaded), rolls d100 and posts a `test` chat message. Everything the card shows is
+   saved in the message's `system` data, so it can be rebuilt after an Anchor Point is spent.
+3. The card's Anchor Point buttons (owners only) apply Flip, Reroll or +1 DoS, take the point from the actor and
+   re-render the card. The damage button rolls the weapon's damage plus DoS plus the Damage Bonus.
+
+Reactions, hit location and applying damage are still done by hand at the table; they come with the combat tracker
+work.
+
+### Sheets
+
+| Sheet                       | Types             | Notes                                                                                                     |
+| --------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| `sheets/character-sheet.js` | `character`       | Tabs: Main, Skills, Gear, Abilities, Drift, Notes. Item rows edit fields in place with `data-item-field`. |
+| `sheets/item-sheet.js`      | all 14 item types | The Details tab is generated from the item's schema; a new field shows up once it has a label.            |
+
+NPCs, creatures and vehicles use Foundry's default sheet until their own sheets are built. Field labels live in
+`lang/en.json` under `SYNTERRA.Fields.FIELDS.<path>.label`, which every model reads through
+`LOCALIZATION_PREFIXES`.
 
 ## Migrations
 

@@ -1,11 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import {
+  DIFFICULTIES,
   addDos,
   addToExtended,
   evaluateRoll,
   flipRoll,
   resolveAttack,
   resolveOpposed,
+  skillUse,
+  standingModifiers,
   targetNumber,
   untrainedRating,
 } from '../../module/helpers/tests.js';
@@ -129,5 +132,61 @@ describe('addToExtended', () => {
 describe('untrainedRating', () => {
   it('is half the attribute, rounded down', () => {
     expect(untrainedRating(35)).toBe(17);
+  });
+});
+
+describe('standingModifiers', () => {
+  const penalties = { strain: -10, fatigue: -20, bloodied: -10, encumbranceAgility: -10, encumbrancePhysical: 0 };
+
+  it('applies Strain and Fatigue to every test', () => {
+    expect(standingModifiers('int', penalties)).toEqual([
+      { key: 'strain', value: -10 },
+      { key: 'fatigue', value: -20 },
+    ]);
+  });
+
+  it('adds Bloodied to physical tests and Burdened to Agility tests', () => {
+    expect(standingModifiers('agi', penalties).map((m) => m.key)).toEqual([
+      'strain',
+      'fatigue',
+      'bloodied',
+      'burdened',
+    ]);
+    expect(standingModifiers('str', penalties).map((m) => m.key)).toEqual(['strain', 'fatigue', 'bloodied']);
+  });
+
+  it('adds Overloaded to physical tests only', () => {
+    expect(standingModifiers('tou', { encumbrancePhysical: -20 })).toEqual([{ key: 'overloaded', value: -20 }]);
+    expect(standingModifiers('pre', { encumbrancePhysical: -20 })).toEqual([]);
+  });
+});
+
+describe('skillUse', () => {
+  const base = { rating: 55, attribute: 35, intellect: 40, starred: false, sameEra: true };
+
+  it('uses the rating of an owned skill', () => {
+    expect(skillUse({ ...base, owned: true })).toMatchObject({ allowed: true, rating: 55, mode: 'trained' });
+  });
+
+  it('uses half the attribute for an unowned, unstarred skill of your Era', () => {
+    expect(skillUse({ ...base, owned: false })).toMatchObject({ allowed: true, rating: 17, mode: 'untrained' });
+  });
+
+  it("refuses a starred skill you don't have", () => {
+    expect(skillUse({ ...base, owned: false, starred: true })).toMatchObject({
+      allowed: false,
+      reason: 'StarredUntrained',
+    });
+  });
+
+  it('Improvises a skill from another Era with INT -40, or -20 with Jack of All Worlds', () => {
+    expect(skillUse({ ...base, owned: false, sameEra: false })).toMatchObject({ rating: 0, mode: 'improvised' });
+    expect(skillUse({ ...base, owned: false, sameEra: false, jackOfAllWorlds: true }).rating).toBe(20);
+  });
+});
+
+describe('DIFFICULTIES', () => {
+  it('runs from Trivial +40 to Heroic -40 in steps the Handbook lists', () => {
+    expect(DIFFICULTIES.map((d) => d.modifier)).toEqual([40, 20, 10, 0, -10, -20, -30, -40]);
   });
 });

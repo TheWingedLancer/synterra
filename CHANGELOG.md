@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.2.0 (2026-12-03)
+
+First playable sheets and tests rolled to chat.
+
+### Added
+
+- Character sheet with Main, Skills, Gear, Abilities, Drift and Notes tabs. Click an attribute, skill, weapon, spell or
+  power to roll it.
+- One item sheet for all fourteen item types, with a description editor, a Details tab built from the item's
+  schema, and an Effects tab for the Active Effects the item grants.
+- Tests post a chat card with the roll, target, DoS or DoF, and every modifier. A dialog asks for the difficulty and
+  any situational modifier first.
+- Strain, Fatigue, Bloodied, Burdened and Overloaded apply to tests automatically.
+- Skills you don't have roll untrained at half the attribute (same Era, unstarred) or improvised at INT −40 (−20 with
+  Jack of All Worlds). Starred skills can't be used untrained.
+- Anchor Points can be spent from the card: Flip, Reroll or +1 DoS.
+- Attack cards have a Roll damage button. Spells and powers charge Strain and Mana Reserve, apply the active Earth's
+  Local Laws, and flag Backlash and Psychic Feedback.
+- Labels for every data field in `lang/en.json`.
+
+### Schema
+
+- Still schema version 1. The `test` chat message type gained `label`, `attribute`, `mode`, `rating` and `cast`, and
+  `anchorSpent` became the list `anchorUses`. No test messages existed before this version, so nothing migrates.
+
 ## 0.1.1 (2026-12-03)
 
 ### Fixed

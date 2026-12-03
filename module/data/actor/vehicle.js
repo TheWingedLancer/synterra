@@ -11,6 +11,9 @@ const fields = foundry.data.fields;
  * Data model for the `vehicle` actor type.
  */
 export default class VehicleData extends foundry.abstract.TypeDataModel {
+  /** Field labels live in lang/en.json under SYNTERRA.Fields.FIELDS.<field>.label. */
+  static LOCALIZATION_PREFIXES = ['SYNTERRA.Fields'];
+
   /** @override */
   static defineSchema() {
     return {

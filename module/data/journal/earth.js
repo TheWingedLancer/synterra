@@ -11,6 +11,9 @@ const fields = foundry.data.fields;
  * Data model for the `earth` journal page type. Pages are GM-owned; players see only the `known` values.
  */
 export default class EarthData extends foundry.abstract.TypeDataModel {
+  /** Field labels live in lang/en.json under SYNTERRA.Fields.FIELDS.<field>.label. */
+  static LOCALIZATION_PREFIXES = ['SYNTERRA.Fields'];
+
   /** @override */
   static defineSchema() {
     const law = () => choiceField(LOCAL_LAW_RATINGS, 'LocalLaw', 'present');

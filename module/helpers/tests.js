@@ -185,3 +185,85 @@ export function untrainedRating(attribute) {
 /** Penalty for Improvising a skill from another Era with INT (Chapter 2), and with Jack of All Worlds (Chapter 6). */
 export const IMPROVISE_PENALTY = -40;
 export const IMPROVISE_PENALTY_JACK = -20;
+
+/** Difficulty levels and their modifiers (Chapter 2), easiest first. Keys label as SYNTERRA.Difficulty.<key>. */
+export const DIFFICULTIES = Object.freeze([
+  { key: 'trivial', modifier: 40 },
+  { key: 'easy', modifier: 20 },
+  { key: 'routine', modifier: 10 },
+  { key: 'standard', modifier: 0 },
+  { key: 'challenging', modifier: -10 },
+  { key: 'hard', modifier: -20 },
+  { key: 'veryHard', modifier: -30 },
+  { key: 'heroic', modifier: -40 },
+]);
+
+/** Attributes whose tests count as physical for Bloodied and Overloaded. */
+export const PHYSICAL_ATTRIBUTES = Object.freeze(['str', 'agi', 'tou']);
+
+/**
+ * @typedef {object} Modifier
+ * @property {string} key - What it comes from, labelled as SYNTERRA.Modifier.<key>.
+ * @property {number} value - The modifier.
+ */
+
+/**
+ * @typedef {object} StandingPenalties
+ * @property {number} [strain] - Strain over the threshold (every test).
+ * @property {number} [fatigue] - Fatigue (every test).
+ * @property {number} [bloodied] - Bloodied (physical tests).
+ * @property {number} [encumbranceAgility] - Burdened (Agility-based tests).
+ * @property {number} [encumbrancePhysical] - Overloaded or worse (physical tests).
+ */
+
+/**
+ * The modifiers a character carries into every test from their own state (Chapters 7, 8, 9 and 15), listed
+ * separately so the chat card can show where each came from. Zero modifiers are left out.
+ *
+ * @param {string} attribute - The test's governing attribute.
+ * @param {StandingPenalties} penalties - The actor's prepared penalties.
+ * @returns {Modifier[]} The modifiers that apply.
+ */
+export function standingModifiers(attribute, penalties) {
+  const physical = PHYSICAL_ATTRIBUTES.includes(attribute);
+  /** @type {Modifier[]} */
+  const list = [
+    { key: 'strain', value: penalties.strain ?? 0 },
+    { key: 'fatigue', value: penalties.fatigue ?? 0 },
+    { key: 'bloodied', value: physical ? (penalties.bloodied ?? 0) : 0 },
+    { key: 'burdened', value: attribute === 'agi' ? (penalties.encumbranceAgility ?? 0) : 0 },
+    { key: 'overloaded', value: physical ? (penalties.encumbrancePhysical ?? 0) : 0 },
+  ];
+  return list.filter((modifier) => modifier.value !== 0);
+}
+
+/**
+ * @typedef {object} SkillUse
+ * @property {boolean} allowed - Whether the test can be made at all.
+ * @property {number} rating - The rating to test against.
+ * @property {'trained' | 'untrained' | 'improvised'} mode - How the skill is being used.
+ * @property {string | null} reason - Why it can't be used, as a SYNTERRA.Test.<reason> key.
+ */
+
+/**
+ * How a character can use a skill (Chapter 2). Owned skills use their rating. Unowned skills from the character's
+ * Era or Universal use half the attribute, unless they're starred. Anything else can only be Improvised with INT.
+ *
+ * @param {object} input - The skill and the character.
+ * @param {boolean} input.owned - Whether the character has the skill.
+ * @param {number} input.rating - The owned skill's rating.
+ * @param {number} input.attribute - The governing attribute's value.
+ * @param {number} input.intellect - INT, for Improvising.
+ * @param {boolean} input.starred - Whether the skill can't be used untrained.
+ * @param {boolean} input.sameEra - Whether the skill is Universal or from the character's Origin Era.
+ * @param {boolean} [input.jackOfAllWorlds=false] - Improvise at −20 instead of −40.
+ * @returns {SkillUse} How the test is made.
+ */
+export function skillUse({ owned, rating, attribute, intellect, starred, sameEra, jackOfAllWorlds = false }) {
+  if (owned) return { allowed: true, rating, mode: 'trained', reason: null };
+  if (sameEra && !starred)
+    return { allowed: true, rating: untrainedRating(attribute), mode: 'untrained', reason: null };
+  if (sameEra && starred) return { allowed: false, rating: 0, mode: 'untrained', reason: 'StarredUntrained' };
+  const penalty = jackOfAllWorlds ? IMPROVISE_PENALTY_JACK : IMPROVISE_PENALTY;
+  return { allowed: true, rating: intellect + penalty, mode: 'improvised', reason: null };
+}

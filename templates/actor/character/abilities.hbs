@@ -1,0 +1,55 @@
+<section class="tab {{tab.cssClass}}" data-tab="abilities" data-group="primary">
+  <h3>{{localize 'SYNTERRA.Sheet.Facets'}} {{#if editable}}<a data-action="itemCreate" data-type="facet" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+  <ul class="item-list">
+    {{#each facets}}
+      <li data-item-id="{{id}}">
+        <a data-action="itemEdit">{{name}}</a>{{#if system.choice}} ({{system.choice}}){{/if}}
+        {{#unless system.prerequisitesMet}}<span class="tag warning" data-tooltip="{{localize 'SYNTERRA.Sheet.PrerequisitesUnmet'}}">!</span>{{/unless}}
+        {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </li>
+    {{else}}
+      <li class="empty">{{localize 'SYNTERRA.Sheet.DropHint'}}</li>
+    {{/each}}
+  </ul>
+
+  {{#if system.manaReserve.max}}
+    <p class="mana">
+      {{localize 'SYNTERRA.Sheet.ManaReserve'}}:
+      <input type="number" name="system.manaReserve.value" value="{{source.manaReserve.value}}" min="0" max="{{system.manaReserve.max}}" {{disabled (not editable)}} />
+      / {{system.manaReserve.max}}
+    </p>
+  {{/if}}
+
+  {{#each abilityGroups}}
+    <h3>{{localize label}}</h3>
+    <table class="item-table abilities">
+      <thead>
+        <tr>
+          <th>{{localize (concat 'TYPES.Item.' type)}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Chain'}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Tier'}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Difficulty'}}</th>
+          <th>{{localize 'SYNTERRA.Sheet.Strain'}}</th>
+          <th class="controls">{{#if @root.editable}}<a data-action="itemCreate" data-type="{{type}}" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{#each list}}
+          <tr data-item-id="{{id}}">
+            <td><a class="rollable" data-action="castAbility" data-tooltip="{{localize 'SYNTERRA.Sheet.Cast'}}">{{name}}</a></td>
+            <td>{{system.chain}}</td>
+            <td>{{system.tier}}</td>
+            <td>{{system.difficulty}}</td>
+            <td>{{system.strain}}</td>
+            <td class="controls">
+              <a data-action="itemEdit" data-tooltip="{{localize 'SYNTERRA.Sheet.Edit'}}"><i class="fa-solid fa-pen"></i></a>
+              {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+            </td>
+          </tr>
+        {{else}}
+          <tr><td colspan="6" class="empty">{{localize 'SYNTERRA.Sheet.DropHint'}}</td></tr>
+        {{/each}}
+      </tbody>
+    </table>
+  {{/each}}
+</section>

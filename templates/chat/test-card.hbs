@@ -1,0 +1,35 @@
+<div class="synterra test-card {{outcome}}">
+  <header>
+    <h3>{{system.label}}</h3>
+    {{#if modeLabel}}<span class="tag">{{modeLabel}}</span>{{/if}}
+  </header>
+  <div class="numbers">
+    <span class="roll">{{system.result.roll}}</span>
+    <span class="vs">{{localize 'SYNTERRA.Test.Versus'}}</span>
+    <span class="target">{{system.result.target}}</span>
+  </div>
+  <p class="outcome">{{outcomeLabel}}: {{degrees}}</p>
+  <ul class="modifiers">
+    <li>{{localize 'SYNTERRA.Test.Rating'}} {{system.rating}}</li>
+    {{#if difficultyLabel}}<li>{{difficultyLabel}} ({{system.difficulty}})</li>{{/if}}
+    {{#each modifiers}}<li>{{label}} ({{value}})</li>{{/each}}
+  </ul>
+  {{#if isCast}}
+    <p class="cast">{{localize 'SYNTERRA.Test.StrainPaid' n=system.cast.strain}}{{#if system.cast.manaReserveCost}} · {{localize 'SYNTERRA.Test.ReservePaid' n=system.cast.manaReserveCost}}{{/if}}</p>
+    {{#if system.cast.backlash}}<p class="warning">{{localize 'SYNTERRA.Test.Backlash'}}</p>{{/if}}
+    {{#if feedbackDice}}<p class="warning">{{localize 'SYNTERRA.Test.Feedback' n=feedbackDice}}</p>{{/if}}
+  {{/if}}
+  {{#if anchorUses.length}}<p class="note">{{localize 'SYNTERRA.Test.AnchorSpent'}}: {{#each anchorUses}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+  {{#if hasAttack}}
+    <p class="attack">{{localize 'SYNTERRA.Test.AttackLine' damage=system.attack.damage ap=system.attack.ap}}</p>
+    {{#if system.result.success}}<button type="button" data-damage data-owner-only>{{localize 'SYNTERRA.Test.RollDamage'}}</button>{{/if}}
+  {{/if}}
+  {{#if (ne anchorPoints null)}}
+    <div class="anchor-actions" data-owner-only>
+      <span>{{localize 'SYNTERRA.Test.SpendAnchor' n=anchorPoints}}</span>
+      <button type="button" data-anchor="flip">{{localize 'SYNTERRA.AnchorUse.flip'}}</button>
+      <button type="button" data-anchor="reroll">{{localize 'SYNTERRA.AnchorUse.reroll'}}</button>
+      {{#if system.result.success}}<button type="button" data-anchor="dos">{{localize 'SYNTERRA.AnchorUse.dos'}}</button>{{/if}}
+    </div>
+  {{/if}}
+</div>

@@ -10,6 +10,9 @@ const fields = foundry.data.fields;
  * Data model for the `test` chat message type.
  */
 export default class TestMessageData extends foundry.abstract.TypeDataModel {
+  /** Field labels live in lang/en.json under SYNTERRA.Fields.FIELDS.<field>.label. */
+  static LOCALIZATION_PREFIXES = ['SYNTERRA.Fields'];
+
   /** @override */
   static defineSchema() {
     const result = () =>
@@ -35,7 +38,11 @@ export default class TestMessageData extends foundry.abstract.TypeDataModel {
         }),
       ),
       result: result(),
-      anchorSpent: choiceField(['none', 'flip', 'reroll', 'dos'], 'AnchorUse', 'none'),
+      anchorUses: new fields.ArrayField(choiceField(['flip', 'reroll', 'dos'], 'AnchorUse', 'flip')),
+      label: new fields.StringField({ required: true, blank: true }),
+      attribute: new fields.StringField({ required: true, blank: true }),
+      mode: choiceField(['trained', 'untrained', 'improvised', 'attribute'], 'TestMode', 'trained'),
+      rating: signedIntField(0),
       attack: new fields.SchemaField({
         mode: choiceField(['none', 'single', 'area'], 'AttackMode', 'none'),
         defense: choiceField(['parry', 'dodge', 'dive', 'none'], 'Defense', 'dodge'),
@@ -47,6 +54,14 @@ export default class TestMessageData extends foundry.abstract.TypeDataModel {
         damageBonus: intField(0),
         rider: new fields.StringField({ required: true, blank: true }),
         riderMinDos: intField(0),
+      }),
+      cast: new fields.SchemaField({
+        kind: choiceField(['none', 'spell', 'power'], 'CastKind', 'none'),
+        strain: intField(0),
+        manaReserveCost: intField(0),
+        localLaw: new fields.StringField({ required: true, blank: true }),
+        backlash: new fields.BooleanField({ initial: false }),
+        feedbackDice: intField(0),
       }),
       reactions: new fields.ArrayField(
         new fields.SchemaField({
