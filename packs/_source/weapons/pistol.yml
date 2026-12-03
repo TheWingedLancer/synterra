@@ -30,7 +30,8 @@ system:
   hands: 1
   natural: false
   ammo:
-    kind: firearm
+    kind: magazine
+    itemId: null
     capacity: 15
     loaded: 15
     perShot: 1

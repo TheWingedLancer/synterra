@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parse } from 'yaml';
-import { DAMAGE_TYPES, ELEMENTAL_CELLS, ITEM_ERAS } from '../../module/constants.js';
+import { AMMO_KINDS, DAMAGE_TYPES, ELEMENTAL_CELLS, ITEM_ERAS } from '../../module/constants.js';
 
 const load = (dir) =>
   readdirSync(dir)
@@ -29,7 +29,7 @@ const PROPERTIES = [
 describe('Weapons compendium source', () => {
   it('holds the Handbook weapon table, the Aspect pistols, ammunition and the five elemental cells', () => {
     expect(weapons).toHaveLength(30);
-    expect(gear).toHaveLength(9);
+    expect(gear).toHaveLength(11);
     expect(gear.filter((doc) => doc.system.cellType).map((doc) => doc.system.cellType)).toEqual(
       expect.arrayContaining([...ELEMENTAL_CELLS]),
     );
@@ -73,5 +73,20 @@ describe('Weapons compendium source', () => {
 
   it('gives the Aspect hand cannon its −10 to resist cell effects', () => {
     expect(weapons.find((doc) => doc.system.key === 'aspect-hand-cannon').system.resistPenalty).toBe(-10);
+  });
+
+  it('gives every weapon that takes ammo a matching ammo item, and the magazine sizes from the rules', () => {
+    const ammoKinds = new Set(gear.map((doc) => doc.system.ammoKind));
+    for (const doc of weapons) {
+      if (doc.system.ammo.kind === null) continue;
+      expect(AMMO_KINDS).toContain(doc.system.ammo.kind);
+      expect(ammoKinds).toContain(doc.system.ammo.kind);
+    }
+    for (const doc of gear) expect(doc.system.uses.max).toBeGreaterThan(0);
+    const capacity = (key) => weapons.find((doc) => doc.system.key === key).system.ammo.capacity;
+    expect(capacity('shotgun')).toBe(5);
+    expect(capacity('submachine-gun')).toBe(30);
+    expect(capacity('assault-rifle')).toBe(30);
+    expect(capacity('sniper-rifle')).toBe(5);
   });
 });

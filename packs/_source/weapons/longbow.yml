@@ -31,6 +31,7 @@ system:
   natural: false
   ammo:
     kind: arrows
+    itemId: null
     capacity: 0
     loaded: 0
     perShot: 1

@@ -21,15 +21,16 @@ system:
     type: none
     charge: null
   uses:
-    value: null
-    max: null
+    value: 1
+    max: 1
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: powerPack
   cellType: null
 effects: []
 folder: null
-sort: 3400
+sort: 3600
 ownership:
   default: 0
 flags: {}

@@ -1379,7 +1379,8 @@
       "EffectsHint": "Effects here apply to the owner while the item is in use (worn, equipped and powered, or installed).",
       "Disabled": "Disabled",
       "NoEffects": "No effects.",
-      "AddEffect": "Add effect"
+      "AddEffect": "Add effect",
+      "Ammo": "Ammo"
     },
     "Test": {
       "DialogTitle": "{label} test",
@@ -1420,6 +1421,24 @@
       "parryBonus": "+10 to Parry",
       "damageBonus": "Damage Bonus applies",
       "area": "Area attack"
+    },
+    "AmmoKind": {
+      "arrows": "Arrows",
+      "bolts": "Bolts",
+      "shells": "Shells",
+      "magazine": "Magazines",
+      "powerPack": "Power packs",
+      "elementalCell": "Elemental cells",
+      "powderAndShot": "Powder and shot"
+    },
+    "Ammo": {
+      "Choose": "Choose ammo…",
+      "Reload": "Reload from the chosen ammo",
+      "ChooseFirst": "Choose ammo for {weapon} first.",
+      "NoAmmo": "No ammo left for {weapon}.",
+      "Empty": "{weapon} is empty. Reload it first.",
+      "Full": "{weapon} is already fully loaded.",
+      "NoMagazine": "{weapon} doesn't load from a magazine."
     }
   }
 }

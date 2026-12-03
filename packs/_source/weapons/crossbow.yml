@@ -31,6 +31,7 @@ system:
   natural: false
   ammo:
     kind: bolts
+    itemId: null
     capacity: 1
     loaded: 1
     perShot: 1

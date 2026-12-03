@@ -6,7 +6,8 @@ img: icons/svg/target.svg
 system:
   key: crossbow-bolts
   description: <p>10 bolts for a crossbow.</p><p>One unit of ammunition holds 3 magazines,
-    20 arrows, 10 bolts or 10 shells.</p>
+    20 arrows, 10 bolts or 10 shells. Choose it in the Ammo column of a weapon on
+    the character sheet.</p>
   era: iron
   enc: 1
   quantity: 1
@@ -21,11 +22,12 @@ system:
     type: none
     charge: null
   uses:
-    value: null
-    max: null
+    value: 10
+    max: 10
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: bolts
   cellType: null
 effects: []
 folder: null

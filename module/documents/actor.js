@@ -3,6 +3,7 @@
 
 import { SYSTEM_ID } from '../constants.js';
 import { healthStatusChanges } from '../helpers/derived.js';
+import { reloadPlan, roundsLeft, shotPlan, takeRounds } from '../helpers/ammo.js';
 import { castingModifiers } from '../helpers/magic.js';
 import { rollTest } from '../helpers/roll-test.js';
 import { skillUse } from '../helpers/tests.js';
@@ -111,8 +112,14 @@ export default class SynterraActor extends Actor {
     const weapon = this.items.get(itemId);
     if (!weapon || weapon.type !== 'weapon') return null;
     const w = weapon.system;
+    const ammoItem = this.ammoFor(weapon);
+    const shot = shotPlan(w.ammo, ammoItem ? roundsLeft(ammoItem.system) : 0);
+    if (!shot.allowed) {
+      ui.notifications.warn(game.i18n.format(`SYNTERRA.Ammo.${shot.reason}`, { weapon: weapon.name }));
+      return null;
+    }
     const addsStrength = !w.ranged || w.properties.has('thrown') || w.properties.has('damageBonus');
-    return this.rollSkill(w.skill, {
+    const message = await this.rollSkill(w.skill, {
       label: weapon.name,
       item: weapon,
       attack: {
@@ -124,6 +131,80 @@ export default class SynterraActor extends Actor {
         damageBonus: addsStrength ? (this.system.damageBonus ?? 0) : 0,
       },
     });
+    if (!message) return null;
+    if (w.ammo.capacity > 0) {
+      await weapon.update({
+        'system.ammo.loaded': shot.loaded,
+        ...(shot.loaded === 0 && w.loadedCell ? { 'system.loadedCell': null } : {}),
+      });
+    }
+    if (shot.take && ammoItem) await this.#useAmmo(ammoItem, shot.take);
+    return message;
+  }
+
+  /**
+   * The ammo item a weapon is set to use, if the actor still carries it and it still fits.
+   *
+   * @param {Item} weapon - The weapon.
+   * @returns {Item | null} The ammo item.
+   */
+  ammoFor(weapon) {
+    const ammo = this.items.get(weapon.system.ammo.itemId ?? '');
+    return ammo?.type === 'gear' && ammo.system.ammoKind === weapon.system.ammo.kind ? ammo : null;
+  }
+
+  /**
+   * The ammo items on this actor that fit a weapon.
+   *
+   * @param {Item} weapon - The weapon.
+   * @returns {Item[]} Matching ammo with rounds left.
+   */
+  ammoOptions(weapon) {
+    const kind = weapon.system.ammo.kind;
+    if (!kind) return [];
+    return this.items.filter(
+      (item) => item.type === 'gear' && item.system.ammoKind === kind && roundsLeft(item.system) > 0,
+    );
+  }
+
+  /**
+   * Reloads a weapon from its chosen ammo: swaps in a fresh magazine, power pack or elemental cell, or tops up loose
+   * rounds. Loading an elemental cell sets the weapon's damage effect to that cell's.
+   *
+   * @param {string} itemId - The weapon's id.
+   * @returns {Promise<boolean>} Whether it reloaded.
+   */
+  async reloadWeapon(itemId) {
+    const weapon = this.items.get(itemId);
+    if (!weapon || weapon.type !== 'weapon') return false;
+    const ammoItem = this.ammoFor(weapon);
+    if (!ammoItem) {
+      ui.notifications.warn(game.i18n.format('SYNTERRA.Ammo.ChooseFirst', { weapon: weapon.name }));
+      return false;
+    }
+    const plan = reloadPlan(weapon.system.ammo, roundsLeft(ammoItem.system));
+    if (!plan.allowed) {
+      ui.notifications.warn(game.i18n.format(`SYNTERRA.Ammo.${plan.reason}`, { weapon: weapon.name }));
+      return false;
+    }
+    await weapon.update({
+      'system.ammo.loaded': plan.loaded,
+      ...(weapon.system.ammo.kind === 'elementalCell' ? { 'system.loadedCell': ammoItem.system.cellType } : {}),
+    });
+    await this.#useAmmo(ammoItem, plan.take);
+    return true;
+  }
+
+  /**
+   * Takes rounds from an ammo item, opening the next unit when one runs out. An empty stack stays on the sheet at
+   * quantity 0 so it can be restocked.
+   *
+   * @param {Item} ammoItem - The ammo.
+   * @param {number} rounds - Rounds to take.
+   */
+  async #useAmmo(ammoItem, rounds) {
+    const { quantity, value } = takeRounds(ammoItem.system, rounds);
+    await ammoItem.update({ 'system.quantity': quantity, 'system.uses.value': value });
   }
 
   /**

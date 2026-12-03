@@ -11,7 +11,7 @@ const fields = foundry.data.fields;
 const TEMPLATES = `systems/${SYSTEM_ID}/templates/item`;
 
 /** Fields shown elsewhere on the sheet, or not edited by hand. */
-const HIDDEN_FIELDS = new Set(['description']);
+const HIDDEN_FIELDS = new Set(['system.description', 'system.ammo.itemId', 'system.containerId']);
 
 /**
  * Sheet for every Synterra item type.
@@ -91,8 +91,8 @@ export default class SynterraItemSheet extends HandlebarsApplicationMixin(ItemSh
   #detailRows(schema, source, prefix, editable) {
     const rows = [];
     for (const [name, field] of Object.entries(schema.fields)) {
-      if (prefix === 'system' && HIDDEN_FIELDS.has(name)) continue;
       const path = `${prefix}.${name}`;
+      if (HIDDEN_FIELDS.has(path)) continue;
       const value = source?.[name];
       if (field instanceof fields.SchemaField) {
         rows.push({ heading: field.label || name });

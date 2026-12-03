@@ -169,6 +169,20 @@ export const ECHO_TYPES = /** @type {const} */ (['alternateSelf', 'driftScar', '
 /** Echoes needed for a Signature (Chapter 12). */
 export const ECHOES_FOR_SIGNATURE = 5;
 
+/** Kinds of ammunition. Loose ammo (arrows, bolts, shells, powder and shot) loads one round at a time; the rest load
+ * as a whole magazine, power pack or elemental cell. Labelled as SYNTERRA.AmmoKind.<key>. */
+export const AMMO_KINDS = /** @type {const} */ ([
+  'arrows',
+  'bolts',
+  'shells',
+  'powderAndShot',
+  'magazine',
+  'powerPack',
+  'elementalCell',
+]);
+
+export const LOOSE_AMMO = /** @type {const} */ (['arrows', 'bolts', 'shells', 'powderAndShot']);
+
 export const ITEM_CARRIED_STATES = /** @type {const} */ (['worn', 'equipped', 'carried', 'stored']);
 
 export const POWER_TYPES = /** @type {const} */ (['none', 'battery', 'cell', 'network']);

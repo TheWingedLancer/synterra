@@ -1,0 +1,38 @@
+_id: agpD25X7CzaTaD6I
+_key: '!items!agpD25X7CzaTaD6I'
+name: Shotgun shells
+type: gear
+img: icons/svg/target.svg
+system:
+  key: shotgun-shells
+  description: <p>10 shells for a shotgun. A reload loads shells one at a time until
+    the shotgun is full.</p><p>One unit of ammunition holds 3 magazines, 20 arrows,
+    10 bolts or 10 shells. Choose it in the Ammo column of a weapon on the character
+    sheet.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 40
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 10
+    max: 10
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: shells
+  cellType: null
+effects: []
+folder: null
+sort: 3500
+ownership:
+  default: 0
+flags: {}

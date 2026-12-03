@@ -27,10 +27,11 @@ system:
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: elementalCell
   cellType: cryo
 effects: []
 folder: null
-sort: 3600
+sort: 3800
 ownership:
   default: 0
 flags: {}

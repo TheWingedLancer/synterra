@@ -5,7 +5,7 @@ type: weapon
 img: icons/svg/target.svg
 system:
   key: shotgun
-  description: <p>Damage is halved at long range.</p>
+  description: <p>5 shells. Damage is halved at long range.</p>
   era: signal
   enc: 2
   quantity: 1
@@ -30,9 +30,10 @@ system:
   hands: 1
   natural: false
   ammo:
-    kind: firearm
-    capacity: 0
-    loaded: 0
+    kind: shells
+    itemId: null
+    capacity: 5
+    loaded: 5
     perShot: 1
     reloadActions: 0
   loadedCell: null

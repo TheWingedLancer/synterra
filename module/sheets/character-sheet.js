@@ -3,6 +3,7 @@
 // helpers, so the sheet only formats and forwards.
 
 import { ATTRIBUTES, ECHO_TYPES, ITEM_CARRIED_STATES, SYSTEM_ID } from '../constants.js';
+import { roundsLeft } from '../helpers/ammo.js';
 import { expandArrayFields, sheetItemActions } from './sheet-helpers.js';
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
@@ -35,6 +36,7 @@ export default class CharacterSheet extends HandlebarsApplicationMixin(ActorShee
       rollAttribute: CharacterSheet.#onRollAttribute,
       rollSkill: CharacterSheet.#onRollSkill,
       rollWeapon: CharacterSheet.#onRollWeapon,
+      reloadWeapon: CharacterSheet.#onReloadWeapon,
       castAbility: CharacterSheet.#onCastAbility,
       addEcho: CharacterSheet.#onAddEcho,
       removeEcho: CharacterSheet.#onRemoveEcho,
@@ -171,6 +173,17 @@ export default class CharacterSheet extends HandlebarsApplicationMixin(ActorShee
       ap: w.ap,
       range: w.ranged ? `${w.range.short}/${w.range.long}` : `${game.i18n.localize('SYNTERRA.Sheet.Reach')} ${w.reach}`,
       cell: w.loadedCell ? game.i18n.localize(`SYNTERRA.Cell.${w.loadedCell}`) : null,
+      ammo: w.ammo.kind
+        ? {
+            kind: game.i18n.localize(`SYNTERRA.AmmoKind.${w.ammo.kind}`),
+            selected: this.actor.ammoFor(item)?.id ?? '',
+            options: Object.fromEntries(
+              this.actor.ammoOptions(item).map((ammo) => [ammo.id, `${ammo.name} (${roundsLeft(ammo.system)})`]),
+            ),
+            capacity: w.ammo.capacity,
+            loaded: w.ammo.loaded,
+          }
+        : null,
     };
   }
 
@@ -201,6 +214,7 @@ export default class CharacterSheet extends HandlebarsApplicationMixin(ActorShee
     if (!item) return;
     let value = input.type === 'checkbox' ? input.checked : input.value;
     if (input.type === 'number') value = Number(value);
+    if (value === '' && input.tagName === 'SELECT') value = null;
     await item.update({ [input.dataset.itemField]: value });
   }
 
@@ -235,6 +249,17 @@ export default class CharacterSheet extends HandlebarsApplicationMixin(ActorShee
    */
   static async #onRollWeapon(_event, target) {
     await this.actor.rollWeapon(target.closest('[data-item-id]').dataset.itemId);
+  }
+
+  /**
+   * Reloads a weapon from its chosen ammo.
+   *
+   * @this {CharacterSheet}
+   * @param {PointerEvent} _event - The click.
+   * @param {HTMLElement} target - The clicked element.
+   */
+  static async #onReloadWeapon(_event, target) {
+    await this.actor.reloadWeapon(target.closest('[data-item-id]').dataset.itemId);
   }
 
   /**

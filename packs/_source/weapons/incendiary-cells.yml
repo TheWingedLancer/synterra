@@ -26,10 +26,11 @@ system:
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: elementalCell
   cellType: incendiary
 effects: []
 folder: null
-sort: 3500
+sort: 3700
 ownership:
   default: 0
 flags: {}

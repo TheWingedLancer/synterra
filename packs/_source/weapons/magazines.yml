@@ -1,0 +1,37 @@
+_id: b4sdSFYyOrYAuEsT
+_key: '!items!b4sdSFYyOrYAuEsT'
+name: Magazines
+type: gear
+img: icons/svg/target.svg
+system:
+  key: magazines
+  description: <p>3 loaded magazines for one firearm. A reload swaps in a full magazine.</p><p>One
+    unit of ammunition holds 3 magazines, 20 arrows, 10 bolts or 10 shells. Choose
+    it in the Ammo column of a weapon on the character sheet.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 40
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 3
+    max: 3
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: magazine
+  cellType: null
+effects: []
+folder: null
+sort: 3400
+ownership:
+  default: 0
+flags: {}

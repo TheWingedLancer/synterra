@@ -33,7 +33,8 @@ system:
   hands: 1
   natural: false
   ammo:
-    kind: elemental cell
+    kind: elementalCell
+    itemId: null
     capacity: 12
     loaded: 12
     perShot: 1

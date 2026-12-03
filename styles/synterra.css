@@ -308,3 +308,16 @@
   flex: 1;
   line-height: 1.5rem;
 }
+
+.synterra.sheet td.ammo {
+  white-space: nowrap;
+}
+
+.synterra.sheet td.ammo select {
+  width: 10rem;
+}
+
+.synterra.sheet td.ammo .loaded {
+  margin: 0 0.25rem;
+  font-weight: bold;
+}

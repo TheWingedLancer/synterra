@@ -5,7 +5,7 @@ type: weapon
 img: icons/svg/target.svg
 system:
   key: sniper-rifle
-  description: <p>Must be braced or aimed.</p>
+  description: <p>Bolt action, 5 shots. Must be braced or aimed.</p>
   era: signal
   enc: 3
   quantity: 1
@@ -30,9 +30,10 @@ system:
   hands: 1
   natural: false
   ammo:
-    kind: firearm
-    capacity: 0
-    loaded: 0
+    kind: magazine
+    itemId: null
+    capacity: 5
+    loaded: 5
     perShot: 1
     reloadActions: 0
   loadedCell: null

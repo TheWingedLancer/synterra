@@ -1,12 +1,13 @@
-_id: 2VgR8uP6WbCzoNFK
-_key: '!items!2VgR8uP6WbCzoNFK'
-name: Firearm ammunition
+_id: 1uNo6NUdNcba5MsP
+_key: '!items!1uNo6NUdNcba5MsP'
+name: Powder and shot
 type: gear
 img: icons/svg/target.svg
 system:
-  key: firearm-ammunition
-  description: <p>3 magazines, or 10 shells, for one firearm.</p><p>One unit of ammunition
-    holds 3 magazines, 20 arrows, 10 bolts or 10 shells.</p>
+  key: powder-and-shot
+  description: <p>10 loads of powder and ball for a flintlock.</p><p>One unit of ammunition
+    holds 3 magazines, 20 arrows, 10 bolts or 10 shells. Choose it in the Ammo column
+    of a weapon on the character sheet.</p>
   era: signal
   enc: 1
   quantity: 1
@@ -21,11 +22,12 @@ system:
     type: none
     charge: null
   uses:
-    value: null
-    max: null
+    value: 10
+    max: 10
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: powderAndShot
   cellType: null
 effects: []
 folder: null

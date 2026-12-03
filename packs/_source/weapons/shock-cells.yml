@@ -27,10 +27,11 @@ system:
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: elementalCell
   cellType: shock
 effects: []
 folder: null
-sort: 3800
+sort: 4000
 ownership:
   default: 0
 flags: {}

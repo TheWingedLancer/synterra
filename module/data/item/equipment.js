@@ -1,11 +1,34 @@
 // @ts-check
 // Weapons, armor, gear, containers and cyberware (Player's Handbook, Chapters 7 and 17).
 
-import { CYBERWARE_POWER, DAMAGE_TYPES, ELEMENTAL_CELLS } from '../../constants.js';
+import { AMMO_KINDS, CYBERWARE_POWER, DAMAGE_TYPES, ELEMENTAL_CELLS } from '../../constants.js';
 import { armorValuesField, choiceField, intField } from '../fields/common.js';
 import PhysicalData from './physical-data.js';
 
 const fields = foundry.data.fields;
+
+/** Ammo kinds written as free text before 0.4.0. */
+const LEGACY_AMMO_KINDS = {
+  '': null,
+  firearm: 'magazine',
+  'power pack': 'powerPack',
+  'elemental cell': 'elementalCell',
+};
+
+/**
+ * An optional ammo kind, labelled as SYNTERRA.AmmoKind.<key>.
+ *
+ * @returns {foundry.data.fields.StringField} The field.
+ */
+function ammoKindField() {
+  return new fields.StringField({
+    required: true,
+    nullable: true,
+    blank: false,
+    choices: Object.fromEntries(AMMO_KINDS.map((key) => [key, `SYNTERRA.AmmoKind.${key}`])),
+    initial: null,
+  });
+}
 
 /** Weapon properties, labelled as SYNTERRA.WeaponProperty.<key>. `damageBonus` adds the wielder's Damage Bonus to a
  * ranged weapon (a longbow); melee and thrown weapons always add it. */
@@ -35,7 +58,8 @@ export class WeaponData extends PhysicalData {
       hands: intField(1, { min: 0, max: 2 }),
       natural: new fields.BooleanField({ initial: false }),
       ammo: new fields.SchemaField({
-        kind: new fields.StringField({ required: true, blank: true }),
+        kind: ammoKindField(),
+        itemId: new fields.StringField({ required: true, nullable: true, blank: false, initial: null }),
         capacity: intField(0),
         loaded: intField(0),
         perShot: intField(1),
@@ -51,6 +75,20 @@ export class WeaponData extends PhysicalData {
       resistPenalty: new fields.NumberField({ required: true, integer: true, max: 0, initial: 0 }),
       properties: new fields.SetField(new fields.StringField({ required: true, choices: WEAPON_PROPERTIES })),
     };
+  }
+
+  /**
+   * Converts ammo kinds written as free text before 0.4.0 ("firearm", "power pack", "elemental cell") to keys.
+   *
+   * @override
+   */
+  static migrateData(source) {
+    const kind = source.ammo?.kind;
+    if (typeof kind === 'string' && !AMMO_KINDS.includes(kind)) {
+      source.ammo.kind = LEGACY_AMMO_KINDS[kind] ?? null;
+      if (source.ammo.kind === 'magazine' && source.key === 'shotgun') source.ammo.kind = 'shells';
+    }
+    return super.migrateData(source);
   }
 
   /**
@@ -117,6 +155,7 @@ export class GearData extends PhysicalData {
         skill: new fields.StringField({ required: true, blank: true }),
         penaltyWithout: new fields.NumberField({ required: true, integer: true, max: 0, initial: 0 }),
       }),
+      ammoKind: ammoKindField(),
       cellType: new fields.StringField({
         required: true,
         nullable: true,

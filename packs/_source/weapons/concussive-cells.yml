@@ -26,10 +26,11 @@ system:
   toolFor:
     skill: ''
     penaltyWithout: 0
+  ammoKind: elementalCell
   cellType: concussive
 effects: []
 folder: null
-sort: 3900
+sort: 4100
 ownership:
   default: 0
 flags: {}

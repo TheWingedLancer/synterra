@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.4.0 (2026-12-03)
+
+### Added
+
+- Ammo column on the character sheet's weapon tables: choose which carried ammo a weapon uses, see rounds loaded, and
+  reload with one click. Reloading an Aspect pistol with an elemental cell loads that cell's effect.
+- Attacks use ammunition: loaded rounds for guns, crossbows and Aspect pistols, arrows straight from the quiver for
+  bows. An empty weapon asks you to reload. Energy weapons on power packs aren't counted yet.
+- Ammo items track rounds per unit and open the next unit when one runs out.
+- Weapons pack: magazine sizes for the shotgun (5 shells), submachine gun and assault rifle (30) and sniper rifle (bolt
+  action, 5). Firearm ammunition is now Magazines, Shotgun shells, and Powder and shot for the flintlock.
+
+### Schema
+
+- Still schema version 1. Weapons gained `ammo.itemId`, `ammo.kind` became a fixed list (`arrows`, `bolts`, `shells`,
+  `powderAndShot`, `magazine`, `powerPack`, `elementalCell`), and gear gained `ammoKind`. Weapons from 0.3.0 convert
+  their old ammo text automatically; ammo items from 0.3.0 should be dragged in again from the compendium.
+
 ## 0.3.0 (2026-12-03)
 
 ### Added

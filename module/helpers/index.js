@@ -2,6 +2,7 @@
 // The rules engine, exposed as game.synterra.rules for macros and modules.
 
 export * as advancement from './advancement.js';
+export * as ammo from './ammo.js';
 export * as combat from './combat.js';
 export * as derived from './derived.js';
 export * as drift from './drift.js';

@@ -30,9 +30,10 @@ system:
   hands: 1
   natural: false
   ammo:
-    kind: firearm
-    capacity: 0
-    loaded: 0
+    kind: magazine
+    itemId: null
+    capacity: 30
+    loaded: 30
     perShot: 1
     reloadActions: 0
   loadedCell: null
