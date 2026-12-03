@@ -1,0 +1,47 @@
+_id: GZb2nwBWGyEfobUz
+_key: '!items!GZb2nwBWGyEfobUz'
+name: Laser pistol
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: laser-pistol
+  description: <p>Silent, no recoil.</p>
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 2500
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: energy-weapons
+  damage: 3d6
+  damageType: energy
+  ap: 4
+  range:
+    short: 30
+    long: 100
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: power pack
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - silent
+effects: []
+folder: null
+sort: 2300
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,46 @@
+_id: jSh8Bnur9k3UGJp6
+_key: '!items!jSh8Bnur9k3UGJp6'
+name: Sling
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: sling
+  description: <p>−20 when used prone.</p>
+  era: iron
+  enc: 0
+  quantity: 1
+  price:
+    marks: 0.25
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: thrown-weapons
+  damage: 1d6
+  damageType: kinetic
+  ap: 0
+  range:
+    short: 20
+    long: 60
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 900
+ownership:
+  default: 0
+flags: {}

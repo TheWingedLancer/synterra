@@ -1,0 +1,35 @@
+_id: ndVUFJAmrlBJUfuA
+_key: '!items!ndVUFJAmrlBJUfuA'
+name: Arrows
+type: gear
+img: icons/svg/target.svg
+system:
+  key: arrows
+  description: <p>20 arrows for a bow.</p><p>One unit of ammunition holds 3 magazines,
+    20 arrows, 10 bolts or 10 shells.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 2
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: null
+effects: []
+folder: null
+sort: 3100
+ownership:
+  default: 0
+flags: {}

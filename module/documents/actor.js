@@ -111,7 +111,7 @@ export default class SynterraActor extends Actor {
     const weapon = this.items.get(itemId);
     if (!weapon || weapon.type !== 'weapon') return null;
     const w = weapon.system;
-    const addsStrength = !w.ranged || w.properties.has('thrown');
+    const addsStrength = !w.ranged || w.properties.has('thrown') || w.properties.has('damageBonus');
     return this.rollSkill(w.skill, {
       label: weapon.name,
       item: weapon,

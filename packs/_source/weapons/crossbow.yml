@@ -1,0 +1,47 @@
+_id: 5yGYsrnvtT032aZM
+_key: '!items!5yGYsrnvtT032aZM'
+name: Crossbow
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: crossbow
+  description: <p>1 action to reload. Can be braced.</p>
+  era: iron
+  enc: 2
+  quantity: 1
+  price:
+    marks: 20
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: archery
+  damage: 2d6
+  damageType: kinetic
+  ap: 3
+  range:
+    short: 40
+    long: 120
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: bolts
+    capacity: 1
+    loaded: 1
+    perShot: 1
+    reloadActions: 1
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - braceable
+effects: []
+folder: null
+sort: 1100
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,46 @@
+_id: D6hoFDUvKoZOC2Of
+_key: '!items!D6hoFDUvKoZOC2Of'
+name: Monofilament blade
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: monofilament-blade
+  description: <p>A fumble cuts you.</p>
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 1500
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: melee
+  damage: 2d8
+  damageType: kinetic
+  ap: 6
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 2200
+ownership:
+  default: 0
+flags: {}

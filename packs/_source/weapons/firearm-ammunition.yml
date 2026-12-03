@@ -1,0 +1,35 @@
+_id: 2VgR8uP6WbCzoNFK
+_key: '!items!2VgR8uP6WbCzoNFK'
+name: Firearm ammunition
+type: gear
+img: icons/svg/target.svg
+system:
+  key: firearm-ammunition
+  description: <p>3 magazines, or 10 shells, for one firearm.</p><p>One unit of ammunition
+    holds 3 magazines, 20 arrows, 10 bolts or 10 shells.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 40
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: null
+effects: []
+folder: null
+sort: 3300
+ownership:
+  default: 0
+flags: {}

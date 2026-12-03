@@ -1,0 +1,46 @@
+_id: md5FfOdZs6n8ZIc1
+_key: '!items!md5FfOdZs6n8ZIc1'
+name: Greataxe
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: greataxe
+  description: <p>Two-handed.</p>
+  era: iron
+  enc: 3
+  quantity: 1
+  price:
+    marks: 30
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: melee
+  damage: 2d8
+  damageType: kinetic
+  ap: 2
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 2
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 700
+ownership:
+  default: 0
+flags: {}

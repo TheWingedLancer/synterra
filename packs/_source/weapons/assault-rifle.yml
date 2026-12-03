@@ -1,0 +1,47 @@
+_id: 7jRtHC0jq63w2jnp
+_key: '!items!7jRtHC0jq63w2jnp'
+name: Assault rifle
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: assault-rifle
+  description: '<p>Restricted.</p><p>Burst: +1d6 damage, uses 3 rounds.</p>'
+  era: signal
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: 1200
+    credits: null
+  restricted: true
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 2d8+2
+  damageType: ballistic
+  ap: 2
+  range:
+    short: 50
+    long: 300
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: firearm
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - burst
+effects: []
+folder: null
+sort: 1700
+ownership:
+  default: 0
+flags: {}

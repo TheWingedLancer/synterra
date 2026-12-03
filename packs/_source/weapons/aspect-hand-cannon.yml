@@ -1,0 +1,50 @@
+_id: dmnXby2XTQwaEO4A
+_key: '!items!dmnXby2XTQwaEO4A'
+name: Aspect hand cannon
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: aspect-hand-cannon
+  description: '<p>Restricted.</p><p>6 shots per cell. Tests to resist its cell''s
+    effect are at −10.</p><p>Fires elemental cells instead of bullets or a plain beam:
+    the loaded cell sets the damage type and adds its effect whenever a shot does
+    damage. Swapping cells takes your Move. Can''t use ordinary power packs. Choose
+    the loaded cell on the item.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 5500
+  restricted: true
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: energy-weapons
+  damage: 3d8
+  damageType: energy
+  ap: 3
+  range:
+    short: 20
+    long: 60
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: elemental cell
+    capacity: 6
+    loaded: 6
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: -10
+  properties: []
+effects: []
+folder: null
+sort: 3000
+ownership:
+  default: 0
+flags: {}

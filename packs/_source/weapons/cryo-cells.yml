@@ -1,0 +1,36 @@
+_id: 6wtaoKT9laPTggg0
+_key: '!items!6wtaoKT9laPTggg0'
+name: Cryo cells
+type: gear
+img: icons/svg/frozen.svg
+system:
+  key: cryo-cells
+  description: '<p>A unit of 3 elemental cells for Aspect pistols. When a shot does
+    damage: Energy. The target is Chilled for 1d3 rounds. A target that''s already
+    Chilled is frozen in place instead: Restrained for 1 round.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 150
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 3
+    max: 3
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: cryo
+effects: []
+folder: null
+sort: 3600
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,35 @@
+_id: NrIhD0EowQ6f3DjS
+_key: '!items!NrIhD0EowQ6f3DjS'
+name: Concussive cells
+type: gear
+img: icons/svg/sound.svg
+system:
+  key: concussive-cells
+  description: '<p>A unit of 3 elemental cells for Aspect pistols. When a shot does
+    damage: Kinetic. STR test or knocked Prone, and Deafened for 1d3 rounds.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 150
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 3
+    max: 3
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: concussive
+effects: []
+folder: null
+sort: 3900
+ownership:
+  default: 0
+flags: {}

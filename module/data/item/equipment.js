@@ -7,7 +7,13 @@ import PhysicalData from './physical-data.js';
 
 const fields = foundry.data.fields;
 
-const WEAPON_PROPERTIES = ['concealable', 'burst', 'braceable', 'thrown', 'setsFires', 'silent', 'parryBonus'];
+/** Weapon properties, labelled as SYNTERRA.WeaponProperty.<key>. `damageBonus` adds the wielder's Damage Bonus to a
+ * ranged weapon (a longbow); melee and thrown weapons always add it. */
+const WEAPON_PROPERTIES = Object.fromEntries(
+  ['concealable', 'burst', 'braceable', 'thrown', 'setsFires', 'silent', 'parryBonus', 'damageBonus', 'area'].map(
+    (key) => [key, `SYNTERRA.WeaponProperty.${key}`],
+  ),
+);
 
 /**
  * Data model for the `weapon` item type, including natural weapons and Aspect pistols.

@@ -1,0 +1,46 @@
+_id: LOgh9t16F2mCX8XU
+_key: '!items!LOgh9t16F2mCX8XU'
+name: Shotgun
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: shotgun
+  description: <p>Damage is halved at long range.</p>
+  era: signal
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: 400
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 4d6
+  damageType: ballistic
+  ap: 0
+  range:
+    short: 10
+    long: 30
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: firearm
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 1500
+ownership:
+  default: 0
+flags: {}

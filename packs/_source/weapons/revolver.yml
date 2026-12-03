@@ -1,0 +1,46 @@
+_id: fvgz3wU9HXp6xvon
+_key: '!items!fvgz3wU9HXp6xvon'
+name: Revolver
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: revolver
+  description: <p>6 shots.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 700
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 2d6+1
+  damageType: ballistic
+  ap: 1
+  range:
+    short: 15
+    long: 50
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: firearm
+    capacity: 6
+    loaded: 6
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 1300
+ownership:
+  default: 0
+flags: {}

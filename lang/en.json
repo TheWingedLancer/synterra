@@ -1409,6 +1409,17 @@
       "UnknownSkill": "No skill named \"{key}\".",
       "StarredUntrained": "{skill} can't be used untrained.",
       "NoAbilitySkill": "You have no Tradition or Discipline that can use {name}."
+    },
+    "WeaponProperty": {
+      "concealable": "Concealable",
+      "burst": "Burst fire",
+      "braceable": "Can be braced",
+      "thrown": "Thrown",
+      "setsFires": "Sets fires",
+      "silent": "Silent",
+      "parryBonus": "+10 to Parry",
+      "damageBonus": "Damage Bonus applies",
+      "area": "Area attack"
     }
   }
 }

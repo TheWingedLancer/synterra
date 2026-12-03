@@ -1,0 +1,48 @@
+_id: S39jUBYsOgprtb0i
+_key: '!items!S39jUBYsOgprtb0i'
+name: Dagger
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: dagger
+  description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 3
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: melee
+  damage: 1d6
+  damageType: kinetic
+  ap: 1
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - concealable
+  - thrown
+effects: []
+folder: null
+sort: 300
+ownership:
+  default: 0
+flags: {}

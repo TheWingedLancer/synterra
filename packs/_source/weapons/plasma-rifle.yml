@@ -1,0 +1,47 @@
+_id: gUZtVddyy9Z8gmn3
+_key: '!items!gUZtVddyy9Z8gmn3'
+name: Plasma rifle
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: plasma-rifle
+  description: <p>Military.</p><p>Sets fires.</p>
+  era: lattice
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 8000
+  restricted: true
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: energy-weapons
+  damage: 3d10
+  damageType: energy
+  ap: 6
+  range:
+    short: 40
+    long: 200
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: power pack
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - setsFires
+effects: []
+folder: null
+sort: 2500
+ownership:
+  default: 0
+flags: {}

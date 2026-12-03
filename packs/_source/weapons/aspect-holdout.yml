@@ -1,0 +1,50 @@
+_id: muzSTo9TykEcNHhu
+_key: '!items!muzSTo9TykEcNHhu'
+name: Aspect holdout
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: aspect-holdout
+  description: '<p>Concealable. 8 shots per cell.</p><p>Fires elemental cells instead
+    of bullets or a plain beam: the loaded cell sets the damage type and adds its
+    effect whenever a shot does damage. Swapping cells takes your Move. Can''t use
+    ordinary power packs. Choose the loaded cell on the item.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 1800
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: energy-weapons
+  damage: 2d6
+  damageType: energy
+  ap: 2
+  range:
+    short: 10
+    long: 30
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: elemental cell
+    capacity: 8
+    loaded: 8
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - concealable
+effects: []
+folder: null
+sort: 2800
+ownership:
+  default: 0
+flags: {}

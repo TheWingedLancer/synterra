@@ -1,0 +1,47 @@
+_id: q25XJ8XPqmy6WEmn
+_key: '!items!q25XJ8XPqmy6WEmn'
+name: Martial Arts strike
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: martial-arts-strike
+  description: <p>A trained strike or kick using Martial Arts. Your Damage Bonus applies.
+    See Chapter 8 for Martial Arts maneuvers.</p>
+  era: any
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: martial-arts
+  damage: 1d8
+  damageType: kinetic
+  ap: 0
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 200
+ownership:
+  default: 0
+flags: {}

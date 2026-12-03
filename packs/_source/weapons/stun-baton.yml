@@ -1,0 +1,46 @@
+_id: MBo4ZXMM4y71RSsF
+_key: '!items!MBo4ZXMM4y71RSsF'
+name: Stun baton
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: stun-baton
+  description: <p>TOU test or Stunned for 1d3 rounds.</p>
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 300
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: melee
+  damage: 1d6
+  damageType: energy
+  ap: 0
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 2100
+ownership:
+  default: 0
+flags: {}

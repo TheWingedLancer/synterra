@@ -1,0 +1,49 @@
+_id: hzOYC2oh35oWfAV4
+_key: '!items!hzOYC2oh35oWfAV4'
+name: Aspect sidearm
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: aspect-sidearm
+  description: '<p>12 shots per cell.</p><p>Fires elemental cells instead of bullets
+    or a plain beam: the loaded cell sets the damage type and adds its effect whenever
+    a shot does damage. Swapping cells takes your Move. Can''t use ordinary power
+    packs. Choose the loaded cell on the item.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 3000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: energy-weapons
+  damage: 3d6
+  damageType: energy
+  ap: 2
+  range:
+    short: 25
+    long: 80
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: elemental cell
+    capacity: 12
+    loaded: 12
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 2900
+ownership:
+  default: 0
+flags: {}

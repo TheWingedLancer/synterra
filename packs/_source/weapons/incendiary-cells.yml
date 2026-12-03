@@ -1,0 +1,35 @@
+_id: wc2wQ0koUy3dsMcA
+_key: '!items!wc2wQ0koUy3dsMcA'
+name: Incendiary cells
+type: gear
+img: icons/svg/fire.svg
+system:
+  key: incendiary-cells
+  description: '<p>A unit of 3 elemental cells for Aspect pistols. When a shot does
+    damage: Energy. On 2+ net DoS, the target is Burning.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 150
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 3
+    max: 3
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: incendiary
+effects: []
+folder: null
+sort: 3500
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,47 @@
+_id: B7COhfJ3C2KzSWio
+_key: '!items!B7COhfJ3C2KzSWio'
+name: Plasma cutter
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: plasma-cutter
+  description: <p>A tool. Sets fires, and cuts through doors and metal.</p>
+  era: lattice
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 1800
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: melee
+  damage: 2d8
+  damageType: energy
+  ap: 4
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - setsFires
+effects: []
+folder: null
+sort: 2700
+ownership:
+  default: 0
+flags: {}

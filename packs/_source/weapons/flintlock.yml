@@ -1,0 +1,46 @@
+_id: NvU4FzcVvAw0JXRb
+_key: '!items!NvU4FzcVvAw0JXRb'
+name: Flintlock
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: flintlock
+  description: <p>3 actions to reload.</p>
+  era: signal
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: 1500
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 2d8
+  damageType: ballistic
+  ap: 2
+  range:
+    short: 20
+    long: 60
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: firearm
+    capacity: 1
+    loaded: 1
+    perShot: 1
+    reloadActions: 3
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 1200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,46 @@
+_id: f6vDt0vLnjw4QuY3
+_key: '!items!f6vDt0vLnjw4QuY3'
+name: Taser
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: taser
+  description: <p>TOU test or Stunned for 1d3 rounds.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 400
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 1d5
+  damageType: energy
+  ap: 0
+  range:
+    short: 5
+    long: 10
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 2000
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,47 @@
+_id: XFfQON5rZn6UM64r
+_key: '!items!XFfQON5rZn6UM64r'
+name: Longbow
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: longbow
+  description: <p>Your Damage Bonus applies.</p>
+  era: iron
+  enc: 2
+  quantity: 1
+  price:
+    marks: 15
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: archery
+  damage: 1d10
+  damageType: kinetic
+  ap: 1
+  range:
+    short: 50
+    long: 150
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: arrows
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - damageBonus
+effects: []
+folder: null
+sort: 1000
+ownership:
+  default: 0
+flags: {}

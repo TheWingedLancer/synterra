@@ -1,0 +1,36 @@
+_id: gSRCtVgf3krdHEPr
+_key: '!items!gSRCtVgf3krdHEPr'
+name: Corrosive cells
+type: gear
+img: icons/svg/acid.svg
+system:
+  key: corrosive-cells
+  description: '<p>A unit of 3 elemental cells for Aspect pistols. When a shot does
+    damage: Energy. The target is Corroding for 1d3 rounds, and the armor at that
+    location loses 1 point permanently.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 200
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 3
+    max: 3
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: corrosive
+effects: []
+folder: null
+sort: 3700
+ownership:
+  default: 0
+flags: {}

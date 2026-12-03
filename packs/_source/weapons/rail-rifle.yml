@@ -1,0 +1,47 @@
+_id: MdvnzKWr7nYchPid
+_key: '!items!MdvnzKWr7nYchPid'
+name: Rail rifle
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: rail-rifle
+  description: <p>Military.</p><p>Two-handed, needs bracing or an Exo-Rig.</p>
+  era: lattice
+  enc: 3
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 15000
+  restricted: true
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: energy-weapons
+  damage: 3d10
+  damageType: ballistic
+  ap: 8
+  range:
+    short: 100
+    long: 1000
+  reach: 1
+  hands: 2
+  natural: false
+  ammo:
+    kind: power pack
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - braceable
+effects: []
+folder: null
+sort: 2600
+ownership:
+  default: 0
+flags: {}

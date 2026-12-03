@@ -1,0 +1,46 @@
+_id: NJbVjk3vetjL6hZ9
+_key: '!items!NJbVjk3vetjL6hZ9'
+name: Spear
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: spear
+  description: <p>Reach 2 yd. +10 against charges.</p>
+  era: iron
+  enc: 3
+  quantity: 1
+  price:
+    marks: 5
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: melee
+  damage: 1d10
+  damageType: kinetic
+  ap: 1
+  range:
+    short: null
+    long: null
+  reach: 2
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 800
+ownership:
+  default: 0
+flags: {}

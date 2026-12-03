@@ -1,0 +1,35 @@
+_id: kMI1WPpVluWRKLP7
+_key: '!items!kMI1WPpVluWRKLP7'
+name: Power pack
+type: gear
+img: icons/svg/lightning.svg
+system:
+  key: power-pack
+  description: <p>One unit of power for a Lattice energy weapon. Aspect pistols can't
+    use it.</p>
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 100
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: null
+effects: []
+folder: null
+sort: 3400
+ownership:
+  default: 0
+flags: {}

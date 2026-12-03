@@ -1,0 +1,47 @@
+_id: OHbS5IGiWTE0Ulrv
+_key: '!items!OHbS5IGiWTE0Ulrv'
+name: Submachine gun
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: submachine-gun
+  description: '<p>Restricted.</p><p>Burst: +1d6 damage, uses 3 rounds.</p>'
+  era: signal
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: 1500
+    credits: null
+  restricted: true
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 2d6
+  damageType: ballistic
+  ap: 1
+  range:
+    short: 20
+    long: 80
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: firearm
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - burst
+effects: []
+folder: null
+sort: 1600
+ownership:
+  default: 0
+flags: {}

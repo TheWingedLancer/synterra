@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.3.0 (2026-12-03)
+
+### Added
+
+- Weapons compendium: all 30 weapons from Handbook Chapter 7, including the Aspect holdout, sidearm and hand cannon,
+  plus arrows, crossbow bolts, firearm ammunition, power packs and the five elemental cell types.
+- Weapon properties have labels on the item sheet, with two new ones: Damage Bonus applies (the longbow adds the
+  wielder's Damage Bonus) and Area attack.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.2.1 (2026-12-03)
 
 ### Added

@@ -1,0 +1,47 @@
+_id: Yfd6QUo94Dg3iC0N
+_key: '!items!Yfd6QUo94Dg3iC0N'
+name: Fist / kick
+type: weapon
+img: icons/svg/sword.svg
+system:
+  key: fist-kick
+  description: <p>An unarmed strike. Your Damage Bonus applies. With Martial Arts,
+    use the Martial Arts strike instead (1d8).</p>
+  era: any
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: unarmed
+  damage: 1d5
+  damageType: kinetic
+  ap: 0
+  range:
+    short: null
+    long: null
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties: []
+effects: []
+folder: null
+sort: 100
+ownership:
+  default: 0
+flags: {}

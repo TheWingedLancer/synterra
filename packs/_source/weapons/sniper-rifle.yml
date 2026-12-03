@@ -1,0 +1,47 @@
+_id: U30JMguyzKNlSVog
+_key: '!items!U30JMguyzKNlSVog'
+name: Sniper rifle
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: sniper-rifle
+  description: <p>Must be braced or aimed.</p>
+  era: signal
+  enc: 3
+  quantity: 1
+  price:
+    marks: null
+    dollars: 3500
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: firearms
+  damage: 3d8
+  damageType: ballistic
+  ap: 3
+  range:
+    short: 100
+    long: 800
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: firearm
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - braceable
+effects: []
+folder: null
+sort: 1800
+ownership:
+  default: 0
+flags: {}

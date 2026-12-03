@@ -1,0 +1,36 @@
+_id: 0LOuiwmSJ3CcLAhn
+_key: '!items!0LOuiwmSJ3CcLAhn'
+name: Shock cells
+type: gear
+img: icons/svg/lightning.svg
+system:
+  key: shock-cells
+  description: '<p>A unit of 3 elemental cells for Aspect pistols. When a shot does
+    damage: Energy. TOU test or Stunned for 1 round. Double damage against a Drenched
+    target, and Machines test at −20.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 150
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 3
+    max: 3
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  cellType: shock
+effects: []
+folder: null
+sort: 3800
+ownership:
+  default: 0
+flags: {}

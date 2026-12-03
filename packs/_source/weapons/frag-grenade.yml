@@ -1,0 +1,48 @@
+_id: uUwQa9vqTOdgAVUH
+_key: '!items!uUwQa9vqTOdgAVUH'
+name: Frag grenade
+type: weapon
+img: icons/svg/target.svg
+system:
+  key: frag-grenade
+  description: <p>Military only.</p><p>5-yard radius (area attack, Chapter 8). Characters
+    with a military Term can throw it prone with no penalty.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 50
+    credits: null
+  restricted: true
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  skill: thrown-weapons
+  damage: 4d6
+  damageType: ballistic
+  ap: 1
+  range:
+    short: 10
+    long: 30
+  reach: 1
+  hands: 1
+  natural: false
+  ammo:
+    kind: ''
+    capacity: 0
+    loaded: 0
+    perShot: 1
+    reloadActions: 0
+  loadedCell: null
+  resistPenalty: 0
+  properties:
+  - area
+effects: []
+folder: null
+sort: 1900
+ownership:
+  default: 0
+flags: {}
