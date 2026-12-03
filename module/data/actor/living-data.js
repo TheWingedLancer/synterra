@@ -88,6 +88,7 @@ export default class LivingData extends foundry.abstract.TypeDataModel {
     this.bonuses = {
       attributes: zeroes(ATTRIBUTES),
       skills: {},
+      attributeSkills: zeroes(ATTRIBUTES),
       health: 0,
       initiative: 0,
       move: 0,
@@ -140,6 +141,7 @@ export default class LivingData extends foundry.abstract.TypeDataModel {
     };
     this.anchorPointsMax = anchorPointsMax(attr('wil'), this.bonuses.anchorPoints);
 
+    this.#applyArmorPenalties(items);
     for (const item of items) item.system.prepareActorDerived?.(this);
   }
 
@@ -149,6 +151,26 @@ export default class LivingData extends foundry.abstract.TypeDataModel {
       const attribute = this.attributes[key];
       attribute.value =
         attribute.initial === null ? null : attribute.initial + attribute.advances + this.bonuses.attributes[key];
+    }
+  }
+
+  /**
+   * Adds worn armor's skill penalties (chainmail's −10 Stealth, riot gear's −10 to Agility skills) to the skill
+   * bonus buckets. A target is a skill key, or `attr:<attribute>` for every skill based on that attribute.
+   *
+   * @param {Iterable<any>} items - The actor's items.
+   */
+  #applyArmorPenalties(items) {
+    for (const item of items) {
+      if (item.type !== 'armor' || item.system.carried !== 'worn') continue;
+      for (const { target, value } of item.system.skillPenalties) {
+        if (target.startsWith('attr:')) {
+          const key = target.slice(5);
+          if (key in this.bonuses.attributeSkills) this.bonuses.attributeSkills[key] += value;
+        } else {
+          this.bonuses.skills[target] = (this.bonuses.skills[target] ?? 0) + value;
+        }
+      }
     }
   }
 

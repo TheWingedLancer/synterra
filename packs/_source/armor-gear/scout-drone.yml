@@ -1,0 +1,35 @@
+_id: su9Xuuzj0n9Nq6te
+_key: '!items!su9Xuuzj0n9Nq6te'
+name: Scout drone
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: scout-drone
+  description: <p>Flies half a mile and streams video. Uses Drone Command.</p>
+  era: lattice
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 1500
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 3300
+ownership:
+  default: 0
+flags: {}

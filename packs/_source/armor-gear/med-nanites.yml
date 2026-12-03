@@ -1,0 +1,36 @@
+_id: gknltF2OcVLrMbs7
+_key: '!items!gknltF2OcVLrMbs7'
+name: Med-nanites
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: med-nanites
+  description: '<p>Bleeding stops automatically after 1 round. Heal 2 extra Health
+    per day of rest.</p><p>Installing it takes surgery in a proper facility and a
+    day: a Medicine test of the implant''s Era. Mark it Installed on the sheet once
+    it takes. Each Integration point adds 1 permanent Strain and −5 to Tradition and
+    Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 20000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 2
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects: []
+folder: grc97UhGgnJoc8TD
+sort: 5700
+ownership:
+  default: 0
+flags: {}

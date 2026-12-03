@@ -1,0 +1,35 @@
+_id: GuSN216KOHawVARl
+_key: '!items!GuSN216KOHawVARl'
+name: Rations (one day)
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: rations-one-day
+  description: <p>Food and water for one day.</p>
+  era: any
+  enc: 1
+  quantity: 1
+  price:
+    marks: 0.5
+    dollars: 10
+    credits: 30
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,35 @@
+_id: HRhZO6Ux4pf2cTnd
+_key: '!items!HRhZO6Ux4pf2cTnd'
+name: Lantern
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: lantern
+  description: <p>Lights a 10-yard area for a night.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 1
+    dollars: 25
+    credits: 20
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1000
+ownership:
+  default: 0
+flags: {}

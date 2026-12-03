@@ -37,7 +37,8 @@ export default class SkillData extends ItemData {
    */
   prepareActorDerived(actorSystem) {
     const attribute = actorSystem.attributes?.[this.attribute]?.value ?? 0;
-    const bonus = actorSystem.bonuses?.skills?.[this.key] ?? 0;
+    const bonus =
+      (actorSystem.bonuses?.skills?.[this.key] ?? 0) + (actorSystem.bonuses?.attributeSkills?.[this.attribute] ?? 0);
     const adapted = this.adaptedSessions > 0 ? ADAPTED_PENALTY : 0;
     this.rating = attribute + this.training + bonus + adapted;
     this.untrainedRating = untrainedRating(attribute);

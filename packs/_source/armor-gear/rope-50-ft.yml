@@ -1,0 +1,35 @@
+_id: OruUd4WylMTpCeae
+_key: '!items!OruUd4WylMTpCeae'
+name: Rope (50 ft)
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: rope-50-ft
+  description: ''
+  era: iron
+  enc: 2
+  quantity: 1
+  price:
+    marks: 1
+    dollars: 40
+    credits: 30
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 900
+ownership:
+  default: 0
+flags: {}

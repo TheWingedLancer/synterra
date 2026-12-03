@@ -1,0 +1,35 @@
+_id: IRePn29KFskxPKKG
+_key: '!items!IRePn29KFskxPKKG'
+name: Holo-mask
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: holo-mask
+  description: <p>+20 Deceive when disguised. Uses Holo-Craft to program.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 4000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 3100
+ownership:
+  default: 0
+flags: {}

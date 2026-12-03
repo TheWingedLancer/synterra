@@ -1,0 +1,54 @@
+_id: SGSBbBhth5rlBgUS
+_key: '!items!SGSBbBhth5rlBgUS'
+name: Reflex booster
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: reflex-booster
+  description: '<p>+2 Initiative and +10 Dodge.</p><p>Installing it takes surgery
+    in a proper facility and a day: a Medicine test of the implant''s Era. Mark it
+    Installed on the sheet once it takes. Each Integration point adds 1 permanent
+    Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 25000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 2
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects:
+- _id: McKXhbItf9ggkOhD
+  name: Reflex booster
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.initiative
+      type: add
+      value: '2'
+    - key: system.bonuses.skills.dodge
+      type: add
+      value: '10'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+  _key: '!items.effects!SGSBbBhth5rlBgUS.McKXhbItf9ggkOhD'
+folder: grc97UhGgnJoc8TD
+sort: 5300
+ownership:
+  default: 0
+flags: {}

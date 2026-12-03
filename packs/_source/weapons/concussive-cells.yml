@@ -2,7 +2,7 @@ _id: NrIhD0EowQ6f3DjS
 _key: '!items!NrIhD0EowQ6f3DjS'
 name: Concussive cells
 type: gear
-img: icons/svg/sound.svg
+img: icons/svg/deaf.svg
 system:
   key: concussive-cells
   description: '<p>A unit of 3 elemental cells for Aspect pistols. When a shot does

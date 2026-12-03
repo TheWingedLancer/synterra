@@ -1,0 +1,35 @@
+_id: ekWK7kDEd4oQn7vZ
+_key: '!items!ekWK7kDEd4oQn7vZ'
+name: Two-way radio
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: two-way-radio
+  description: <p>Comms up to 3 miles.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 60
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: battery
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2400
+ownership:
+  default: 0
+flags: {}

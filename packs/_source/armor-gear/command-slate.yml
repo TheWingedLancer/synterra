@@ -1,0 +1,36 @@
+_id: uwR6dFNnlYdmbs8b
+_key: '!items!uwR6dFNnlYdmbs8b'
+name: Command slate
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: command-slate
+  description: <p>Controls linked machines, such as harvester rigs and drones. Uses
+    Drone Command or Interface.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 3000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 3500
+ownership:
+  default: 0
+flags: {}

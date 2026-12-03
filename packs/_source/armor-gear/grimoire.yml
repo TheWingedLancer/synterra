@@ -1,0 +1,35 @@
+_id: s5QWVv88P4ymPI3p
+_key: '!items!s5QWVv88P4ymPI3p'
+name: Grimoire
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: grimoire
+  description: <p>Lets you study and unlock spells on an Earth with mana.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 5000
+    dollars: 20000
+    credits: 30000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1800
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,36 @@
+_id: YRlArWEHpAi38U67
+_key: '!items!YRlArWEHpAi38U67'
+name: Med-scanner
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: med-scanner
+  description: <p>+20 to diagnose with Medicine (Lattice), or +10 with any Medicine
+    skill.</p>
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 3000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2900
+ownership:
+  default: 0
+flags: {}

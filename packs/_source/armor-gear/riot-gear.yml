@@ -1,0 +1,41 @@
+_id: i3hA7DbOT15kLTif
+_key: '!items!i3hA7DbOT15kLTif'
+name: Riot gear
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: riot-gear
+  description: <p>−10 to Agility skills.</p><p>Armor carried rather than worn counts
+    double its Enc.</p>
+  era: signal
+  enc: 3
+  quantity: 1
+  price:
+    marks: null
+    dollars: 1500
+    credits: null
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: none
+    charge: null
+  class: medium
+  coverage:
+  - all
+  values:
+    kinetic: 4
+    ballistic: 5
+    energy: 2
+  encUnpowered: null
+  skillPenalties:
+  - target: attr:agi
+    value: -10
+  requiresSkill: ''
+  barding: false
+effects: []
+folder: drrrSNe6Bqj9t4GU
+sort: 500
+ownership:
+  default: 0
+flags: {}

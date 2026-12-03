@@ -1,0 +1,39 @@
+_id: ORHGkoaqaLbkVpfC
+_key: '!items!ORHGkoaqaLbkVpfC'
+name: Heavy leather
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: heavy-leather
+  description: <p>Armor carried rather than worn counts double its Enc.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 15
+    dollars: null
+    credits: null
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: none
+    charge: null
+  class: light
+  coverage:
+  - torso
+  - arms
+  values:
+    kinetic: 2
+    ballistic: 1
+    energy: 1
+  encUnpowered: null
+  skillPenalties: []
+  requiresSkill: ''
+  barding: false
+effects: []
+folder: drrrSNe6Bqj9t4GU
+sort: 100
+ownership:
+  default: 0
+flags: {}

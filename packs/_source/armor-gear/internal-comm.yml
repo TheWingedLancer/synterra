@@ -1,0 +1,36 @@
+_id: jhNP4i82UJj2Qy8e
+_key: '!items!jhNP4i82UJj2Qy8e'
+name: Internal comm
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: internal-comm
+  description: '<p>A radio good to 3 miles, or anywhere on a network. +20 to Language
+    tests for languages it knows. Needs a network for range.</p><p>Installing it takes
+    surgery in a proper facility and a day: a Medicine test of the implant''s Era.
+    Mark it Installed on the sheet once it takes. Each Integration point adds 1 permanent
+    Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 8000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 1
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects: []
+folder: grc97UhGgnJoc8TD
+sort: 4800
+ownership:
+  default: 0
+flags: {}

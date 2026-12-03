@@ -1,0 +1,35 @@
+_id: dqaST5qiD9lV8LjT
+_key: '!items!dqaST5qiD9lV8LjT'
+name: Pocket fabricator
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: pocket-fabricator
+  description: <p>Make one small, simple object per hour with a Nanotech test.</p>
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 12000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 3200
+ownership:
+  default: 0
+flags: {}

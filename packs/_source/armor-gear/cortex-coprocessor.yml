@@ -1,0 +1,36 @@
+_id: txDaMfBvIR4g6dBA
+_key: '!items!txDaMfBvIR4g6dBA'
+name: Cortex coprocessor
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: cortex-coprocessor
+  description: '<p>Counts as the Eidetic Memory Facet, and gives +10 to one chosen
+    INT-based skill. Add the skill bonus as an effect for the skill you choose.</p><p>Installing
+    it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+    Era. Mark it Installed on the sheet once it takes. Each Integration point adds
+    1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 35000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 3
+  implantPower: cell
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects: []
+folder: grc97UhGgnJoc8TD
+sort: 5900
+ownership:
+  default: 0
+flags: {}

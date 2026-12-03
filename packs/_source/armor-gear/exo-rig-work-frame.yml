@@ -1,0 +1,56 @@
+_id: eIwewIJNjVLBu8w3
+_key: '!items!eIwewIJNjVLBu8w3'
+name: Exo-Rig work frame
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: exo-rig-work-frame
+  description: <p>+20 STR. Needs the Exo-Rig skill and a power cell. Built for labor,
+    not combat. Enc 8 if unpowered.</p><p>Armor carried rather than worn counts double
+    its Enc.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 20000
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  class: heavy
+  coverage:
+  - all
+  values:
+    kinetic: 6
+    ballistic: 4
+    energy: 4
+  encUnpowered: 8
+  skillPenalties: []
+  requiresSkill: exo-rig
+  barding: false
+effects:
+- _id: FpW7vK8jFLyblnbG
+  name: Exo-Rig strength
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.attributes.str
+      type: add
+      value: '20'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+  _key: '!items.effects!eIwewIJNjVLBu8w3.FpW7vK8jFLyblnbG'
+folder: drrrSNe6Bqj9t4GU
+sort: 800
+ownership:
+  default: 0
+flags: {}

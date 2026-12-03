@@ -1,0 +1,31 @@
+_id: 7ZlVhHMh5OV17Axw
+_key: '!items!7ZlVhHMh5OV17Axw'
+name: Shoulder bag or satchel
+type: container
+img: icons/svg/chest.svg
+system:
+  key: shoulder-bag-or-satchel
+  description: '<p>Anything inside counts as Enc 0: only the container''s own Enc
+    counts. Items of Enc 3 or more don''t fit in any container.</p>'
+  era: any
+  enc: 1
+  quantity: 1
+  price:
+    marks: 0.5
+    dollars: 40
+    credits: 30
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  capacity: 4
+  accepts: any
+  mountedOnly: false
+effects: []
+folder: yYOYGQZAWdcej1cp
+sort: 3700
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,35 @@
+_id: mfU9dZ2JwtIcDH07
+_key: '!items!mfU9dZ2JwtIcDH07'
+name: Toolkit
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: toolkit
+  description: <p>Needed for Mechanics and Electronics. Without it, −20.</p>
+  era: signal
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: 150
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: mechanics
+    penaltyWithout: -20
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2200
+ownership:
+  default: 0
+flags: {}

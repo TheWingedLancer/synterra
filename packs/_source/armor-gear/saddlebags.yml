@@ -1,0 +1,32 @@
+_id: WaSIQpLGnGUbKXlb
+_key: '!items!WaSIQpLGnGUbKXlb'
+name: Saddlebags
+type: container
+img: icons/svg/chest.svg
+system:
+  key: saddlebags
+  description: '<p>Only while on a mount or vehicle.</p><p>Anything inside counts
+    as Enc 0: only the container''s own Enc counts. Items of Enc 3 or more don''t
+    fit in any container.</p>'
+  era: iron
+  enc: 0
+  quantity: 1
+  price:
+    marks: 3
+    dollars: 150
+    credits: 100
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  capacity: 12
+  accepts: any
+  mountedOnly: true
+effects: []
+folder: yYOYGQZAWdcej1cp
+sort: 4000
+ownership:
+  default: 0
+flags: {}

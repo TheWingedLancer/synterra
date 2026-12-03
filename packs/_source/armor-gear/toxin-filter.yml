@@ -1,0 +1,54 @@
+_id: F10fmz20WrtuOAEY
+_key: '!items!F10fmz20WrtuOAEY'
+name: Toxin filter
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: toxin-filter
+  description: '<p>+20 to resist poison and disease.</p><p>Installing it takes surgery
+    in a proper facility and a day: a Medicine test of the implant''s Era. Mark it
+    Installed on the sheet once it takes. Each Integration point adds 1 permanent
+    Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 10000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 1
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects:
+- _id: pfrBNTEV1U61J2Z9
+  name: Toxin filter
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.resist.poison
+      type: add
+      value: '20'
+    - key: system.bonuses.resist.disease
+      type: add
+      value: '20'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+  _key: '!items.effects!F10fmz20WrtuOAEY.pfrBNTEV1U61J2Z9'
+folder: grc97UhGgnJoc8TD
+sort: 5000
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,35 @@
+_id: iZ7doQnAzOV9hxGD
+_key: '!items!iZ7doQnAzOV9hxGD'
+name: Cyber-arm
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: cyber-arm
+  description: '<p>+20 STR for actions with that arm, and armor 4 on that arm.</p><p>Installing
+    it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+    Era. Mark it Installed on the sheet once it takes. Each Integration point adds
+    1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 20000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 2
+  implantPower: cell
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects: []
+folder: grc97UhGgnJoc8TD
+sort: 5500
+ownership:
+  default: 0
+flags: {}

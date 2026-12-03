@@ -1,0 +1,39 @@
+_id: UaY7TkO4QYTEzUOM
+_key: '!items!UaY7TkO4QYTEzUOM'
+name: Kevlar vest
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: kevlar-vest
+  description: <p>Concealable.</p><p>Armor carried rather than worn counts double
+    its Enc.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 800
+    credits: null
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: none
+    charge: null
+  class: light
+  coverage:
+  - torso
+  values:
+    kinetic: 2
+    ballistic: 6
+    energy: 1
+  encUnpowered: null
+  skillPenalties: []
+  requiresSkill: ''
+  barding: false
+effects: []
+folder: drrrSNe6Bqj9t4GU
+sort: 400
+ownership:
+  default: 0
+flags: {}

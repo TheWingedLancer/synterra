@@ -1,0 +1,31 @@
+_id: CVqrFaluzMPoZPwq
+_key: '!items!CVqrFaluzMPoZPwq'
+name: Backpack
+type: container
+img: icons/svg/chest.svg
+system:
+  key: backpack
+  description: '<p>Anything inside counts as Enc 0: only the container''s own Enc
+    counts. Items of Enc 3 or more don''t fit in any container.</p>'
+  era: any
+  enc: 2
+  quantity: 1
+  price:
+    marks: 2
+    dollars: 80
+    credits: 60
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  capacity: 10
+  accepts: any
+  mountedOnly: false
+effects: []
+folder: yYOYGQZAWdcej1cp
+sort: 3900
+ownership:
+  default: 0
+flags: {}

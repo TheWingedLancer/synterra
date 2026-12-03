@@ -1,0 +1,35 @@
+_id: RBdnOreaBxQ3WVP2
+_key: '!items!RBdnOreaBxQ3WVP2'
+name: Neural jack
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: neural-jack
+  description: <p>Needed for Interface.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 2000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: interface
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 3000
+ownership:
+  default: 0
+flags: {}

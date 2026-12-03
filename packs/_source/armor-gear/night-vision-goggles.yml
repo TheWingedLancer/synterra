@@ -1,0 +1,35 @@
+_id: Wap3b6FqzAS1Ofrx
+_key: '!items!Wap3b6FqzAS1Ofrx'
+name: Night-vision goggles
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: night-vision-goggles
+  description: <p>No darkness penalty. 8 hours of battery.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 3000
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: battery
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2600
+ownership:
+  default: 0
+flags: {}

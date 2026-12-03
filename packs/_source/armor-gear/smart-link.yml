@@ -1,0 +1,35 @@
+_id: HeJmy1AZUGSePJbj
+_key: '!items!HeJmy1AZUGSePJbj'
+name: Smart-link
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: smart-link
+  description: '<p>+10 to Firearms and Energy Weapons with a linked weapon.</p><p>Installing
+    it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+    Era. Mark it Installed on the sheet once it takes. Each Integration point adds
+    1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 10000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 1
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects: []
+folder: grc97UhGgnJoc8TD
+sort: 4900
+ownership:
+  default: 0
+flags: {}

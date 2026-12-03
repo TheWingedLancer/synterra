@@ -1,0 +1,36 @@
+_id: 0UwWWAV01LdbYBfi
+_key: '!items!0UwWWAV01LdbYBfi'
+name: Translator earpiece
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: translator-earpiece
+  description: <p>+20 to Language tests for languages it knows. Learns a new one in
+    a week.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 1000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 3400
+ownership:
+  default: 0
+flags: {}

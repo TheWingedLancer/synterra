@@ -1,0 +1,35 @@
+_id: zt35vOrUjilM82so
+_key: '!items!zt35vOrUjilM82so'
+name: Medical kit
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: medical-kit
+  description: <p>+10 First Aid. 10 uses.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 50
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 10
+    max: 10
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2000
+ownership:
+  default: 0
+flags: {}

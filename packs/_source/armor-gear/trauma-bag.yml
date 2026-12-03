@@ -1,0 +1,35 @@
+_id: SQm3HO6Hha8prpAd
+_key: '!items!SQm3HO6Hha8prpAd'
+name: Trauma bag
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: trauma-bag
+  description: <p>+10 Medicine (Signal).</p>
+  era: signal
+  enc: 2
+  quantity: 1
+  price:
+    marks: null
+    dollars: 400
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2100
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,43 @@
+_id: D7XqSmp6YPbJ7eqA
+_key: '!items!D7XqSmp6YPbJ7eqA'
+name: Chainmail
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: chainmail
+  description: <p>−10 Stealth.</p><p>Armor carried rather than worn counts double
+    its Enc.</p>
+  era: iron
+  enc: 3
+  quantity: 1
+  price:
+    marks: 100
+    dollars: null
+    credits: null
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: none
+    charge: null
+  class: medium
+  coverage:
+  - torso
+  - arms
+  - legs
+  values:
+    kinetic: 4
+    ballistic: 2
+    energy: 1
+  encUnpowered: null
+  skillPenalties:
+  - target: stealth
+    value: -10
+  requiresSkill: ''
+  barding: false
+effects: []
+folder: drrrSNe6Bqj9t4GU
+sort: 200
+ownership:
+  default: 0
+flags: {}

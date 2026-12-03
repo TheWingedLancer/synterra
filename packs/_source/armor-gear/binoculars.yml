@@ -1,0 +1,35 @@
+_id: 51cpXZcJQ4gF60KA
+_key: '!items!51cpXZcJQ4gF60KA'
+name: Binoculars
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: binoculars
+  description: <p>+10 Awareness at long range.</p>
+  era: signal
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: 150
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2500
+ownership:
+  default: 0
+flags: {}

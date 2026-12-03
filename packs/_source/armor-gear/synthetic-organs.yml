@@ -1,0 +1,51 @@
+_id: hrveGAsKWA76g0yT
+_key: '!items!hrveGAsKWA76g0yT'
+name: Synthetic organs
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: synthetic-organs
+  description: '<p>+10 Endurance, and ignore your first level of Fatigue.</p><p>Installing
+    it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+    Era. Mark it Installed on the sheet once it takes. Each Integration point adds
+    1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 20000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 2
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects:
+- _id: MvzbdTaBbrpq0NcW
+  name: Synthetic organs
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.endurance
+      type: add
+      value: '10'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+  _key: '!items.effects!hrveGAsKWA76g0yT.MvzbdTaBbrpq0NcW'
+folder: grc97UhGgnJoc8TD
+sort: 5800
+ownership:
+  default: 0
+flags: {}

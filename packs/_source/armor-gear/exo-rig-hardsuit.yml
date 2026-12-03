@@ -1,0 +1,55 @@
+_id: A4dOfg7LBnrLmEte
+_key: '!items!A4dOfg7LBnrLmEte'
+name: Exo-Rig hardsuit
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: exo-rig-hardsuit
+  description: <p>Military. +20 STR. Needs the Exo-Rig skill and a power cell. Enc
+    10 if unpowered.</p><p>Armor carried rather than worn counts double its Enc.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 60000
+  restricted: true
+  carried: worn
+  containerId: null
+  power:
+    type: cell
+    charge: null
+  class: heavy
+  coverage:
+  - all
+  values:
+    kinetic: 10
+    ballistic: 10
+    energy: 8
+  encUnpowered: 10
+  skillPenalties: []
+  requiresSkill: exo-rig
+  barding: false
+effects:
+- _id: YgWOXhBCHXBjxgZh
+  name: Exo-Rig strength
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.attributes.str
+      type: add
+      value: '20'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+  _key: '!items.effects!A4dOfg7LBnrLmEte.YgWOXhBCHXBjxgZh'
+folder: drrrSNe6Bqj9t4GU
+sort: 700
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,43 @@
+_id: EIrHvOApzuHNaOwP
+_key: '!items!EIrHvOApzuHNaOwP'
+name: Plate
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: plate
+  description: <p>−20 Stealth, −10 Athletics.</p><p>Armor carried rather than worn
+    counts double its Enc.</p>
+  era: iron
+  enc: 5
+  quantity: 1
+  price:
+    marks: 400
+    dollars: null
+    credits: null
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: none
+    charge: null
+  class: heavy
+  coverage:
+  - all
+  values:
+    kinetic: 6
+    ballistic: 3
+    energy: 2
+  encUnpowered: null
+  skillPenalties:
+  - target: stealth
+    value: -20
+  - target: athletics
+    value: -10
+  requiresSkill: ''
+  barding: false
+effects: []
+folder: drrrSNe6Bqj9t4GU
+sort: 300
+ownership:
+  default: 0
+flags: {}

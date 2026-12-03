@@ -1,0 +1,35 @@
+_id: WJwKo4qFgzxT7nhB
+_key: '!items!WJwKo4qFgzxT7nhB'
+name: Artisan's tools
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: artisans-tools
+  description: <p>Needed for Craft (Iron). Without them, −20.</p>
+  era: iron
+  enc: 2
+  quantity: 1
+  price:
+    marks: 15
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: craft-iron
+    penaltyWithout: -20
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1500
+ownership:
+  default: 0
+flags: {}

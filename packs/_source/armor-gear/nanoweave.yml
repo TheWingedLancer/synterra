@@ -1,0 +1,39 @@
+_id: OFg1wC2RTi0l35l3
+_key: '!items!OFg1wC2RTi0l35l3'
+name: Nanoweave
+type: armor
+img: icons/svg/shield.svg
+system:
+  key: nanoweave
+  description: <p>Looks like normal clothing.</p><p>Armor carried rather than worn
+    counts double its Enc.</p>
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 6000
+  restricted: false
+  carried: worn
+  containerId: null
+  power:
+    type: none
+    charge: null
+  class: light
+  coverage:
+  - all
+  values:
+    kinetic: 4
+    ballistic: 5
+    energy: 4
+  encUnpowered: null
+  skillPenalties: []
+  requiresSkill: ''
+  barding: false
+effects: []
+folder: drrrSNe6Bqj9t4GU
+sort: 600
+ownership:
+  default: 0
+flags: {}

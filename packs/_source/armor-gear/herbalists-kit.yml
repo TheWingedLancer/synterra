@@ -1,0 +1,35 @@
+_id: VCty1a4io4FuyeR5
+_key: '!items!VCty1a4io4FuyeR5'
+name: Herbalist's kit
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: herbalists-kit
+  description: <p>+10 Herbalism.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 5
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1400
+ownership:
+  default: 0
+flags: {}

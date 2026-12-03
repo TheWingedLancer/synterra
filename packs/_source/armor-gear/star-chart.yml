@@ -1,0 +1,35 @@
+_id: VlqhYVP4SaS673AV
+_key: '!items!VlqhYVP4SaS673AV'
+name: Star chart
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: star-chart
+  description: <p>+10 Navigation (Iron).</p>
+  era: iron
+  enc: 0
+  quantity: 1
+  price:
+    marks: 3
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1700
+ownership:
+  default: 0
+flags: {}

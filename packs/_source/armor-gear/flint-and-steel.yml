@@ -1,0 +1,35 @@
+_id: mGWHd6iAbcbWpb2f
+_key: '!items!mGWHd6iAbcbWpb2f'
+name: Flint and steel
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: flint-and-steel
+  description: ''
+  era: iron
+  enc: 0
+  quantity: 1
+  price:
+    marks: 0.25
+    dollars: 10
+    credits: 10
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1100
+ownership:
+  default: 0
+flags: {}

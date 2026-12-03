@@ -1,0 +1,35 @@
+_id: q9hxhlMCoqxqqguv
+_key: '!items!q9hxhlMCoqxqqguv'
+name: Healer's satchel
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: healers-satchel
+  description: <p>+10 First Aid and Medicine (Iron). 10 uses.</p>
+  era: iron
+  enc: 1
+  quantity: 1
+  price:
+    marks: 5
+    dollars: null
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 10
+    max: 10
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1300
+ownership:
+  default: 0
+flags: {}

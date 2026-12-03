@@ -1,0 +1,31 @@
+_id: mkHsmW6vtJ3GUlqe
+_key: '!items!mkHsmW6vtJ3GUlqe'
+name: Belt pouch
+type: container
+img: icons/svg/chest.svg
+system:
+  key: belt-pouch
+  description: '<p>Enc 1 items only.</p><p>Anything inside counts as Enc 0: only the
+    container''s own Enc counts. Items of Enc 3 or more don''t fit in any container.</p>'
+  era: any
+  enc: 0
+  quantity: 1
+  price:
+    marks: 0.25
+    dollars: 20
+    credits: 15
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  capacity: 2
+  accepts: smallOnly
+  mountedOnly: false
+effects: []
+folder: yYOYGQZAWdcej1cp
+sort: 3600
+ownership:
+  default: 0
+flags: {}

@@ -87,25 +87,26 @@ Foundry prepares an actor in this order, and the models rely on it:
 
 ### Shared by character, npc and creature (`LivingData`)
 
-| Path                                         | Stored or derived                      | Rule                                                                                            |
-| -------------------------------------------- | -------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| `attributes.<key>.initial`, `.advances`      | Stored                                 | Keys `str agi tou per int wil pre res`. `initial: null` = none (a machine's WIL). Advances 0–10 |
-| `attributes.<key>.value`                     | Derived                                | initial + advances + `bonuses.attributes.<key>`                                                 |
-| `health.value` / `health.max`                | Stored / derived                       | Max = TOU ÷ 2 + STR ÷ 10 + `bonuses.health`                                                     |
-| `damageBonus`, `initiative`                  | Derived                                | STR tens − 2 (min 0); AGI ÷ 10 + PER ÷ 10 + bonus. Combat rolls `1d10 + @initiative`            |
-| `movement.walk`                              | Derived (stored for `fixed` creatures) | (AGI ÷ 10 + 4) × mode multiplier + bonus, then encumbrance and Fatigue                          |
-| `movement.fly`, `.swim`, `.climb`, `.burrow` | Stored, nullable                       | Only where they apply                                                                           |
-| `strain.value` / `.permanent` / `.threshold` | Stored / derived / derived             | Permanent = installed Integration; threshold = (WIL + RES) ÷ 10                                 |
-| `fatigue`                                    | Stored                                 | 0–4                                                                                             |
-| `size`, `bodyPlan`                           | Stored                                 | Size scale; body plan picks the hit-location table                                              |
-| `carry.limit`, `.total`, `.state`            | Derived                                | (STR + TOU) ÷ 5 × multiplier, Fatigue adjustment; Chapter 7 states                              |
-| `armor.<location>`                           | Derived                                | Best worn piece per type + natural armor + `bonuses.armor.all`                                  |
-| `psychicArmor`                               | Derived                                | WIL ÷ 10                                                                                        |
-| `integration.used`, `.limit`                 | Derived                                | Installed cyberware; TOU ÷ 10                                                                   |
-| `bloodied`, `down`                           | Derived                                | Drive the automatic statuses                                                                    |
-| `penalties.*`                                | Derived                                | `strain`, `fatigue`, `encumbranceAgility`, `encumbrancePhysical`, `bloodied`                    |
-| `anchorPointsMax`                            | Derived                                | WIL ÷ 10, min 2, + bonus                                                                        |
-| `notes`                                      | Stored                                 | Rich text                                                                                       |
+| Path                                         | Stored or derived                      | Rule                                                                                                                   |
+| -------------------------------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `attributes.<key>.initial`, `.advances`      | Stored                                 | Keys `str agi tou per int wil pre res`. `initial: null` = none (a machine's WIL). Advances 0–10                        |
+| `attributes.<key>.value`                     | Derived                                | initial + advances + `bonuses.attributes.<key>`                                                                        |
+| `health.value` / `health.max`                | Stored / derived                       | Max = TOU ÷ 2 + STR ÷ 10 + `bonuses.health`                                                                            |
+| `damageBonus`, `initiative`                  | Derived                                | STR tens − 2 (min 0); AGI ÷ 10 + PER ÷ 10 + bonus. Combat rolls `1d10 + @initiative`                                   |
+| `movement.walk`                              | Derived (stored for `fixed` creatures) | (AGI ÷ 10 + 4) × mode multiplier + bonus, then encumbrance and Fatigue                                                 |
+| `movement.fly`, `.swim`, `.climb`, `.burrow` | Stored, nullable                       | Only where they apply                                                                                                  |
+| `strain.value` / `.permanent` / `.threshold` | Stored / derived / derived             | Permanent = installed Integration; threshold = (WIL + RES) ÷ 10                                                        |
+| `fatigue`                                    | Stored                                 | 0–4                                                                                                                    |
+| `size`, `bodyPlan`                           | Stored                                 | Size scale; body plan picks the hit-location table                                                                     |
+| `carry.limit`, `.total`, `.state`            | Derived                                | (STR + TOU) ÷ 5 × multiplier, Fatigue adjustment; Chapter 7 states                                                     |
+| `armor.<location>`                           | Derived                                | Best worn piece per type + natural armor + `bonuses.armor.all`                                                         |
+| `bonuses.attributeSkills.<attr>`             | Derived                                | Worn armor's `attr:<attr>` skill penalties (riot gear's −10 to Agility skills), added to every skill on that attribute |
+| `psychicArmor`                               | Derived                                | WIL ÷ 10                                                                                                               |
+| `integration.used`, `.limit`                 | Derived                                | Installed cyberware; TOU ÷ 10                                                                                          |
+| `bloodied`, `down`                           | Derived                                | Drive the automatic statuses                                                                                           |
+| `penalties.*`                                | Derived                                | `strain`, `fatigue`, `encumbranceAgility`, `encumbrancePhysical`, `bloodied`                                           |
+| `anchorPointsMax`                            | Derived                                | WIL ÷ 10, min 2, + bonus                                                                                               |
+| `notes`                                      | Stored                                 | Rich text                                                                                                              |
 
 ### character
 
@@ -164,11 +165,12 @@ Skills the actor doesn't own are looked up by key in the Skills compendium (`syn
 
 Pack source is YAML under `packs/_source/<pack>/`, one file per document named after its `key`. Document ids are fixed 16-character strings derived from the key, so they never change between builds. `npm run packs:compile` builds the LevelDB packs into `packs/<pack>/`, which git ignores.
 
-| Pack            | Type | Contents                                                                                                                           |
-| --------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| `skills`        | Item | Every Universal and Era skill from the Player's Handbook, Chapter 5, plus Natural Weapons, the five Traditions and six Disciplines |
-| `spells-powers` | Item | All 208 spells and powers from Handbook Chapter 11, in a folder per Tradition and Discipline, in Chain and Tier order              |
-| `weapons`       | Item | The Chapter 7 weapon table and Aspect pistols (`weapon`), plus ammunition units, power packs and the five elemental cells (`gear`) |
+| Pack            | Type | Contents                                                                                                                                               |
+| --------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `skills`        | Item | Every Universal and Era skill from the Player's Handbook, Chapter 5, plus Natural Weapons, the five Traditions and six Disciplines                     |
+| `armor-gear`    | Item | Chapter 7 armor, gear and containers, and the Chapter 17 implants, in four folders. Implants and Exo-Rigs carry Active Effects for their fixed bonuses |
+| `spells-powers` | Item | All 208 spells and powers from Handbook Chapter 11, in a folder per Tradition and Discipline, in Chain and Tier order                                  |
+| `weapons`       | Item | The Chapter 7 weapon table and Aspect pistols (`weapon`), plus ammunition units, power packs and the five elemental cells (`gear`)                     |
 
 ## Earths and the Drift
 

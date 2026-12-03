@@ -1,0 +1,36 @@
+_id: 2P7ujQcgCHUu1D5T
+_key: '!items!2P7ujQcgCHUu1D5T'
+name: Smartphone
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: smartphone
+  description: <p>+10 Research (Signal) where a network exists. A camera, a light
+    and a clock anywhere.</p>
+  era: signal
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: 800
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: battery
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2300
+ownership:
+  default: 0
+flags: {}

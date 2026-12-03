@@ -1,0 +1,35 @@
+_id: vhGUJrKUwYHeDOIR
+_key: '!items!vhGUJrKUwYHeDOIR'
+name: Nanomed injector
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: nanomed-injector
+  description: '<p>One use: heal 1d10 Health instantly and stop bleeding.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 500
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: 1
+    max: 1
+  toolFor:
+    skill: ''
+    penaltyWithout: 0
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 2800
+ownership:
+  default: 0
+flags: {}

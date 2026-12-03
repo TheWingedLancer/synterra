@@ -1,0 +1,35 @@
+_id: Fp1h6C9r126VnH7D
+_key: '!items!Fp1h6C9r126VnH7D'
+name: Lockpicks
+type: gear
+img: icons/svg/item-bag.svg
+system:
+  key: lockpicks
+  description: <p>Needed for Lockcraft. Without them, −20.</p>
+  era: iron
+  enc: 0
+  quantity: 1
+  price:
+    marks: 5
+    dollars: 40
+    credits: 60
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  uses:
+    value: null
+    max: null
+  toolFor:
+    skill: lockcraft
+    penaltyWithout: -20
+  ammoKind: null
+  cellType: null
+effects: []
+folder: U7xbhB59qTAaVoUh
+sort: 1600
+ownership:
+  default: 0
+flags: {}

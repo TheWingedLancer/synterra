@@ -1,0 +1,31 @@
+_id: Yn0oLfxMWmM2ry9A
+_key: '!items!Yn0oLfxMWmM2ry9A'
+name: Smart-pack
+type: container
+img: icons/svg/chest.svg
+system:
+  key: smart-pack
+  description: '<p>Self-balancing frame.</p><p>Anything inside counts as Enc 0: only
+    the container''s own Enc counts. Items of Enc 3 or more don''t fit in any container.</p>'
+  era: lattice
+  enc: 1
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 600
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  capacity: 12
+  accepts: any
+  mountedOnly: false
+effects: []
+folder: yYOYGQZAWdcej1cp
+sort: 4200
+ownership:
+  default: 0
+flags: {}

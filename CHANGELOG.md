@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.6.0 (2026-12-03)
+
+### Added
+
+- Armor and Gear compendium, in four folders: 8 armors, 27 pieces of gear and 7 containers from Handbook Chapter 7,
+  and the 17 implants from Chapter 17.
+- Implants with fixed bonuses apply them automatically once installed: Muscle-weave (+10 STR), Reflex booster
+  (+2 Initiative, +10 Dodge), Subdermal armor (+2 Kinetic and Ballistic everywhere), Synthetic organs (+10
+  Endurance) and Toxin filter (+20 against poison and disease). Exo-Rigs add +20 STR while worn and powered.
+- Worn armor's skill penalties now reduce skill ratings: chainmail −10 Stealth, plate −20 Stealth and −10
+  Athletics, riot gear −10 to every Agility skill.
+- Tools record the skill they're needed for (lockpicks for Lockcraft, the toolkit for Mechanics and so on), and
+  kits with limited uses (healer's satchel, medical kit, nanomed injector) track them.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.5.1 (2026-12-03)
 
 ### Fixed

@@ -1,0 +1,31 @@
+_id: bvFiDcC9FyPSioFm
+_key: '!items!bvFiDcC9FyPSioFm'
+name: Military rucksack
+type: container
+img: icons/svg/chest.svg
+system:
+  key: military-rucksack
+  description: '<p>Anything inside counts as Enc 0: only the container''s own Enc
+    counts. Items of Enc 3 or more don''t fit in any container.</p>'
+  era: signal
+  enc: 3
+  quantity: 1
+  price:
+    marks: null
+    dollars: 250
+    credits: null
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  capacity: 15
+  accepts: any
+  mountedOnly: false
+effects: []
+folder: yYOYGQZAWdcej1cp
+sort: 4100
+ownership:
+  default: 0
+flags: {}

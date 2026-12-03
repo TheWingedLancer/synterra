@@ -1,0 +1,51 @@
+_id: GzARDF7rC5tYP3ia
+_key: '!items!GzARDF7rC5tYP3ia'
+name: Muscle-weave
+type: cyberware
+img: icons/svg/aura.svg
+system:
+  key: muscle-weave
+  description: '<p>+10 STR. Your Damage Bonus and Carry Limit change with it.</p><p>Installing
+    it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+    Era. Mark it Installed on the sheet once it takes. Each Integration point adds
+    1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+  era: lattice
+  enc: 0
+  quantity: 1
+  price:
+    marks: null
+    dollars: null
+    credits: 20000
+  restricted: false
+  carried: carried
+  containerId: null
+  power:
+    type: none
+    charge: null
+  integration: 2
+  implantPower: bio
+  location: ''
+  installed: false
+  recoveringUntil: null
+effects:
+- _id: KXTZ1e7XjCQSaHTo
+  name: Muscle-weave
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.attributes.str
+      type: add
+      value: '10'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+  _key: '!items.effects!GzARDF7rC5tYP3ia.KXTZ1e7XjCQSaHTo'
+folder: grc97UhGgnJoc8TD
+sort: 5400
+ownership:
+  default: 0
+flags: {}
