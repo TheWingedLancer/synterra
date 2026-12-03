@@ -37,6 +37,12 @@ npm run check          # lint, format check and unit tests
 npm run packs:compile  # build compendium packs from packs/_source/
 ```
 
+### Releasing
+
+Raise `version` in `system.json`, add a matching `CHANGELOG.md` entry, and push to `main`. The Release workflow
+runs the checks, compiles the packs and publishes `v<version>` with `system.json` and `synterra.zip`. Pushes that don't
+change the version publish nothing.
+
 - Architecture and data model: [docs/architecture.md](docs/architecture.md)
 - Testing approach: [docs/testing.md](docs/testing.md)
 - Decisions: [docs/adrs/](docs/adrs/)
