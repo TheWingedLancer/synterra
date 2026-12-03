@@ -12,6 +12,8 @@ body.synterra-ui {
   --synterra-blue-600: #2c5a96;
   --synterra-blue-500: #3a6fb3;
   --synterra-blue-400: #5a8bc9;
+  --synterra-blue-input: #3466a6;
+  --synterra-blue-card: #3b6fae;
   --synterra-silver-100: #eef1f5;
   --synterra-silver-200: #d9dee6;
   --synterra-silver-300: #c0c7d1;
@@ -75,7 +77,7 @@ body.synterra-ui.theme-light {
   --button-hover-background-color: var(--synterra-blue-500);
   --button-hover-border-color: var(--synterra-silver-300);
   --button-hover-text-color: var(--synterra-silver-100);
-  --input-background-color: rgb(14 30 52 / 55%);
+  --input-background-color: var(--synterra-blue-input);
   --input-border-color: var(--synterra-silver-500);
   --input-text-color: var(--synterra-silver-100);
   --input-placeholder-color: var(--synterra-silver-500);
@@ -128,7 +130,7 @@ body.synterra-ui .chat-form {
 }
 
 body.synterra-ui .chat-message {
-  background: var(--synterra-blue-800);
+  background: var(--synterra-blue-card);
   color: var(--synterra-silver-200);
   border-color: var(--synterra-silver-500);
 }
@@ -139,7 +141,13 @@ body.synterra-ui .chat-message .message-sender {
 }
 
 body.synterra-ui .chat-message.whisper {
-  background: var(--synterra-blue-900);
+  background: var(--synterra-blue-600);
+}
+
+body.synterra-ui .chat-message .dice-roll .dice-total,
+body.synterra-ui .chat-message .dice-roll .dice-formula {
+  background: var(--synterra-blue-700);
+  color: var(--synterra-silver-100);
 }
 
 /* Directory lists */
@@ -171,6 +179,32 @@ body.synterra-ui input,
 body.synterra-ui select,
 body.synterra-ui textarea {
   color: var(--synterra-silver-100);
+}
+
+/* Fields you can fill in stand out from the window in a lighter blue. */
+body.synterra-ui input:not([type='checkbox'], [type='radio'], [type='range'], [type='color'], [type='file']),
+body.synterra-ui select,
+body.synterra-ui textarea {
+  background: var(--synterra-blue-input);
+  border: 1px solid var(--synterra-silver-500);
+  border-radius: 3px;
+}
+
+body.synterra-ui input:disabled,
+body.synterra-ui select:disabled,
+body.synterra-ui textarea:disabled {
+  background: transparent;
+  border-color: transparent;
+}
+
+body.synterra-ui input::placeholder {
+  color: var(--synterra-silver-400);
+}
+
+body.synterra-ui input:focus,
+body.synterra-ui select:focus,
+body.synterra-ui textarea:focus {
+  outline: 1px solid var(--synterra-silver-300);
 }
 
 body.synterra-ui select option {

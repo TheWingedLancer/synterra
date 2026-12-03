@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.1 (2026-12-03)
+
+### Changed
+
+- Synterra blue: chat messages use a lighter blue, and every field you can type in or pick from (Health, Strain,
+  Anchor Points, Fatigue and the rest) has a lighter blue box so it stands out from the window. Locked fields stay
+  plain.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.4.0 (2026-12-03)
 
 ### Added
