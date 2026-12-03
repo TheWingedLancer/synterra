@@ -5,8 +5,8 @@ type: skill
 img: icons/svg/book.svg
 system:
   key: lockcraft
-  description: <p>Mechanical locks on any Earth, from a medieval padlock to a modern deadbolt. Electronic locks, keypads and
-    alarms need Security Systems.</p>
+  description: <p>Mechanical locks on any Earth, from a medieval padlock to a modern
+    deadbolt. Electronic locks, keypads and alarms need Security Systems.</p>
   category: general
   era: universal
   attribute: agi
@@ -16,8 +16,8 @@ system:
   adaptedSessions: 0
   learningTick: false
 effects: []
-folder: null
-sort: 0
+folder: Gl8tvOumBdUSRg1M
+sort: 4600
 ownership:
   default: 0
 flags: {}

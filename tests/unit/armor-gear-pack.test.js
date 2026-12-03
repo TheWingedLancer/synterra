@@ -13,9 +13,9 @@ const items = docs.filter(({ doc }) => doc._key.startsWith('!items!')).map(({ do
 const byKey = Object.fromEntries(items.map((doc) => [doc.system.key, doc]));
 const ofType = (type) => items.filter((doc) => doc.type === type);
 const skillKeys = new Set(
-  readdirSync('packs/_source/skills').map(
-    (name) => parse(readFileSync(path.join('packs/_source/skills', name), 'utf8')).system.key,
-  ),
+  readdirSync('packs/_source/skills')
+    .filter((name) => !name.startsWith('_folder'))
+    .map((name) => parse(readFileSync(path.join('packs/_source/skills', name), 'utf8')).system.key),
 );
 const BONUS_KEY =
   /^system\.bonuses\.(attributes\.(str|agi|tou|int|per|wil|res|cha)|skills\.[a-z-]+|initiative|resist\.(poison|disease)|armor\.all\.(kinetic|ballistic|energy))$/;
@@ -23,7 +23,7 @@ const BONUS_KEY =
 describe('Armor and Gear compendium source', () => {
   it('holds the Chapter 7 armor, gear and containers, and the Chapter 17 implants', () => {
     expect(ofType('armor')).toHaveLength(8);
-    expect(ofType('gear')).toHaveLength(27);
+    expect(ofType('gear')).toHaveLength(28);
     expect(ofType('container')).toHaveLength(7);
     expect(ofType('cyberware')).toHaveLength(17);
   });

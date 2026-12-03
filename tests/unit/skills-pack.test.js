@@ -6,7 +6,7 @@ import { parse } from 'yaml';
 import { ATTRIBUTES, SKILL_CATEGORIES, SKILL_ERAS } from '../../module/constants.js';
 
 const DIR = 'packs/_source/skills';
-const files = readdirSync(DIR).filter((name) => name.endsWith('.yml'));
+const files = readdirSync(DIR).filter((name) => name.endsWith('.yml') && !name.startsWith('_folder'));
 const skills = files.map((name) => ({ file: name, doc: parse(readFileSync(path.join(DIR, name), 'utf8')) }));
 const byKey = Object.fromEntries(skills.map(({ doc }) => [doc.system.key, doc]));
 

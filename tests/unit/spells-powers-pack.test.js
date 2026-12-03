@@ -11,9 +11,9 @@ const files = readdirSync(DIR).filter((name) => name.endsWith('.yml'));
 const docs = files.map((name) => ({ file: name, doc: parse(readFileSync(path.join(DIR, name), 'utf8')) }));
 const folders = docs.filter(({ doc }) => doc._key.startsWith('!folders!')).map(({ doc }) => doc);
 const items = docs.filter(({ doc }) => doc._key.startsWith('!items!'));
-const skills = readdirSync('packs/_source/skills').map((name) =>
-  parse(readFileSync(path.join('packs/_source/skills', name), 'utf8')),
-);
+const skills = readdirSync('packs/_source/skills')
+  .filter((name) => !name.startsWith('_folder'))
+  .map((name) => parse(readFileSync(path.join('packs/_source/skills', name), 'utf8')));
 const skillKeys = new Set(skills.map((doc) => doc.system.key));
 const owner = (doc) => doc.system.tradition ?? doc.system.discipline;
 const OWNERS = [

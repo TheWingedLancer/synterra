@@ -4,7 +4,7 @@ name: Magic Traditions
 type: Item
 description: ''
 folder: null
-sorting: m
+sorting: a
 sort: 100
 color: null
 flags: {}

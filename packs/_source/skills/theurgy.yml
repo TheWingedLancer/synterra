@@ -5,8 +5,9 @@ type: skill
 img: icons/svg/aura.svg
 system:
   key: theurgy
-  description: '<p>Magic Tradition. Style: Faith, prayer, sacred relics. Chains: Blessing, Banishing, Protection, Revelation.
-    Unlocked only on an Earth whose mana is Faint or better, from a teacher or a written source.</p>'
+  description: '<p>Magic Tradition. Style: Faith, prayer, sacred relics. Chains: Blessing,
+    Banishing, Protection, Revelation. Unlocked only on an Earth whose mana is Faint
+    or better, from a teacher or a written source.</p>'
   category: tradition
   era: universal
   attribute: res
@@ -16,8 +17,8 @@ system:
   adaptedSessions: 0
   learningTick: false
 effects: []
-folder: null
-sort: 0
+folder: Gl8tvOumBdUSRg1M
+sort: 7600
 ownership:
   default: 0
 flags: {}

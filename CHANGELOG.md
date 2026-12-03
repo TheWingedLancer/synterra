@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.1 (2026-12-03)
+
+### Changed
+
+- The Toolkit is now two items: the Mechanics toolkit (for Mechanics) and the Electronics toolkit (for
+  Electronics), each $150 and Enc 2.
+- Every compendium is organized by Era: Skills, Weapons, and Armor and Gear have Universal or Any Era, Iron Era,
+  Signal Era and Lattice Era folders (Armor and Gear splits each Era into Armor, Gear, Containers and Cyberware).
+  Spells and Powers have no Era, so they keep their Tradition and Discipline folders.
+- Items and folders in every compendium sort alphabetically.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.6.0 (2026-12-03)
 
 ### Added

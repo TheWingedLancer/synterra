@@ -1,11 +1,11 @@
-_id: mfU9dZ2JwtIcDH07
-_key: '!items!mfU9dZ2JwtIcDH07'
-name: Toolkit
+_id: Ks0foW9BB6hQzkEi
+_key: '!items!Ks0foW9BB6hQzkEi'
+name: Electronics toolkit
 type: gear
 img: icons/svg/item-bag.svg
 system:
-  key: toolkit
-  description: <p>Needed for Mechanics and Electronics. Without it, −20.</p>
+  key: electronics-toolkit
+  description: <p>Needed for Electronics. Without it, −20.</p>
   era: signal
   enc: 2
   quantity: 1
@@ -23,13 +23,13 @@ system:
     value: null
     max: null
   toolFor:
-    skill: mechanics
+    skill: electronics
     penaltyWithout: -20
   ammoKind: null
   cellType: null
 effects: []
-folder: U7xbhB59qTAaVoUh
-sort: 2200
+folder: 5UtiuMN4nZejILlt
+sort: 1100
 ownership:
   default: 0
 flags: {}

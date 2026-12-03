@@ -7,7 +7,7 @@ import { AMMO_KINDS, DAMAGE_TYPES, ELEMENTAL_CELLS, ITEM_ERAS } from '../../modu
 
 const load = (dir) =>
   readdirSync(dir)
-    .filter((name) => name.endsWith('.yml'))
+    .filter((name) => name.endsWith('.yml') && !name.startsWith('_folder'))
     .map((name) => ({ file: name, doc: parse(readFileSync(path.join(dir, name), 'utf8')) }));
 
 const items = load('packs/_source/weapons');

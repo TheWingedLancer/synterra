@@ -163,7 +163,7 @@ Skills the actor doesn't own are looked up by key in the Skills compendium (`syn
 
 ## Compendium packs
 
-Pack source is YAML under `packs/_source/<pack>/`, one file per document named after its `key`. Document ids are fixed 16-character strings derived from the key, so they never change between builds. `npm run packs:compile` builds the LevelDB packs into `packs/<pack>/`, which git ignores.
+Pack source is YAML under `packs/_source/<pack>/`, one file per document named after its `key`. Document ids are fixed 16-character strings derived from the key, so they never change between builds. Items in the Skills, Weapons and Armor and Gear packs are filed in Era folders, and every pack sorts alphabetically; `tests/unit/pack-folders.test.js` checks both. `npm run packs:compile` builds the LevelDB packs into `packs/<pack>/`, which git ignores.
 
 | Pack            | Type | Contents                                                                                                                                               |
 | --------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |

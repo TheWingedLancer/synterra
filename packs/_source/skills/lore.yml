@@ -5,7 +5,8 @@ type: skill
 img: icons/svg/book.svg
 system:
   key: lore
-  description: <p>Scripture, law, history, heraldry.</p><p>Choose a specialty when you train it.</p>
+  description: <p>Scripture, law, history, heraldry.</p><p>Choose a specialty when
+    you train it.</p>
   category: general
   era: iron
   attribute: int
@@ -15,8 +16,8 @@ system:
   adaptedSessions: 0
   learningTick: false
 effects: []
-folder: null
-sort: 0
+folder: qy9xPECtNTpq6TWF
+sort: 4700
 ownership:
   default: 0
 flags: {}

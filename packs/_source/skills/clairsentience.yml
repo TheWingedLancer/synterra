@@ -5,7 +5,8 @@ type: skill
 img: icons/svg/eye.svg
 system:
   key: clairsentience
-  description: '<p>Psionic Discipline. Chains: Senses, Far-Sensing, Past-Sensing, Pathfinding..</p>'
+  description: '<p>Psionic Discipline. Chains: Senses, Far-Sensing, Past-Sensing,
+    Pathfinding..</p>'
   category: discipline
   era: universal
   attribute: res
@@ -15,8 +16,8 @@ system:
   adaptedSessions: 0
   learningTick: false
 effects: []
-folder: null
-sort: 0
+folder: Gl8tvOumBdUSRg1M
+sort: 900
 ownership:
   default: 0
 flags: {}
