@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-03)
 
 First version: the data model and rules engine. Schema version 1.
 
