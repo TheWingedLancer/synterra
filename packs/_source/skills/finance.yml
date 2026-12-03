@@ -1,0 +1,22 @@
+_id: 2F1PW8ptt6Y6gEtq
+_key: '!items!2F1PW8ptt6Y6gEtq'
+name: Finance
+type: skill
+img: icons/svg/book.svg
+system:
+  key: finance
+  description: <p>Markets, accounting, money trails.</p>
+  category: general
+  era: signal
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

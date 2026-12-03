@@ -1,0 +1,22 @@
+_id: F54zsGtLEtZXqpAH
+_key: '!items!F54zsGtLEtZXqpAH'
+name: Drift Sense
+type: skill
+img: icons/svg/book.svg
+system:
+  key: drift-sense
+  description: ''
+  category: general
+  era: universal
+  attribute: res
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: bEu1rp2MMUQTIUBU
+_key: '!items!bEu1rp2MMUQTIUBU'
+name: Bureaucracy
+type: skill
+img: icons/svg/book.svg
+system:
+  key: bureaucracy
+  description: <p>Law, paperwork, institutions.</p>
+  category: general
+  era: signal
+  attribute: int
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

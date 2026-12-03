@@ -1,0 +1,22 @@
+_id: pXxOlKB7qRzJsD99
+_key: '!items!pXxOlKB7qRzJsD99'
+name: Gambling
+type: skill
+img: icons/svg/book.svg
+system:
+  key: gambling
+  description: ''
+  category: general
+  era: universal
+  attribute: int
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

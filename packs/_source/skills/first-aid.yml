@@ -1,0 +1,22 @@
+_id: FdX3bN5P9lfYpAB3
+_key: '!items!FdX3bN5P9lfYpAB3'
+name: First Aid
+type: skill
+img: icons/svg/book.svg
+system:
+  key: first-aid
+  description: ''
+  category: general
+  era: universal
+  attribute: int
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

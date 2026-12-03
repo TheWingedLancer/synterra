@@ -112,6 +112,25 @@ Hooks.on('quenchReady', (quench) => {
         });
       });
 
+      describe('Skills compendium', () => {
+        it('finds a skill the actor does not own in the compendium', async () => {
+          const dana = makeActor(DANA);
+          const { item, owned } = await dana.resolveSkill('medicine-signal');
+          assert.isFalse(owned);
+          assert.equal(item?.system.attribute, 'int');
+          assert.isTrue(item?.system.starred);
+        });
+
+        it('prefers the actor own skill', async () => {
+          const dana = makeActor({
+            ...DANA,
+            items: [{ name: 'Dodge', type: 'skill', system: { key: 'dodge', attribute: 'agi', training: 15 } }],
+          });
+          const { owned } = await dana.resolveSkill('dodge');
+          assert.isTrue(owned);
+        });
+      });
+
       describe('Active Effects', () => {
         it('applies an installed implant and ignores one that is not installed', () => {
           const muscleWeave = (installed) => ({

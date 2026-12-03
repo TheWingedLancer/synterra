@@ -1,0 +1,22 @@
+_id: WvL1LTJtwawgczGZ
+_key: '!items!WvL1LTJtwawgczGZ'
+name: Drive
+type: skill
+img: icons/svg/book.svg
+system:
+  key: drive
+  description: <p>Car, truck, motorcycle.</p><p>Choose a specialty when you train it.</p>
+  category: general
+  era: signal
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

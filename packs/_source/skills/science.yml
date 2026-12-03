@@ -1,0 +1,22 @@
+_id: KFzdjQPeIVHP3kfD
+_key: '!items!KFzdjQPeIVHP3kfD'
+name: Science
+type: skill
+img: icons/svg/book.svg
+system:
+  key: science
+  description: <p>Chemistry, physics, biology, geology.</p><p>Choose a specialty when you train it.</p>
+  category: general
+  era: signal
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

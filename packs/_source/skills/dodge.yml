@@ -1,0 +1,22 @@
+_id: VCJgyulDi16aXJRk
+_key: '!items!VCJgyulDi16aXJRk'
+name: Dodge
+type: skill
+img: icons/svg/book.svg
+system:
+  key: dodge
+  description: ''
+  category: general
+  era: universal
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

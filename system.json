@@ -38,20 +38,48 @@
       }
     },
     "Item": {
-      "skill": { "htmlFields": ["description"] },
-      "facet": { "htmlFields": ["description"] },
-      "trait": { "htmlFields": ["description"] },
-      "spell": { "htmlFields": ["description"] },
-      "power": { "htmlFields": ["description"] },
-      "weapon": { "htmlFields": ["description"] },
-      "armor": { "htmlFields": ["description"] },
-      "gear": { "htmlFields": ["description"] },
-      "container": { "htmlFields": ["description"] },
-      "cyberware": { "htmlFields": ["description"] },
-      "upbringing": { "htmlFields": ["description"] },
-      "career": { "htmlFields": ["description"] },
-      "injury": { "htmlFields": ["description"] },
-      "affliction": { "htmlFields": ["description"] }
+      "skill": {
+        "htmlFields": ["description"]
+      },
+      "facet": {
+        "htmlFields": ["description"]
+      },
+      "trait": {
+        "htmlFields": ["description"]
+      },
+      "spell": {
+        "htmlFields": ["description"]
+      },
+      "power": {
+        "htmlFields": ["description"]
+      },
+      "weapon": {
+        "htmlFields": ["description"]
+      },
+      "armor": {
+        "htmlFields": ["description"]
+      },
+      "gear": {
+        "htmlFields": ["description"]
+      },
+      "container": {
+        "htmlFields": ["description"]
+      },
+      "cyberware": {
+        "htmlFields": ["description"]
+      },
+      "upbringing": {
+        "htmlFields": ["description"]
+      },
+      "career": {
+        "htmlFields": ["description"]
+      },
+      "injury": {
+        "htmlFields": ["description"]
+      },
+      "affliction": {
+        "htmlFields": ["description"]
+      }
     },
     "JournalEntryPage": {
       "earth": {
@@ -62,7 +90,20 @@
       "test": {}
     }
   },
-  "packs": [],
+  "packs": [
+    {
+      "name": "skills",
+      "label": "Skills",
+      "path": "packs/skills",
+      "type": "Item",
+      "system": "synterra",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
   "grid": {
     "type": 1,
     "distance": 2,

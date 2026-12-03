@@ -1,0 +1,22 @@
+_id: tJioOE2LjlKvPLED
+_key: '!items!tJioOE2LjlKvPLED'
+name: Holo-Craft
+type: skill
+img: icons/svg/book.svg
+system:
+  key: holo-craft
+  description: <p>Illusions, deepfakes, synthetic identities.</p>
+  category: general
+  era: lattice
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

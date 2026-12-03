@@ -1,0 +1,22 @@
+_id: rGOn533jvbE8UXFo
+_key: '!items!rGOn533jvbE8UXFo'
+name: Security Systems
+type: skill
+img: icons/svg/book.svg
+system:
+  key: security-systems
+  description: <p>Locks, alarms, cameras.</p>
+  category: general
+  era: signal
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

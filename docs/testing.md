@@ -22,7 +22,7 @@ npm test          # Vitest unit tests
 npm run check     # lint, format check and unit tests, as CI runs them
 ```
 
-Quench: install the Quench module in a local test world (never a live game world), enable it, and reload. The
+Quench: run `npm run packs:compile` first so the Skills compendium exists, then install the Quench module in a local test world (never a live game world), enable it, and reload. The
 system loads `tests/quench/index.js` automatically from a development checkout. Open the Quench window from the
 scene controls and run "Synterra: data models".
 

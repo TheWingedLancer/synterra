@@ -1,0 +1,22 @@
+_id: 1oncBn0B2Tg4y10N
+_key: '!items!1oncBn0B2Tg4y10N'
+name: Nanotech
+type: skill
+img: icons/svg/book.svg
+system:
+  key: nanotech
+  description: <p>Programmable matter, fabricators.</p>
+  category: general
+  era: lattice
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

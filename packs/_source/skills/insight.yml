@@ -1,0 +1,22 @@
+_id: eo7H8NDb50t3ai5s
+_key: '!items!eo7H8NDb50t3ai5s'
+name: Insight
+type: skill
+img: icons/svg/book.svg
+system:
+  key: insight
+  description: ''
+  category: general
+  era: universal
+  attribute: per
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: ZVVz4dIvaThy0BaW
+_key: '!items!ZVVz4dIvaThy0BaW'
+name: Perform
+type: skill
+img: icons/svg/book.svg
+system:
+  key: perform
+  description: <p>Choose a specialty when you train it.</p>
+  category: general
+  era: universal
+  attribute: pre
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

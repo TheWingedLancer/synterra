@@ -1,0 +1,22 @@
+_id: jU7IxBqis1CNl16a
+_key: '!items!jU7IxBqis1CNl16a'
+name: Cyberware Ops
+type: skill
+img: icons/svg/book.svg
+system:
+  key: cyberware-ops
+  description: <p>Using and maintaining your own implants.</p>
+  category: general
+  era: lattice
+  attribute: tou
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

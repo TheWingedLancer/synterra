@@ -1,0 +1,22 @@
+_id: 7NtC3Uf19beJB87V
+_key: '!items!7NtC3Uf19beJB87V'
+name: Haggling
+type: skill
+img: icons/svg/book.svg
+system:
+  key: haggling
+  description: ''
+  category: general
+  era: universal
+  attribute: pre
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

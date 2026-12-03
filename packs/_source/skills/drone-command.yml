@@ -1,0 +1,22 @@
+_id: xpnTlJmJNOswMXSx
+_key: '!items!xpnTlJmJNOswMXSx'
+name: Drone Command
+type: skill
+img: icons/svg/book.svg
+system:
+  key: drone-command
+  description: <p>Drone swarms and remote units.</p>
+  category: general
+  era: lattice
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

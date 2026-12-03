@@ -29,6 +29,33 @@ export default class SynterraActor extends Actor {
   }
 
   /**
+   * Finds a skill for a test: the actor's own skill item if it has one, otherwise the definition from the Skills
+   * compendium, so untrained use, Improvising and unlock costs work for skills the actor doesn't own.
+   *
+   * @param {string} key - The skill key.
+   * @returns {Promise<{item: Item | null, owned: boolean}>} The skill item, and whether the actor owns it.
+   */
+  async resolveSkill(key) {
+    const owned = this.getSkill(key);
+    if (owned) return { item: owned, owned: true };
+    return { item: await SynterraActor.skillDefinition(key), owned: false };
+  }
+
+  /**
+   * Looks a skill up by key in the system's Skills compendium.
+   *
+   * @param {string} key - The skill key.
+   * @returns {Promise<Item | null>} The compendium skill, or null when no skill has that key.
+   */
+  static async skillDefinition(key) {
+    const pack = game.packs.get(`${SYSTEM_ID}.skills`);
+    if (!pack) return null;
+    const index = await pack.getIndex({ fields: ['system.key'] });
+    const entry = index.find((doc) => doc.system?.key === key);
+    return entry ? pack.getDocument(entry._id) : null;
+  }
+
+  /**
    * Keeps the Bloodied and Down statuses in step with Health. Runs only on the client that made the update, so the
    * statuses are toggled once.
    *

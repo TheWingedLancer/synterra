@@ -14,6 +14,8 @@ First version: the data model and rules engine. Schema version 1.
 - Synterra's status conditions, with Bloodied and Down set automatically from Health.
 - Pure rules helpers for tests, derived statistics, combat, magic and psionics, advancement and the Drift, exposed as
   `game.synterra.rules`.
+- Skills compendium: all 80 skills, Traditions and Disciplines, compiled from YAML source in `packs/_source/skills/`.
+- `actor.resolveSkill(key)`, which finds a skill on the actor or in the Skills compendium.
 - Vitest unit tests for every rules helper, and a Quench suite for DataModel validation, derived data and Active
   Effects.
 

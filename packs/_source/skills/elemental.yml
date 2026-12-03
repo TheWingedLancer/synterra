@@ -1,0 +1,23 @@
+_id: LE5zGOkoByVftCfZ
+_key: '!items!LE5zGOkoByVftCfZ'
+name: Elemental
+type: skill
+img: icons/svg/aura.svg
+system:
+  key: elemental
+  description: '<p>Magic Tradition. Style: Will imposed on matter. Chains: Earth, Air, Fire, Water. Unlocked only on an Earth
+    whose mana is Faint or better, from a teacher or a written source.</p>'
+  category: tradition
+  era: universal
+  attribute: res
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

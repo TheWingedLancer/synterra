@@ -1,0 +1,22 @@
+_id: pYd4BgWf346WXTRi
+_key: '!items!pYd4BgWf346WXTRi'
+name: Medicine (Lattice)
+type: skill
+img: icons/svg/book.svg
+system:
+  key: medicine-lattice
+  description: <p>Nanomedicine, regrowth, cybernetic surgery.</p>
+  category: general
+  era: lattice
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

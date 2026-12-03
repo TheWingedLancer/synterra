@@ -1,0 +1,22 @@
+_id: xn6zEcnp7gpdrfpq
+_key: '!items!xn6zEcnp7gpdrfpq'
+name: Letters
+type: skill
+img: icons/svg/book.svg
+system:
+  key: letters
+  description: <p>Reading and writing. Literacy isn't assumed on Iron Earths.</p>
+  category: general
+  era: iron
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

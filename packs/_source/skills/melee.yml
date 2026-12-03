@@ -1,0 +1,22 @@
+_id: nD4RulG1KzphhmFX
+_key: '!items!nD4RulG1KzphhmFX'
+name: Melee
+type: skill
+img: icons/svg/book.svg
+system:
+  key: melee
+  description: <p>Choose a specialty when you train it.</p>
+  category: general
+  era: universal
+  attribute: str
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

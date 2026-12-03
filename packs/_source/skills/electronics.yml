@@ -1,0 +1,22 @@
+_id: RZymkCPeB3dBhV5l
+_key: '!items!RZymkCPeB3dBhV5l'
+name: Electronics
+type: skill
+img: icons/svg/book.svg
+system:
+  key: electronics
+  description: <p>Building, repairing and bypassing circuits.</p>
+  category: general
+  era: signal
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: pw7tBlI0NXDm1vZy
+_key: '!items!pw7tBlI0NXDm1vZy'
+name: Language
+type: skill
+img: icons/svg/book.svg
+system:
+  key: language
+  description: <p>Choose a language when you train it.</p>
+  category: language
+  era: universal
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

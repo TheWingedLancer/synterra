@@ -1,0 +1,22 @@
+_id: 8NUlvHTQJueqjCB4
+_key: '!items!8NUlvHTQJueqjCB4'
+name: Tracking
+type: skill
+img: icons/svg/book.svg
+system:
+  key: tracking
+  description: <p>Following trails in the wild.</p>
+  category: general
+  era: iron
+  attribute: per
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

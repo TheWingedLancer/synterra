@@ -1,0 +1,22 @@
+_id: BvlM0H5xixTGz4DA
+_key: '!items!BvlM0H5xixTGz4DA'
+name: Awareness
+type: skill
+img: icons/svg/book.svg
+system:
+  key: awareness
+  description: ''
+  category: general
+  era: universal
+  attribute: per
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

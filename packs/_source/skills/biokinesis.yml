@@ -1,0 +1,22 @@
+_id: ZwM0vlYI4AvGSpgW
+_key: '!items!ZwM0vlYI4AvGSpgW'
+name: Biokinesis
+type: skill
+img: icons/svg/eye.svg
+system:
+  key: biokinesis
+  description: '<p>Psionic Discipline. Chains: Self, Others, Physical, Metabolic..</p>'
+  category: discipline
+  era: universal
+  attribute: res
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: 5DocmA5WwXqTUhaX
+_key: '!items!5DocmA5WwXqTUhaX'
+name: Survival
+type: skill
+img: icons/svg/book.svg
+system:
+  key: survival
+  description: <p>Choose a terrain when you train it.</p>
+  category: general
+  era: universal
+  attribute: per
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

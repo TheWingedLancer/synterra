@@ -1,0 +1,22 @@
+_id: 9Tc5elEDg6BRmQob
+_key: '!items!9Tc5elEDg6BRmQob'
+name: Siegecraft
+type: skill
+img: icons/svg/book.svg
+system:
+  key: siegecraft
+  description: <p>Fortifications, siege engines, tunneling.</p>
+  category: general
+  era: iron
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: jc4uvXVUmZjr2O81
+_key: '!items!jc4uvXVUmZjr2O81'
+name: Mechanics
+type: skill
+img: icons/svg/book.svg
+system:
+  key: mechanics
+  description: <p>Engines, machinery, vehicles.</p>
+  category: general
+  era: signal
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

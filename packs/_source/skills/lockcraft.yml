@@ -1,0 +1,23 @@
+_id: jyOmMWjaOhNlMlHY
+_key: '!items!jyOmMWjaOhNlMlHY'
+name: Lockcraft
+type: skill
+img: icons/svg/book.svg
+system:
+  key: lockcraft
+  description: <p>Mechanical locks on any Earth, from a medieval padlock to a modern deadbolt. Electronic locks, keypads and
+    alarms need Security Systems.</p>
+  category: general
+  era: universal
+  attribute: agi
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: 8W0q1MuEdrgPQNx2
+_key: '!items!8W0q1MuEdrgPQNx2'
+name: Energetics
+type: skill
+img: icons/svg/eye.svg
+system:
+  key: energetics
+  description: '<p>Psionic Discipline. Chains: Fire, Current, Light, Sound..</p>'
+  category: discipline
+  era: universal
+  attribute: res
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: EToc2KUW7RfzMYt4
+_key: '!items!EToc2KUW7RfzMYt4'
+name: Herbalism
+type: skill
+img: icons/svg/book.svg
+system:
+  key: herbalism
+  description: <p>Remedies, poisons, wild medicine.</p>
+  category: general
+  era: iron
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

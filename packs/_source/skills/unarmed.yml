@@ -1,0 +1,22 @@
+_id: RNx6q1k8v3V00nJE
+_key: '!items!RNx6q1k8v3V00nJE'
+name: Unarmed
+type: skill
+img: icons/svg/book.svg
+system:
+  key: unarmed
+  description: ''
+  category: general
+  era: universal
+  attribute: str
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,22 @@
+_id: mxUp7ovR61quxVqa
+_key: '!items!mxUp7ovR61quxVqa'
+name: Thrown Weapons
+type: skill
+img: icons/svg/book.svg
+system:
+  key: thrown-weapons
+  description: <p>Javelins, axes, slings.</p>
+  category: general
+  era: iron
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

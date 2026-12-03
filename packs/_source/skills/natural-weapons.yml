@@ -1,0 +1,23 @@
+_id: 0QIRvEizzhNy7c0F
+_key: '!items!0QIRvEizzhNy7c0F'
+name: Natural Weapons
+type: skill
+img: icons/svg/book.svg
+system:
+  key: natural-weapons
+  description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+    to every melee natural weapon (Bestiary, Chapter 1).</p>
+  category: general
+  era: universal
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

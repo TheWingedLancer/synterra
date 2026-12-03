@@ -158,7 +158,15 @@ Every item has `key` (kebab-case, filled from the name on creation) and `descrip
 | `injury`     | `location`, `severity`, `bleeding`, `treated`, `healed`. Derived `healEra`                                                                                                                                                                                      |
 | `affliction` | `kind`, `rating`, `onset`, `streak`, `symptom`. Derived `recovered`                                                                                                                                                                                             |
 
-Skills the actor doesn't own are looked up by key in the Skills compendium (ADR-20261202-001).
+Skills the actor doesn't own are looked up by key in the Skills compendium (`synterra.skills`, 80 skills) with `actor.resolveSkill(key)` (ADR-20261202-001).
+
+## Compendium packs
+
+Pack source is YAML under `packs/_source/<pack>/`, one file per document named after its `key`. Document ids are fixed 16-character strings derived from the key, so they never change between builds. `npm run packs:compile` builds the LevelDB packs into `packs/<pack>/`, which git ignores.
+
+| Pack     | Type | Contents                                                                                                                           |
+| -------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `skills` | Item | Every Universal and Era skill from the Player's Handbook, Chapter 5, plus Natural Weapons, the five Traditions and six Disciplines |
 
 ## Earths and the Drift
 

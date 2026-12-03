@@ -1,0 +1,22 @@
+_id: ObmNR0kbMQcELnUd
+_key: '!items!ObmNR0kbMQcELnUd'
+name: Medicine (Iron)
+type: skill
+img: icons/svg/book.svg
+system:
+  key: medicine-iron
+  description: <p>Bonesetting and surgery without anesthetic.</p>
+  category: general
+  era: iron
+  attribute: int
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

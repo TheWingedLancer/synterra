@@ -1,0 +1,22 @@
+_id: baQqAvx2My3Bz0jq
+_key: '!items!baQqAvx2My3Bz0jq'
+name: Athletics
+type: skill
+img: icons/svg/book.svg
+system:
+  key: athletics
+  description: ''
+  category: general
+  era: universal
+  attribute: str
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

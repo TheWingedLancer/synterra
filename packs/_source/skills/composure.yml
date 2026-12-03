@@ -1,0 +1,22 @@
+_id: KXVzfhvNqRAksala
+_key: '!items!KXVzfhvNqRAksala'
+name: Composure
+type: skill
+img: icons/svg/book.svg
+system:
+  key: composure
+  description: ''
+  category: general
+  era: universal
+  attribute: wil
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

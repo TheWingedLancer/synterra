@@ -1,0 +1,22 @@
+_id: X3wSdXMy5yptRTeH
+_key: '!items!X3wSdXMy5yptRTeH'
+name: Intimidate
+type: skill
+img: icons/svg/book.svg
+system:
+  key: intimidate
+  description: ''
+  category: general
+  era: universal
+  attribute: wil
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

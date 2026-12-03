@@ -1,0 +1,22 @@
+_id: OTRfJE0VJ0ypPdsN
+_key: '!items!OTRfJE0VJ0ypPdsN'
+name: Sailing (Iron)
+type: skill
+img: icons/svg/book.svg
+system:
+  key: sailing-iron
+  description: <p>Sail and oar.</p>
+  category: general
+  era: iron
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

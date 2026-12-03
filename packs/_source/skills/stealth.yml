@@ -1,0 +1,22 @@
+_id: gvf2Syjw9xlBjIde
+_key: '!items!gvf2Syjw9xlBjIde'
+name: Stealth
+type: skill
+img: icons/svg/book.svg
+system:
+  key: stealth
+  description: ''
+  category: general
+  era: universal
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

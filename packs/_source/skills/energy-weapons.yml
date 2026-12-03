@@ -1,0 +1,22 @@
+_id: xSWvIUg8fyOJXhqI
+_key: '!items!xSWvIUg8fyOJXhqI'
+name: Energy Weapons
+type: skill
+img: icons/svg/book.svg
+system:
+  key: energy-weapons
+  description: <p>Lasers, plasma, particle beams.</p>
+  category: general
+  era: lattice
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

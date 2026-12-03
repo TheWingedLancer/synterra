@@ -1,0 +1,22 @@
+_id: 11UKXmZAcOm6b6GY
+_key: '!items!11UKXmZAcOm6b6GY'
+name: Research (Lattice)
+type: skill
+img: icons/svg/book.svg
+system:
+  key: research-lattice
+  description: <p>Querying vast archives and predictive models.</p>
+  category: general
+  era: lattice
+  attribute: int
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

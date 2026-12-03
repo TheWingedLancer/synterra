@@ -1,0 +1,22 @@
+_id: UCk6UZ4xTb9Ib6qc
+_key: '!items!UCk6UZ4xTb9Ib6qc'
+name: Endurance
+type: skill
+img: icons/svg/book.svg
+system:
+  key: endurance
+  description: ''
+  category: general
+  era: universal
+  attribute: tou
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

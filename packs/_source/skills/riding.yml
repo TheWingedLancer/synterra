@@ -1,0 +1,22 @@
+_id: cyXWmbU8jpTyC20U
+_key: '!items!cyXWmbU8jpTyC20U'
+name: Riding
+type: skill
+img: icons/svg/book.svg
+system:
+  key: riding
+  description: <p>Riding, including mounted combat.</p>
+  category: general
+  era: iron
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

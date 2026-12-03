@@ -1,0 +1,22 @@
+_id: NUrgYbe7p5Oknbiw
+_key: '!items!NUrgYbe7p5Oknbiw'
+name: Archery
+type: skill
+img: icons/svg/book.svg
+system:
+  key: archery
+  description: <p>Bows and crossbows.</p>
+  category: general
+  era: iron
+  attribute: agi
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

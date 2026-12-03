@@ -1,0 +1,22 @@
+_id: 2iQQ9RuhPlKnfxFs
+_key: '!items!2iQQ9RuhPlKnfxFs'
+name: Husbandry
+type: skill
+img: icons/svg/book.svg
+system:
+  key: husbandry
+  description: <p>Farming, herding, weather signs.</p>
+  category: general
+  era: iron
+  attribute: int
+  starred: false
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}

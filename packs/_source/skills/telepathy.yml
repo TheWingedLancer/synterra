@@ -1,0 +1,22 @@
+_id: Er4oqB6HrXlS7cTB
+_key: '!items!Er4oqB6HrXlS7cTB'
+name: Telepathy
+type: skill
+img: icons/svg/eye.svg
+system:
+  key: telepathy
+  description: '<p>Psionic Discipline. Chains: Contact, Influence, Mind Shield, Phantasm..</p>'
+  category: discipline
+  era: universal
+  attribute: res
+  starred: true
+  specialty: ''
+  training: 0
+  adaptedSessions: 0
+  learningTick: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
