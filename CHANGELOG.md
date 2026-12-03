@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.1 (2026-12-03)
+
+### Fixed
+
+- Bloodied and Down could stick, or appear twice, when Health changed several times in quick succession. Status
+  syncs now run one at a time, and any duplicate or stale copy is removed on the next Health change.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.1.0 (2026-12-03)
 
 First version: the data model and rules engine. Schema version 1.

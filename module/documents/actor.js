@@ -2,6 +2,7 @@
 // Synterra's Actor document: lookups the rules engine needs, and automatic Bloodied and Down statuses.
 
 import { SYSTEM_ID } from '../constants.js';
+import { healthStatusChanges } from '../helpers/derived.js';
 
 /**
  * Actor document class for every Synterra actor type.
@@ -55,9 +56,13 @@ export default class SynterraActor extends Actor {
     return entry ? pack.getDocument(entry._id) : null;
   }
 
+  /** The pending Bloodied and Down sync, so syncs run one at a time and each sees the last one's changes. */
+  #statusSync = Promise.resolve();
+
   /**
    * Keeps the Bloodied and Down statuses in step with Health. Runs only on the client that made the update, so the
-   * statuses are toggled once.
+   * statuses are changed once. Syncs are queued: several quick Health changes would otherwise race, add a status
+   * twice, or leave a stale one behind.
    *
    * @override
    * @param {object} changed - The changed data.
@@ -67,16 +72,29 @@ export default class SynterraActor extends Actor {
   _onUpdate(changed, options, userId) {
     super._onUpdate(changed, options, userId);
     if (userId !== game.user.id || !('bloodied' in (this.system ?? {}))) return;
-    this.#syncHealthStatuses().catch((error) => {
-      console.error(`${SYSTEM_ID} | Could not update health statuses for ${this.id}`, error);
-    });
+    this.#statusSync = this.#statusSync
+      .then(() => this.#syncHealthStatuses())
+      .catch((error) => console.error(`${SYSTEM_ID} | Could not update health statuses for ${this.id}`, error));
   }
 
-  /** Adds or removes Bloodied and Down to match the prepared data. */
+  /** Adds, removes or de-duplicates Bloodied and Down to match the actor's current Health. */
   async #syncHealthStatuses() {
-    for (const status of ['bloodied', 'down']) {
-      const wanted = Boolean(this.system[status]);
-      if (this.statuses.has(status) !== wanted) await this.toggleStatusEffect(status, { active: wanted });
+    /** @type {Record<string, any[]>} */
+    const carriers = { bloodied: [], down: [] };
+    for (const effect of this.effects) {
+      for (const status of Object.keys(carriers)) if (effect.statuses.has(status)) carriers[status].push(effect);
+    }
+    const present = { bloodied: carriers.bloodied.length, down: carriers.down.length };
+    const wanted = { bloodied: Boolean(this.system.bloodied), down: Boolean(this.system.down) };
+    for (const { status, action } of healthStatusChanges(wanted, present)) {
+      if (action === 'add') await this.toggleStatusEffect(status, { active: true });
+      else {
+        const remove = action === 'remove' ? carriers[status] : carriers[status].slice(1);
+        await this.deleteEmbeddedDocuments(
+          'ActiveEffect',
+          remove.map((effect) => effect.id),
+        );
+      }
     }
   }
 }

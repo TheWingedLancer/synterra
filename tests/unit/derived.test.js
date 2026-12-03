@@ -10,6 +10,7 @@ import {
   fatigueEffects,
   finalMove,
   healthMax,
+  healthStatusChanges,
   initiativeBonus,
   integrationInterference,
   integrationLimit,
@@ -172,5 +173,34 @@ describe('totalEnc (Dana Reyes, Handbook Chapter 7)', () => {
 
   it('counts carried armor double', () => {
     expect(totalEnc([item('armor', 3)])).toBe(6);
+  });
+});
+
+describe('healthStatusChanges', () => {
+  it('adds Bloodied when Health drops to half', () => {
+    expect(healthStatusChanges({ bloodied: true, down: false }, {})).toEqual([{ status: 'bloodied', action: 'add' }]);
+  });
+
+  it('swaps Bloodied for Down at 0 Health', () => {
+    expect(healthStatusChanges({ bloodied: false, down: true }, { bloodied: 1 })).toEqual([
+      { status: 'bloodied', action: 'remove' },
+      { status: 'down', action: 'add' },
+    ]);
+  });
+
+  it('clears a stale Down when Health is restored', () => {
+    expect(healthStatusChanges({ bloodied: false, down: false }, { down: 1 })).toEqual([
+      { status: 'down', action: 'remove' },
+    ]);
+  });
+
+  it('removes duplicate copies left by earlier races', () => {
+    expect(healthStatusChanges({ bloodied: false, down: true }, { down: 2 })).toEqual([
+      { status: 'down', action: 'dedupe' },
+    ]);
+  });
+
+  it('changes nothing when the statuses already match', () => {
+    expect(healthStatusChanges({ bloodied: true, down: false }, { bloodied: 1 })).toEqual([]);
   });
 });

@@ -327,3 +327,28 @@ export function armorByLocation(locations, worn, natural, bonus = {}) {
 export function psychicArmor(wil) {
   return Math.floor(wil / 10);
 }
+
+/**
+ * @typedef {object} StatusChange
+ * @property {string} status - The status id.
+ * @property {'add' | 'remove' | 'dedupe'} action - Add it, remove every copy, or keep one copy and remove the rest.
+ */
+
+/**
+ * Works out how to bring the automatic Bloodied and Down statuses in line with Health.
+ *
+ * @param {{bloodied: boolean, down: boolean}} wanted - Whether each status should be on.
+ * @param {Record<string, number>} present - How many effects currently carry each status.
+ * @returns {StatusChange[]} The changes to make, in order.
+ */
+export function healthStatusChanges(wanted, present) {
+  /** @type {StatusChange[]} */
+  const changes = [];
+  for (const status of /** @type {const} */ (['bloodied', 'down'])) {
+    const count = present[status] ?? 0;
+    if (wanted[status] && count === 0) changes.push({ status, action: 'add' });
+    else if (!wanted[status] && count > 0) changes.push({ status, action: 'remove' });
+    else if (wanted[status] && count > 1) changes.push({ status, action: 'dedupe' });
+  }
+  return changes;
+}
