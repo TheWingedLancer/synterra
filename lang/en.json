@@ -1,0 +1,245 @@
+{
+  "TYPES": {
+    "Actor": {
+      "character": "Character",
+      "npc": "NPC",
+      "creature": "Creature",
+      "vehicle": "Vehicle"
+    },
+    "Item": {
+      "skill": "Skill",
+      "facet": "Facet",
+      "trait": "Trait",
+      "spell": "Spell",
+      "power": "Power",
+      "weapon": "Weapon",
+      "armor": "Armor",
+      "gear": "Gear",
+      "container": "Container",
+      "cyberware": "Cyberware",
+      "upbringing": "Upbringing",
+      "career": "Career",
+      "injury": "Critical Wound",
+      "affliction": "Affliction"
+    },
+    "JournalEntryPage": {
+      "earth": "Earth"
+    },
+    "ChatMessage": {
+      "test": "Test"
+    }
+  },
+  "SYNTERRA": {
+    "Era": {
+      "any": "Any",
+      "iron": "Iron",
+      "signal": "Signal",
+      "lattice": "Lattice"
+    },
+    "SkillEra": {
+      "universal": "Universal",
+      "iron": "Iron",
+      "signal": "Signal",
+      "lattice": "Lattice"
+    },
+    "SkillCategory": {
+      "general": "Skill",
+      "tradition": "Magic Tradition",
+      "discipline": "Psionic Discipline",
+      "language": "Language"
+    },
+    "Attribute": {
+      "str": "Strength",
+      "agi": "Agility",
+      "tou": "Toughness",
+      "per": "Perception",
+      "int": "Intellect",
+      "wil": "Will",
+      "pre": "Presence",
+      "res": "Resonance"
+    },
+    "AttributeAbbr": {
+      "str": "STR",
+      "agi": "AGI",
+      "tou": "TOU",
+      "per": "PER",
+      "int": "INT",
+      "wil": "WIL",
+      "pre": "PRE",
+      "res": "RES"
+    },
+    "Size": {
+      "tiny": "Tiny",
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large",
+      "enormous": "Enormous",
+      "colossal": "Colossal"
+    },
+    "BodyPlan": {
+      "humanoid": "Humanoid",
+      "quadruped": "Quadruped",
+      "winged": "Winged",
+      "serpentine": "Serpentine",
+      "manyLimbed": "Many-limbed",
+      "machine": "Machine"
+    },
+    "Status": {
+      "prone": "Prone",
+      "stunned": "Stunned",
+      "bleeding": "Bleeding",
+      "blinded": "Blinded",
+      "deafened": "Deafened",
+      "unconscious": "Unconscious",
+      "down": "Down",
+      "bloodied": "Bloodied",
+      "breathless": "Breathless",
+      "burning": "Burning",
+      "drenched": "Drenched",
+      "restrained": "Restrained",
+      "chilled": "Chilled",
+      "corroding": "Corroding",
+      "swallowed": "Swallowed"
+    },
+    "Threat": {
+      "minor": "Minor",
+      "seasoned": "Seasoned",
+      "veteran": "Veteran",
+      "elite": "Elite",
+      "legendary": "Legendary"
+    },
+    "LocalLaw": {
+      "null": "Null",
+      "faint": "Faint",
+      "present": "Present",
+      "rich": "Rich",
+      "wild": "Wild"
+    },
+    "Cell": {
+      "incendiary": "Incendiary (fire)",
+      "cryo": "Cryo (cold)",
+      "corrosive": "Corrosive (acid)",
+      "shock": "Shock (lightning)",
+      "concussive": "Concussive (sound)"
+    },
+    "EchoType": {
+      "alternateSelf": "Alternate Self",
+      "driftScar": "Drift Scar",
+      "record": "Record",
+      "homeRelic": "Home Relic",
+      "rivalDrifter": "Rival Drifter"
+    },
+    "Carried": {
+      "worn": "Worn",
+      "equipped": "Equipped",
+      "carried": "Carried",
+      "stored": "Stored"
+    },
+    "PowerType": {
+      "none": "No power",
+      "battery": "Batteries",
+      "cell": "Power cell",
+      "network": "Network"
+    },
+    "CyberwarePower": {
+      "bio": "Bio",
+      "cell": "Cell",
+      "network": "Network"
+    },
+    "VehiclePower": {
+      "animal": "Animals",
+      "fuel": "Fuel",
+      "cell": "Power cell",
+      "none": "None"
+    },
+    "OccupantRole": {
+      "driver": "Driver",
+      "crew": "Crew",
+      "passenger": "Passenger"
+    },
+    "MovementMode": {
+      "person": "Person",
+      "animal": "Animal",
+      "fixed": "Fixed"
+    },
+    "PrerequisiteType": {
+      "attribute": "Attribute",
+      "skill": "Skill training"
+    },
+    "Usage": {
+      "action": "Action",
+      "reaction": "Reaction"
+    },
+    "AttackMode": {
+      "none": "Not an attack",
+      "single": "Single target",
+      "area": "Area"
+    },
+    "Defense": {
+      "parry": "Parry",
+      "dodge": "Dodge",
+      "dive": "Dive for cover",
+      "none": "No defense"
+    },
+    "Reaction": {
+      "parry": "Parry",
+      "dodge": "Dodge",
+      "dive": "Dive for cover",
+      "resist": "Resist",
+      "none": "None"
+    },
+    "DamageType": {
+      "kinetic": "Kinetic",
+      "ballistic": "Ballistic",
+      "energy": "Energy",
+      "psychic": "Psychic"
+    },
+    "ArmorClass": {
+      "light": "Light",
+      "medium": "Medium",
+      "heavy": "Heavy"
+    },
+    "ContainerAccepts": {
+      "any": "Anything",
+      "ammo": "Ammunition and grenades",
+      "smallOnly": "Enc 1 items only"
+    },
+    "Severity": {
+      "minor": "Minor",
+      "serious": "Serious",
+      "grave": "Grave",
+      "maiming": "Maiming",
+      "mortal": "Mortal"
+    },
+    "AfflictionKind": {
+      "disease": "Disease",
+      "poison": "Poison",
+      "radiation": "Radiation"
+    },
+    "AnchorUse": {
+      "none": "None",
+      "flip": "Flip",
+      "reroll": "Reroll",
+      "dos": "+1 DoS"
+    },
+    "Settings": {
+      "SchemaVersion": "World schema version",
+      "ActiveEarth": {
+        "Name": "Active Earth",
+        "Hint": "The Earth journal page the group is on. Tests read its Local Laws."
+      },
+      "LearningByDoing": {
+        "Name": "Learning by doing",
+        "Hint": "Optional rule (Chapter 13): criticals and fumbles on trained skills can raise training at the end of a session."
+      }
+    },
+    "Migration": {
+      "Running": "Synterra is updating this world's data to schema version {version}. Please wait.",
+      "Failed": "Synterra could not update this world's data. Ask your GM to check the console before playing."
+    },
+    "Casting": {
+      "NullTierTooHigh": "Only Tier 1 and 2 spells can be cast on a Null Earth.",
+      "NullNoReserve": "Not enough Mana Reserve to cast on a Null Earth."
+    }
+  }
+}

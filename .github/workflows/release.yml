@@ -1,0 +1,35 @@
+name: Release
+
+# Builds the installable zip when a version tag (v0.1.0, v0.2.0, ...) is pushed.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run packs:compile
+      - name: Stamp the manifest with this version
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          jq --arg v "$VERSION" \
+             --arg d "https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/synterra.zip" \
+             '.version = $v | .download = $d' system.json > system.tmp && mv system.tmp system.json
+      - name: Build the zip (compiled packs only, no pack source)
+        run: zip -r synterra.zip system.json LICENSE README.md CHANGELOG.md module lang templates styles packs -x 'packs/_source/*'
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            system.json
+            synterra.zip

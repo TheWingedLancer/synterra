@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.zip
+# Compiled LevelDB packs are build output; the YAML in packs/_source/ is the source of truth.
+packs/*/
+!packs/_source/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+ADR,Title,Status,Domain,Tags,Date,Last Reviewed,Next Review,Path
+ADR-20261202-001,"Skills are embedded items",Accepted,data,"SKILLS,DATA_MODEL,FOUNDRY",2026-12-02,2026-12-02,2027-06-02,docs/adrs/data/ADR-20261202-001-skills-are-embedded-items.md
+ADR-20261202-002,"NPCs have their own actor type",Accepted,data,"NPC,DATA_MODEL,FOUNDRY",2026-12-02,2026-12-02,2027-06-02,docs/adrs/data/ADR-20261202-002-npcs-have-their-own-actor-type.md
+ADR-20261202-003,"JavaScript with JSDoc, no compile step",Accepted,devex,"LANGUAGE,TOOLING,FOUNDRY",2026-12-02,2026-12-02,2027-06-02,docs/adrs/devex/ADR-20261202-003-javascript-with-jsdoc-no-compile-step.md
+ADR-20261202-004,"DataModel validation tests run in Quench",Accepted,devex,"TESTING,QUENCH,CI,FOUNDRY",2026-12-02,2026-12-02,2027-06-02,docs/adrs/devex/ADR-20261202-004-datamodel-validation-tests-run-in-quench.md
+ADR-20261202-005,"Earths are journal pages",Accepted,data,"EARTH,DRIFT,DATA_MODEL,FOUNDRY",2026-12-02,2026-12-02,2027-06-02,docs/adrs/data/ADR-20261202-005-earths-are-journal-pages.md
+ADR-20261202-006,"Public repository, MIT code, game content reserved",Accepted,cross-cutting,"LICENSE,REPOSITORY,CONTENT",2026-12-02,2026-12-02,2027-06-02,docs/adrs/cross-cutting/ADR-20261202-006-public-repository-mit-code-game-content-reserved.md
