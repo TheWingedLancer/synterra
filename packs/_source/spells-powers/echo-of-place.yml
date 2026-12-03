@@ -1,0 +1,33 @@
+_id: 1qUMe04pvlv2cFVe
+_key: '!items!1qUMe04pvlv2cFVe'
+name: Echo of Place
+type: power
+img: icons/svg/eye.svg
+system:
+  key: echo-of-place
+  description: <p>See what happened where you stand in the last day</p>
+  chain: Past-Sensing
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13800
+ownership:
+  default: 0
+flags: {}

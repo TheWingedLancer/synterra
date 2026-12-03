@@ -1,0 +1,33 @@
+_id: sDN5j1veepWfnBVa
+_key: '!items!sDN5j1veepWfnBVa'
+name: Clairaudience
+type: power
+img: icons/svg/eye.svg
+system:
+  key: clairaudience
+  description: <p>Hear a place you can't see within 100 yards for 1 minute</p>
+  chain: Far-Sensing
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: 100 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13300
+ownership:
+  default: 0
+flags: {}

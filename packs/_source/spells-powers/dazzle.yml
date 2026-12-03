@@ -1,0 +1,33 @@
+_id: yetOR6vI0hQcW7zS
+_key: '!items!yetOR6vI0hQcW7zS'
+name: Dazzle
+type: power
+img: icons/svg/eye.svg
+system:
+  key: dazzle
+  description: <p>One target is blinded for 1d3 rounds (AGI test to avoid)</p>
+  chain: Light
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17000
+ownership:
+  default: 0
+flags: {}

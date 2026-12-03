@@ -1,0 +1,32 @@
+_id: vFIn5ytTai39Rhgb
+_key: '!items!vFIn5ytTai39Rhgb'
+name: Bursting Glyph
+type: spell
+img: icons/svg/explosion.svg
+system:
+  key: bursting-glyph
+  description: <p>A thrown rune bursts for 3d6 Energy in a 3-yard radius</p>
+  chain: Battle
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: area
+    defense: dive
+    damage: 3d6
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7900
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,32 @@
+_id: st4YbEHfbUDMy5Ou
+_key: '!items!st4YbEHfbUDMy5Ou'
+name: Minor Illusion
+type: spell
+img: icons/svg/book.svg
+system:
+  key: minor-illusion
+  description: <p>A sound or a small image for 1 minute</p>
+  chain: Illusion
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 2100
+ownership:
+  default: 0
+flags: {}

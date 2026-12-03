@@ -1,0 +1,32 @@
+_id: cTQZjZ0eRwT3ScLE
+_key: '!items!cTQZjZ0eRwT3ScLE'
+name: Shield of Faith
+type: spell
+img: icons/svg/book.svg
+system:
+  key: shield-of-faith
+  description: <p>Allies within 5 yards get +3 armor and +10 Composure for 1 minute</p>
+  chain: Blessing
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: 5 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 5000
+ownership:
+  default: 0
+flags: {}

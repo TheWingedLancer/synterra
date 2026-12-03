@@ -1,0 +1,33 @@
+_id: HWFbX09RQoKDHH1E
+_key: '!items!HWFbX09RQoKDHH1E'
+name: Phantasm
+type: spell
+img: icons/svg/book.svg
+system:
+  key: phantasm
+  description: <p>A room-sized illusion covering all senses. Insight at −20 to see
+    through it</p>
+  chain: Illusion
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 2300
+ownership:
+  default: 0
+flags: {}

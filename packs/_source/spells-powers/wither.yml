@@ -1,0 +1,33 @@
+_id: DdoyrvYLwiOI2ifo
+_key: '!items!DdoyrvYLwiOI2ifo'
+name: Wither
+type: power
+img: icons/svg/lightning.svg
+system:
+  key: wither
+  description: '<p>Touch: 3d6 damage, ignoring armor (opposed by TOU)</p>'
+  chain: Others
+  tier: 4
+  difficulty: -30
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: single
+    defense: none
+    damage: 3d6
+    damageType: kinetic
+    ap: 0
+    armorFactor: 0
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: tou
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,33 @@
+_id: xXJbshfL6MQWKeUq
+_key: '!items!xXJbshfL6MQWKeUq'
+name: Lightning Lash
+type: spell
+img: icons/svg/lightning.svg
+system:
+  key: lightning-lash
+  description: <p>2d10 Energy (AP 3) at up to 20 yards. TOU test or Stunned for 1
+    round</p>
+  chain: Air
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 20 yd
+  duration: ''
+  element: lightning
+  attack:
+    mode: single
+    defense: dive
+    damage: 2d10
+    damageType: energy
+    ap: 3
+    armorFactor: 1
+    rider: TOU test or Stunned for 1 round
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 600
+ownership:
+  default: 0
+flags: {}

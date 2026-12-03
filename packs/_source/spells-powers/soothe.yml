@@ -1,0 +1,32 @@
+_id: qvkdpemt3HwR7brA
+_key: '!items!qvkdpemt3HwR7brA'
+name: Soothe
+type: spell
+img: icons/svg/book.svg
+system:
+  key: soothe
+  description: <p>Stop bleeding on one target</p>
+  chain: Healing
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 3300
+ownership:
+  default: 0
+flags: {}

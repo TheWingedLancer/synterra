@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.5.0 (2026-12-03)
+
+### Added
+
+- Spells and Powers compendium: all 208 entries from Handbook Chapter 11 (96 spells across the five Traditions and
+  Unbound, 112 powers across the six Disciplines and Open Mind), in a folder for each, in Chain and Tier order.
+- Each entry has its Chain, Tier, difficulty, Strain and effect. Attack spells and powers (Firebolt, Lightning Lash,
+  Thunderhead, Inferno, Tidal Surge, Bursting Glyph, Crush, Flick, Volley, Pyrokinesis, Flashpoint, Light Lance,
+  Sonic Burst, Wither) roll damage from the chat card with the right defense: Dodge for missiles, Dive for lightning,
+  beams and areas, none for Crush and Wither.
+- Powers that act against someone's will record what resists them (WIL, STR or TOU).
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.4.1 (2026-12-03)
 
 ### Changed

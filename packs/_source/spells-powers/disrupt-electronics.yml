@@ -1,0 +1,33 @@
+_id: r5Cqm3i6HFtclzNF
+_key: '!items!r5Cqm3i6HFtclzNF'
+name: Disrupt Electronics
+type: power
+img: icons/svg/eye.svg
+system:
+  key: disrupt-electronics
+  description: <p>One Signal or Lattice device within 10 yards glitches for 1 round</p>
+  chain: Current
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16500
+ownership:
+  default: 0
+flags: {}

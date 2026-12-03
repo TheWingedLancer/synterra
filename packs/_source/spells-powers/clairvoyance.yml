@@ -1,0 +1,33 @@
+_id: sqwQjgqXNgybCvKq
+_key: '!items!sqwQjgqXNgybCvKq'
+name: Clairvoyance
+type: power
+img: icons/svg/eye.svg
+system:
+  key: clairvoyance
+  description: <p>See a place you can't see within 100 yards for 1 minute</p>
+  chain: Far-Sensing
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 100 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13400
+ownership:
+  default: 0
+flags: {}

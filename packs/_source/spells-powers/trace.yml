@@ -1,0 +1,33 @@
+_id: 5Zd5fcQozGVKrckB
+_key: '!items!5Zd5fcQozGVKrckB'
+name: Trace
+type: power
+img: icons/svg/eye.svg
+system:
+  key: trace
+  description: <p>Follow a person's path, up to 1 day old</p>
+  chain: Pathfinding
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 14300
+ownership:
+  default: 0
+flags: {}

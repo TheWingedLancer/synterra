@@ -1,0 +1,34 @@
+_id: ODMraBcQkUboq1NZ
+_key: '!items!ODMraBcQkUboq1NZ'
+name: Mindweave
+type: power
+img: icons/svg/eye.svg
+system:
+  key: mindweave
+  description: <p>Link the whole group for a scene. Anyone can use the best rating
+    in the group for one chosen skill</p>
+  chain: Contact
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: ''
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10000
+ownership:
+  default: 0
+flags: {}

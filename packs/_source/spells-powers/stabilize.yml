@@ -1,0 +1,33 @@
+_id: BSMibzcDHbMEoKUK
+_key: '!items!BSMibzcDHbMEoKUK'
+name: Stabilize
+type: power
+img: icons/svg/eye.svg
+system:
+  key: stabilize
+  description: '<p>Touch: stop bleeding and stop a Grave wound getting worse</p>'
+  chain: Others
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 14900
+ownership:
+  default: 0
+flags: {}

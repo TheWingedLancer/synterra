@@ -1,0 +1,33 @@
+_id: IXfdCy8gnXI34jhQ
+_key: '!items!IXfdCy8gnXI34jhQ'
+name: Remote Viewing
+type: power
+img: icons/svg/eye.svg
+system:
+  key: remote-viewing
+  description: <p>See a place you know within 6 miles for 1 minute</p>
+  chain: Far-Sensing
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13500
+ownership:
+  default: 0
+flags: {}

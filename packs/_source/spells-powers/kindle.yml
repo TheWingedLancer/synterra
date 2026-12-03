@@ -1,0 +1,32 @@
+_id: ckje3OnMadGgptUY
+_key: '!items!ckje3OnMadGgptUY'
+name: Kindle
+type: spell
+img: icons/svg/book.svg
+system:
+  key: kindle
+  description: <p>Light a fire or warm a room for a night</p>
+  chain: Fire
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: fire
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 900
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,33 @@
+_id: sFT1BHgwqCxLfnbL
+_key: '!items!sFT1BHgwqCxLfnbL'
+name: Runic Lock
+type: spell
+img: icons/svg/book.svg
+system:
+  key: runic-lock
+  description: <p>Seal a door or container. Opening it is an opposed test against
+    your casting DoS</p>
+  chain: Binding
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 6600
+ownership:
+  default: 0
+flags: {}

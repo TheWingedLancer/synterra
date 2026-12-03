@@ -1,0 +1,33 @@
+_id: Z31BQcRfU8PqfHgJ
+_key: '!items!Z31BQcRfU8PqfHgJ'
+name: Thunderhead
+type: spell
+img: icons/svg/lightning.svg
+system:
+  key: thunderhead
+  description: '<p>Summon a storm half a mile across for 10 minutes. Call one bolt
+    per round: 3d10 Energy, and TOU test or Stunned for 1 round</p>'
+  chain: Air
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: lightning
+  attack:
+    mode: single
+    defense: dive
+    damage: 3d10
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: TOU test or Stunned for 1 round
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 800
+ownership:
+  default: 0
+flags: {}

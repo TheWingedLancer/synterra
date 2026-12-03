@@ -164,10 +164,11 @@ Skills the actor doesn't own are looked up by key in the Skills compendium (`syn
 
 Pack source is YAML under `packs/_source/<pack>/`, one file per document named after its `key`. Document ids are fixed 16-character strings derived from the key, so they never change between builds. `npm run packs:compile` builds the LevelDB packs into `packs/<pack>/`, which git ignores.
 
-| Pack      | Type | Contents                                                                                                                           |
-| --------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| `skills`  | Item | Every Universal and Era skill from the Player's Handbook, Chapter 5, plus Natural Weapons, the five Traditions and six Disciplines |
-| `weapons` | Item | The Chapter 7 weapon table and Aspect pistols (`weapon`), plus ammunition units, power packs and the five elemental cells (`gear`) |
+| Pack            | Type | Contents                                                                                                                           |
+| --------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `skills`        | Item | Every Universal and Era skill from the Player's Handbook, Chapter 5, plus Natural Weapons, the five Traditions and six Disciplines |
+| `spells-powers` | Item | All 208 spells and powers from Handbook Chapter 11, in a folder per Tradition and Discipline, in Chain and Tier order              |
+| `weapons`       | Item | The Chapter 7 weapon table and Aspect pistols (`weapon`), plus ammunition units, power packs and the five elemental cells (`gear`) |
 
 ## Earths and the Drift
 

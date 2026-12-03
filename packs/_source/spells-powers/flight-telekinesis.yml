@@ -1,0 +1,33 @@
+_id: 0I9LZ0BZ28DwUjZT
+_key: '!items!0I9LZ0BZ28DwUjZT'
+name: Flight
+type: power
+img: icons/svg/eye.svg
+system:
+  key: flight-telekinesis
+  description: <p>Fly at your Move for 1 minute per DoS</p>
+  chain: Force
+  tier: 4
+  difficulty: -30
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11600
+ownership:
+  default: 0
+flags: {}

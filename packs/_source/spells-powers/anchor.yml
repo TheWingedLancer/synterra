@@ -1,0 +1,33 @@
+_id: MqGRG6yIWRg0b85j
+_key: '!items!MqGRG6yIWRg0b85j'
+name: Anchor
+type: power
+img: icons/svg/eye.svg
+system:
+  key: anchor
+  description: <p>Make an Echo-Lock without a Lattice lab</p>
+  chain: Hold
+  tier: 4
+  difficulty: -40
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 18400
+ownership:
+  default: 0
+flags: {}

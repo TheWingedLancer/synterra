@@ -1,0 +1,32 @@
+_id: fLNFX2bCIkMtkylL
+_key: '!items!fLNFX2bCIkMtkylL'
+name: Earthen Grasp
+type: spell
+img: icons/svg/book.svg
+system:
+  key: earthen-grasp
+  description: <p>The ground seizes one target. AGI test or Restrained for 1d3 rounds</p>
+  chain: Earth
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: earth
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 200
+ownership:
+  default: 0
+flags: {}

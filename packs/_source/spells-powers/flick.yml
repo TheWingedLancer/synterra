@@ -1,0 +1,33 @@
+_id: fGIxyVcB6IlXA6Z4
+_key: '!items!fGIxyVcB6IlXA6Z4'
+name: Flick
+type: power
+img: icons/svg/lightning.svg
+system:
+  key: flick
+  description: <p>Throw a small object at up to 20 yards for 1d6 Kinetic</p>
+  chain: Projectile
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: 20 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: single
+    defense: dodge
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 12500
+ownership:
+  default: 0
+flags: {}

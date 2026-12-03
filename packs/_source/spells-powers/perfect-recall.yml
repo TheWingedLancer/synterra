@@ -1,0 +1,34 @@
+_id: 1uDiT5MhSOjzsvw1
+_key: '!items!1uDiT5MhSOjzsvw1'
+name: Perfect Recall
+type: power
+img: icons/svg/eye.svg
+system:
+  key: perfect-recall
+  description: <p>Recall exactly anything you saw, heard or read in the last month,
+    as the Eidetic Memory Facet, for one test</p>
+  chain: Focus
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 19400
+ownership:
+  default: 0
+flags: {}

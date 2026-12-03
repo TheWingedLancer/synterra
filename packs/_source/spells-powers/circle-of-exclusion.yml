@@ -1,0 +1,33 @@
+_id: gnZRIQuWjasTivfO
+_key: '!items!gnZRIQuWjasTivfO'
+name: Circle of Exclusion
+type: spell
+img: icons/svg/book.svg
+system:
+  key: circle-of-exclusion
+  description: <p>A 3-yard circle that one named kind of creature can't cross (opposed
+    by its WIL) for 1 hour</p>
+  chain: Warding
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 1900
+ownership:
+  default: 0
+flags: {}

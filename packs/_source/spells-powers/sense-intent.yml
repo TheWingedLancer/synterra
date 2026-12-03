@@ -1,0 +1,32 @@
+_id: Dt1lgu1aE4CdnmYr
+_key: '!items!Dt1lgu1aE4CdnmYr'
+name: Sense Intent
+type: spell
+img: icons/svg/book.svg
+system:
+  key: sense-intent
+  description: <p>Sense hostile intent within 20 yards for 10 minutes</p>
+  chain: Revelation
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 20 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 6200
+ownership:
+  default: 0
+flags: {}

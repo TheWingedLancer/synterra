@@ -1,0 +1,33 @@
+_id: sZVwz4R5NlQfxe0B
+_key: '!items!sZVwz4R5NlQfxe0B'
+name: Prophecy
+type: spell
+img: icons/svg/book.svg
+system:
+  key: prophecy
+  description: <p>The GM gives a cryptic but true prophecy about your journey. Once
+    per Earth</p>
+  chain: Revelation
+  tier: 4
+  difficulty: -40
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 6400
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,34 @@
+_id: wXcDkCr5Tl8XOeQI
+_key: '!items!wXcDkCr5Tl8XOeQI'
+name: Scar Sight
+type: power
+img: icons/svg/eye.svg
+system:
+  key: scar-sight
+  description: <p>See the moment the Drift first marked this place. +20 to claim a
+    Drift Scar Echo</p>
+  chain: Past-Sensing
+  tier: 4
+  difficulty: -30
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 14000
+ownership:
+  default: 0
+flags: {}

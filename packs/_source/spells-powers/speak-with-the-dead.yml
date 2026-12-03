@@ -1,0 +1,32 @@
+_id: E3PDRp0qaXaGQEAo
+_key: '!items!E3PDRp0qaXaGQEAo'
+name: Speak with the Dead
+type: spell
+img: icons/svg/book.svg
+system:
+  key: speak-with-the-dead
+  description: <p>Ask a corpse one question per DoS</p>
+  chain: Banishing
+  tier: 2
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 5400
+ownership:
+  default: 0
+flags: {}

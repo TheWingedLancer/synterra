@@ -1,0 +1,33 @@
+_id: w8fVQId8Lr6I2CC4
+_key: '!items!w8fVQId8Lr6I2CC4'
+name: Mind Link
+type: power
+img: icons/svg/eye.svg
+system:
+  key: mind-link
+  description: <p>Silent speech between willing minds within half a mile for 1 hour</p>
+  chain: Contact
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: ''
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 9800
+ownership:
+  default: 0
+flags: {}

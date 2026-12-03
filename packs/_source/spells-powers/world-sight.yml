@@ -1,0 +1,34 @@
+_id: 1nZgh4XVgSQ1Ee9n
+_key: '!items!1nZgh4XVgSQ1Ee9n'
+name: World-Sight
+type: power
+img: icons/svg/eye.svg
+system:
+  key: world-sight
+  description: '<p>Before the Seam opens, glimpse the next Earth: its Era and one
+    image</p>'
+  chain: Far-Sensing
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13600
+ownership:
+  default: 0
+flags: {}

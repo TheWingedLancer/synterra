@@ -1,0 +1,33 @@
+_id: MmrGpXXn1bunGY4W
+_key: '!items!MmrGpXXn1bunGY4W'
+name: Trail Rune
+type: spell
+img: icons/svg/book.svg
+system:
+  key: trail-rune
+  description: <p>Leave markers only your group can see. They glow when an ally is
+    near</p>
+  chain: Wayfinding
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7300
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,32 @@
+_id: md3NxiosuCHLSPTT
+_key: '!items!md3NxiosuCHLSPTT'
+name: Mend Object
+type: spell
+img: icons/svg/book.svg
+system:
+  key: mend-object
+  description: <p>Repair a small broken object</p>
+  chain: Transmutation
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 2900
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,32 @@
+_id: XL69kAAFqCshpdcT
+_key: '!items!XL69kAAFqCshpdcT'
+name: Tongues
+type: spell
+img: icons/svg/book.svg
+system:
+  key: tongues
+  description: <p>Speak, read and understand any language fluently for 1 hour</p>
+  chain: Sight
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 8700
+ownership:
+  default: 0
+flags: {}

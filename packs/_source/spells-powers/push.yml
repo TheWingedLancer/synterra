@@ -1,0 +1,33 @@
+_id: pkfinUIbpabYhojB
+_key: '!items!pkfinUIbpabYhojB'
+name: Push
+type: power
+img: icons/svg/eye.svg
+system:
+  key: push
+  description: <p>Shove a person or move up to 200 lb. STR test or knocked prone</p>
+  chain: Force
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11400
+ownership:
+  default: 0
+flags: {}

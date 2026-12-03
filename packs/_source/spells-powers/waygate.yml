@@ -1,0 +1,33 @@
+_id: XVtoNhpBt40xS4sb
+_key: '!items!XVtoNhpBt40xS4sb'
+name: Waygate
+type: spell
+img: icons/svg/book.svg
+system:
+  key: waygate
+  description: <p>Two linked runes up to half a mile apart. Step through one and out
+    the other, for 1 minute</p>
+  chain: Wayfinding
+  tier: 3
+  difficulty: -20
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7500
+ownership:
+  default: 0
+flags: {}

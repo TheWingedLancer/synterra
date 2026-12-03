@@ -1,0 +1,34 @@
+_id: sp3z71lHHfn0ySis
+_key: '!items!sp3z71lHHfn0ySis'
+name: Ride the Current
+type: power
+img: icons/svg/eye.svg
+system:
+  key: ride-the-current
+  description: <p>Sense and push through a power grid or network. Use Computers or
+    Interface with no hardware</p>
+  chain: Current
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16700
+ownership:
+  default: 0
+flags: {}

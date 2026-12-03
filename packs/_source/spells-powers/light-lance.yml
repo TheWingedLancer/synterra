@@ -1,0 +1,33 @@
+_id: jd7bNv3Jy4PkYUO1
+_key: '!items!jd7bNv3Jy4PkYUO1'
+name: Light Lance
+type: power
+img: icons/svg/lightning.svg
+system:
+  key: light-lance
+  description: '<p>A beam at up to 60 yards: 3d10 Energy, AP 6</p>'
+  chain: Light
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: 60 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: single
+    defense: dive
+    damage: 3d10
+    damageType: energy
+    ap: 6
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17200
+ownership:
+  default: 0
+flags: {}

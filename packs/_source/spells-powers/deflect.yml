@@ -1,0 +1,34 @@
+_id: En0u0N7BXN8bNWjm
+_key: '!items!En0u0N7BXN8bNWjm'
+name: Deflect
+type: power
+img: icons/svg/eye.svg
+system:
+  key: deflect
+  description: <p>As a Reaction, +10 to Dodge one attack. Works against bullets and
+    beams</p>
+  chain: Barrier
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: reaction
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11700
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,34 @@
+_id: 6MqcYWuF9t5XWUh0
+_key: '!items!6MqcYWuF9t5XWUh0'
+name: Heat Sink
+type: power
+img: icons/svg/eye.svg
+system:
+  key: heat-sink
+  description: '<p>Draw out heat in a 10-yard area: freeze water, put out fires, or
+    2d6 cold damage</p>'
+  chain: Fire
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16300
+ownership:
+  default: 0
+flags: {}

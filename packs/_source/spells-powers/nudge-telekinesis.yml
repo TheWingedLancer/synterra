@@ -1,0 +1,33 @@
+_id: g2tGox7MnZVQujdj
+_key: '!items!g2tGox7MnZVQujdj'
+name: Nudge
+type: power
+img: icons/svg/eye.svg
+system:
+  key: nudge-telekinesis
+  description: <p>Move an object of up to 2 lb</p>
+  chain: Force
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11300
+ownership:
+  default: 0
+flags: {}

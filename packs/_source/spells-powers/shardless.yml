@@ -1,0 +1,33 @@
+_id: Zi8JkQMdTK0pLR5D
+_key: '!items!Zi8JkQMdTK0pLR5D'
+name: Shardless
+type: power
+img: icons/svg/eye.svg
+system:
+  key: shardless
+  description: <p>Your shard can't be detected by any creature or device for one day</p>
+  chain: Veil
+  tier: 3
+  difficulty: -20
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 19100
+ownership:
+  default: 0
+flags: {}

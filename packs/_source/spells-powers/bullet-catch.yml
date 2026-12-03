@@ -1,0 +1,33 @@
+_id: NRsRBU5GlAJ8qXDJ
+_key: '!items!NRsRBU5GlAJ8qXDJ'
+name: Bullet Catch
+type: power
+img: icons/svg/eye.svg
+system:
+  key: bullet-catch
+  description: '<p>Reaction: stop one bullet or missile in mid-air</p>'
+  chain: Projectile
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: reaction
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 12700
+ownership:
+  default: 0
+flags: {}

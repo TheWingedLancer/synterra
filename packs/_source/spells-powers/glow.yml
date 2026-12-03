@@ -1,0 +1,33 @@
+_id: bmjPYf4FOAVGhQHd
+_key: '!items!bmjPYf4FOAVGhQHd'
+name: Glow
+type: power
+img: icons/svg/eye.svg
+system:
+  key: glow
+  description: <p>Light a 10-yard area for 1 hour</p>
+  chain: Light
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16900
+ownership:
+  default: 0
+flags: {}

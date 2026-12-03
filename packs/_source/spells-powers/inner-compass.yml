@@ -1,0 +1,34 @@
+_id: x7XlYFCDh7oaYHe0
+_key: '!items!x7XlYFCDh7oaYHe0'
+name: Inner Compass
+type: power
+img: icons/svg/eye.svg
+system:
+  key: inner-compass
+  description: <p>For 1 day you always know north, the exact time, and the way back
+    to any place you've been on this Earth</p>
+  chain: Focus
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 19500
+ownership:
+  default: 0
+flags: {}

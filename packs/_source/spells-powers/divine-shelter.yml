@@ -1,0 +1,33 @@
+_id: 3HG3brbm2jhcolcb
+_key: '!items!3HG3brbm2jhcolcb'
+name: Divine Shelter
+type: spell
+img: icons/svg/book.svg
+system:
+  key: divine-shelter
+  description: <p>Up to 1 person per DoS who would die this round drops to 0 Health
+    and stabilizes instead</p>
+  chain: Protection
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 6000
+ownership:
+  default: 0
+flags: {}

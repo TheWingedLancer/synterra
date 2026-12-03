@@ -1,0 +1,34 @@
+_id: Vt047H1A5AmwmfnM
+_key: '!items!Vt047H1A5AmwmfnM'
+name: Divergence Sight
+type: power
+img: icons/svg/eye.svg
+system:
+  key: divergence-sight
+  description: <p>Learn how this Earth's history split from yours, and its strangest
+    feature</p>
+  chain: Resonance
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 18600
+ownership:
+  default: 0
+flags: {}

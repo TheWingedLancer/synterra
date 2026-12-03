@@ -1,0 +1,34 @@
+_id: krW7B4h4mzLXU1VV
+_key: '!items!krW7B4h4mzLXU1VV'
+name: Resonant Shatter
+type: power
+img: icons/svg/eye.svg
+system:
+  key: resonant-shatter
+  description: '<p>Shatter glass, stone or metal: 4d10 to an object, or one target''s
+    armor loses 4 points permanently</p>'
+  chain: Sound
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17600
+ownership:
+  default: 0
+flags: {}

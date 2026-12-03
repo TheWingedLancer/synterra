@@ -1,0 +1,33 @@
+_id: qPoYEMfXu9rTcVA3
+_key: '!items!qPoYEMfXu9rTcVA3'
+name: Rune of Return
+type: spell
+img: icons/svg/book.svg
+system:
+  key: rune-of-return
+  description: <p>Always know the direction and distance to one marked rune on this
+    Earth</p>
+  chain: Wayfinding
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7400
+ownership:
+  default: 0
+flags: {}

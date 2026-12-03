@@ -1,0 +1,33 @@
+_id: hMT9Swsg1IqCbqlo
+_key: '!items!hMT9Swsg1IqCbqlo'
+name: Flashpoint
+type: power
+img: icons/svg/explosion.svg
+system:
+  key: flashpoint
+  description: <p>5-yard burst, 3d10 Energy</p>
+  chain: Fire
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: fire
+  attack:
+    mode: area
+    defense: dive
+    damage: 3d10
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: Burning
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16400
+ownership:
+  default: 0
+flags: {}

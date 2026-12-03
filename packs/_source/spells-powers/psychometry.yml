@@ -1,0 +1,33 @@
+_id: Rdh7eykx3xgYjQaR
+_key: '!items!Rdh7eykx3xgYjQaR'
+name: Psychometry
+type: power
+img: icons/svg/eye.svg
+system:
+  key: psychometry
+  description: <p>Touch an object and see one event from its past per DoS</p>
+  chain: Past-Sensing
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13700
+ownership:
+  default: 0
+flags: {}

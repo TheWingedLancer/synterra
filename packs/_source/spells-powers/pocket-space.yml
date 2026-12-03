@@ -1,0 +1,34 @@
+_id: C7LfNPDwsmb14yBe
+_key: '!items!C7LfNPDwsmb14yBe'
+name: Pocket Space
+type: spell
+img: icons/svg/book.svg
+system:
+  key: pocket-space
+  description: <p>Open a hidden space that holds up to 20 Enc, which counts as Enc
+    0, for 1 day per DoS. It opens wherever you are, even after a drift. When the
+    spell ends, or on a Null Earth, its contents fall out at your feet</p>
+  chain: Craft
+  tier: 4
+  difficulty: -30
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 9200
+ownership:
+  default: 0
+flags: {}

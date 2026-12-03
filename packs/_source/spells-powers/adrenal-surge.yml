@@ -1,0 +1,33 @@
+_id: s8uHmlKo3qW2gz3V
+_key: '!items!s8uHmlKo3qW2gz3V'
+name: Adrenal Surge
+type: power
+img: icons/svg/eye.svg
+system:
+  key: adrenal-surge
+  description: <p>+20 STR or AGI for 1 minute</p>
+  chain: Self
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 14600
+ownership:
+  default: 0
+flags: {}

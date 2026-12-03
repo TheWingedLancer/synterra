@@ -1,0 +1,33 @@
+_id: mGV3XBNf8WASCfPX
+_key: '!items!mGV3XBNf8WASCfPX'
+name: Spark
+type: power
+img: icons/svg/eye.svg
+system:
+  key: spark
+  description: <p>Light something flammable within 10 yards</p>
+  chain: Fire
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16100
+ownership:
+  default: 0
+flags: {}

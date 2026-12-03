@@ -1,0 +1,32 @@
+_id: GfM4czPC8O6DopOO
+_key: '!items!GfM4czPC8O6DopOO'
+name: Light
+type: spell
+img: icons/svg/book.svg
+system:
+  key: light
+  description: <p>An object you touch glows, lighting a 10-yard area for 1 hour</p>
+  chain: Sight
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 8500
+ownership:
+  default: 0
+flags: {}

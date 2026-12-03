@@ -1,0 +1,34 @@
+_id: mfyCyHvygLNfiUd1
+_key: '!items!mfyCyHvygLNfiUd1'
+name: Psychic Riposte
+type: power
+img: icons/svg/eye.svg
+system:
+  key: psychic-riposte
+  description: '<p>Reaction: anyone who targets you with a mental power takes 2d6
+    Psychic</p>'
+  chain: Mind Shield
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: reaction
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: ''
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10700
+ownership:
+  default: 0
+flags: {}

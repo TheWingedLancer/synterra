@@ -1,0 +1,33 @@
+_id: 2bYsFmfVr4f9LoPO
+_key: '!items!2bYsFmfVr4f9LoPO'
+name: Combat Foresight
+type: power
+img: icons/svg/eye.svg
+system:
+  key: combat-foresight
+  description: <p>+10 to Dodge and Parry for one fight</p>
+  chain: Senses
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13000
+ownership:
+  default: 0
+flags: {}

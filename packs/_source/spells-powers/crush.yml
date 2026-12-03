@@ -1,0 +1,33 @@
+_id: XwfrKz7ezR3XXqgb
+_key: '!items!XwfrKz7ezR3XXqgb'
+name: Crush
+type: power
+img: icons/svg/lightning.svg
+system:
+  key: crush
+  description: <p>2d6 + DoS Kinetic damage. Armor counts half</p>
+  chain: Force
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: single
+    defense: none
+    damage: 2d6
+    damageType: kinetic
+    ap: 0
+    armorFactor: 0.5
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11500
+ownership:
+  default: 0
+flags: {}

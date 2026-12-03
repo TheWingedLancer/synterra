@@ -1,0 +1,33 @@
+_id: RWmvaEFdZPlLt0yK
+_key: '!items!RWmvaEFdZPlLt0yK'
+name: Flight
+type: spell
+img: icons/svg/book.svg
+system:
+  key: flight-unbound
+  description: <p>You, or one willing person you touch, can fly at twice your Move
+    for 10 minutes, +10 minutes per DoS. When it ends, you drift safely to the ground</p>
+  chain: Motion
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 8300
+ownership:
+  default: 0
+flags: {}

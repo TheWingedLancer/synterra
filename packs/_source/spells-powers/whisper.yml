@@ -1,0 +1,33 @@
+_id: BuWAK1kxTzpcM0Ps
+_key: '!items!BuWAK1kxTzpcM0Ps'
+name: Whisper
+type: power
+img: icons/svg/eye.svg
+system:
+  key: whisper
+  description: <p>Send your voice to one person up to 50 yards away</p>
+  chain: Sound
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17300
+ownership:
+  default: 0
+flags: {}

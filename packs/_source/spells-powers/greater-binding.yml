@@ -1,0 +1,33 @@
+_id: gOjCQ3PAen3HevQF
+_key: '!items!gOjCQ3PAen3HevQF'
+name: Greater Binding
+type: spell
+img: icons/svg/book.svg
+system:
+  key: greater-binding
+  description: <p>Summon a powerful entity and bind it to one service (opposed by
+    its WIL). If you fail, it's free, and angry</p>
+  chain: Summoning
+  tier: 4
+  difficulty: -30
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 2800
+ownership:
+  default: 0
+flags: {}

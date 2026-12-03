@@ -1,0 +1,33 @@
+_id: mJzhesOd38RxPdcf
+_key: '!items!mJzhesOd38RxPdcf'
+name: Surface Thoughts
+type: power
+img: icons/svg/eye.svg
+system:
+  key: surface-thoughts
+  description: <p>Read what someone is thinking right now</p>
+  chain: Contact
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 9700
+ownership:
+  default: 0
+flags: {}

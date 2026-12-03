@@ -1,0 +1,33 @@
+_id: Vuc23LHBH03pOfgt
+_key: '!items!Vuc23LHBH03pOfgt'
+name: Suppress Pain
+type: power
+img: icons/svg/eye.svg
+system:
+  key: suppress-pain
+  description: <p>Ignore the Bloodied penalty for 10 minutes</p>
+  chain: Body
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 19700
+ownership:
+  default: 0
+flags: {}

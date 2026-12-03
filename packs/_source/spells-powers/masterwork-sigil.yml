@@ -1,0 +1,33 @@
+_id: UO09gAHwzxOcixKe
+_key: '!items!UO09gAHwzxOcixKe'
+name: Masterwork Sigil
+type: spell
+img: icons/svg/book.svg
+system:
+  key: masterwork-sigil
+  description: <p>Give an item one permanent special property, approved by the GM.
+    Costs 3 XP</p>
+  chain: Enchanting
+  tier: 4
+  difficulty: -30
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7200
+ownership:
+  default: 0
+flags: {}

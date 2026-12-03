@@ -1,0 +1,33 @@
+_id: vRj1NpeOjsHt5rN1
+_key: '!items!vRj1NpeOjsHt5rN1'
+name: Heightened Senses
+type: power
+img: icons/svg/eye.svg
+system:
+  key: heightened-senses
+  description: <p>+20 Awareness for one scene</p>
+  chain: Physical
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15300
+ownership:
+  default: 0
+flags: {}

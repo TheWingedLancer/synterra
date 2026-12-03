@@ -1,0 +1,33 @@
+_id: oyRz6gLsVcEtSjhy
+_key: '!items!oyRz6gLsVcEtSjhy'
+name: Pyrokinesis
+type: power
+img: icons/svg/lightning.svg
+system:
+  key: pyrokinesis
+  description: <p>2d8 Energy damage at up to 20 yards</p>
+  chain: Fire
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 20 yd
+  duration: ''
+  element: fire
+  attack:
+    mode: single
+    defense: dodge
+    damage: 2d8
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: Burning
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,34 @@
+_id: F4ortJH23WE0FrN9
+_key: '!items!F4ortJH23WE0FrN9'
+name: Sending
+type: power
+img: icons/svg/eye.svg
+system:
+  key: sending
+  description: <p>Send a one-way thought message of up to 25 words to someone you
+    know on this Earth within 10 miles, +10 miles per DoS</p>
+  chain: Reach
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 20200
+ownership:
+  default: 0
+flags: {}

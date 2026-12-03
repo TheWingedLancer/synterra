@@ -1,0 +1,34 @@
+_id: LdmcXFLVgOQYmidS
+_key: '!items!LdmcXFLVgOQYmidS'
+name: Sonic Burst
+type: power
+img: icons/svg/explosion.svg
+system:
+  key: sonic-burst
+  description: <p>2d8 damage in a 5-yard cone. TOU test or deafened and stunned 1
+    round</p>
+  chain: Sound
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: area
+    defense: dive
+    damage: 2d8
+    damageType: kinetic
+    ap: 0
+    armorFactor: 1
+    rider: TOU test or Deafened and Stunned for 1 round
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17500
+ownership:
+  default: 0
+flags: {}

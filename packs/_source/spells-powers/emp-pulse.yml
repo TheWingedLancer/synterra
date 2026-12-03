@@ -1,0 +1,34 @@
+_id: W6m8p8nf2dGvrXwA
+_key: '!items!W6m8p8nf2dGvrXwA'
+name: EMP Pulse
+type: power
+img: icons/svg/eye.svg
+system:
+  key: emp-pulse
+  description: <p>All Signal and Lattice electronics within 30 yards shut down for
+    1d10 minutes. Exo-Rigs freeze</p>
+  chain: Current
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: 30 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16800
+ownership:
+  default: 0
+flags: {}

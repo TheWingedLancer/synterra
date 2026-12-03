@@ -1,0 +1,34 @@
+_id: pDTpGHRdrWuMhFXw
+_key: '!items!pDTpGHRdrWuMhFXw'
+name: Shapeflesh
+type: power
+img: icons/svg/eye.svg
+system:
+  key: shapeflesh
+  description: <p>Change your appearance for 1 day, or regrow a lost limb over one
+    week</p>
+  chain: Self
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 14800
+ownership:
+  default: 0
+flags: {}

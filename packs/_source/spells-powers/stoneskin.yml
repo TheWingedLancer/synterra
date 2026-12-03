@@ -1,0 +1,33 @@
+_id: dDGgHt8Zyc0jHJBW
+_key: '!items!dDGgHt8Zyc0jHJBW'
+name: Stoneskin
+type: spell
+img: icons/svg/book.svg
+system:
+  key: stoneskin
+  description: <p>+5 Kinetic and Ballistic armor on all locations for 1 minute. −10
+    to Agility skills</p>
+  chain: Earth
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: earth
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 300
+ownership:
+  default: 0
+flags: {}

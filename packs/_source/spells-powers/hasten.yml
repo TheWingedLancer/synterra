@@ -1,0 +1,33 @@
+_id: pH65BOlc6cv3VdVO
+_key: '!items!pH65BOlc6cv3VdVO'
+name: Hasten
+type: power
+img: icons/svg/eye.svg
+system:
+  key: hasten
+  description: <p>Open the Seam early, by up to 1 hour per DoS</p>
+  chain: Seam
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 17900
+ownership:
+  default: 0
+flags: {}

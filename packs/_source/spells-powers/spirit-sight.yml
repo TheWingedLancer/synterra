@@ -1,0 +1,32 @@
+_id: X8mhiMVWeQjRiphV
+_key: '!items!X8mhiMVWeQjRiphV'
+name: Spirit Sight
+type: spell
+img: icons/svg/book.svg
+system:
+  key: spirit-sight
+  description: <p>See ghosts, spirits and invisible things for 10 minutes</p>
+  chain: Spirit
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 3800
+ownership:
+  default: 0
+flags: {}

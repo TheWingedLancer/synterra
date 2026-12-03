@@ -1,0 +1,33 @@
+_id: e908udasXTer2Qwt
+_key: '!items!e908udasXTer2Qwt'
+name: Banish
+type: spell
+img: icons/svg/book.svg
+system:
+  key: banish
+  description: <p>Send a spirit or summoned creature back where it came from (opposed
+    by its WIL)</p>
+  chain: Banishing
+  tier: 3
+  difficulty: -20
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 5500
+ownership:
+  default: 0
+flags: {}

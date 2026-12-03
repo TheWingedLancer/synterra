@@ -1,0 +1,33 @@
+_id: 7oLaeLqZqSP31shz
+_key: '!items!7oLaeLqZqSP31shz'
+name: Lasting Rune
+type: spell
+img: icons/svg/book.svg
+system:
+  key: lasting-rune
+  description: <p>Make a Tier 1 or 2 Enchanting effect permanent on one item. Costs
+    1 XP</p>
+  chain: Enchanting
+  tier: 3
+  difficulty: -20
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7100
+ownership:
+  default: 0
+flags: {}

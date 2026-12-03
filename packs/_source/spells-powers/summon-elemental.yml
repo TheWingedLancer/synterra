@@ -1,0 +1,40 @@
+_id: d4aLPC5HKNUE0rb8
+_key: '!items!d4aLPC5HKNUE0rb8'
+name: Summon Elemental
+type: spell
+img: icons/svg/book.svg
+system:
+  key: summon-elemental
+  description: '<p>Call a lesser elemental of Earth, Air, Fire or Water for 10 minutes,
+    +10 minutes per DoS, or a greater elemental with 3+ DoS. Its element must be nearby:
+    stone, open sky, flame or water. It follows Advanced commands (Complex for a greater
+    elemental) and fights for you until the spell ends or it reaches 0 Health. If
+    you go Down or unconscious, it''s free for the rest of the duration and usually
+    leaves. If you harm it, the binding breaks and it turns hostile. If you fail by
+    3 or more DoF, it arrives hostile: it attacks you on its first turn and pursues
+    only you, ignoring anyone not in its way, until the duration ends, you die, or
+    it''s Banished. Then it goes home</p>'
+  chain: Calling
+  tier: 4
+  difficulty: -30
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 9600
+ownership:
+  default: 0
+flags: {}

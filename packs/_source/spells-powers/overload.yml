@@ -1,0 +1,33 @@
+_id: 9y7dpGc2bEYXIqLR
+_key: '!items!9y7dpGc2bEYXIqLR'
+name: Overload
+type: power
+img: icons/svg/eye.svg
+system:
+  key: overload
+  description: <p>Burn out one device, or 2d6 damage to someone through their cyberware</p>
+  chain: Current
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 16600
+ownership:
+  default: 0
+flags: {}

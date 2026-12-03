@@ -1,0 +1,33 @@
+_id: 43l1oPEofRbezab8
+_key: '!items!43l1oPEofRbezab8'
+name: Disarm
+type: power
+img: icons/svg/eye.svg
+system:
+  key: disarm
+  description: <p>Tear a weapon from someone's grip (opposed by STR)</p>
+  chain: Manipulation
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: str
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 12200
+ownership:
+  default: 0
+flags: {}

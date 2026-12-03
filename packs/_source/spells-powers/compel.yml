@@ -1,0 +1,33 @@
+_id: vKfWTijUgB9oz4gZ
+_key: '!items!vKfWTijUgB9oz4gZ'
+name: Compel
+type: power
+img: icons/svg/eye.svg
+system:
+  key: compel
+  description: <p>Give one command the target must obey on their next turn</p>
+  chain: Influence
+  tier: 2
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10200
+ownership:
+  default: 0
+flags: {}

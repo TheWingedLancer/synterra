@@ -1,0 +1,32 @@
+_id: 4Huh4Xj6nlkcbvVE
+_key: '!items!4Huh4Xj6nlkcbvVE'
+name: Aegis
+type: spell
+img: icons/svg/book.svg
+system:
+  key: aegis
+  description: <p>A 5-yard dome for 1 minute. Ranged attacks into it are at −30</p>
+  chain: Protection
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 5900
+ownership:
+  default: 0
+flags: {}

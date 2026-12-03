@@ -1,0 +1,33 @@
+_id: 42K2a7vpdTdiqIjy
+_key: '!items!42K2a7vpdTdiqIjy'
+name: Danger Sense
+type: power
+img: icons/svg/eye.svg
+system:
+  key: danger-sense-open-mind
+  description: <p>For 1 hour you can't be surprised, and you gain +10 Initiative</p>
+  chain: Reach
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 20300
+ownership:
+  default: 0
+flags: {}

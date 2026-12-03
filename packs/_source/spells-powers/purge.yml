@@ -1,0 +1,33 @@
+_id: jy6GdBKNbSyayxJ9
+_key: '!items!jy6GdBKNbSyayxJ9'
+name: Purge
+type: power
+img: icons/svg/eye.svg
+system:
+  key: purge
+  description: <p>Cure one poison or disease</p>
+  chain: Others
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15100
+ownership:
+  default: 0
+flags: {}

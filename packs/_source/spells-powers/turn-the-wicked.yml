@@ -1,0 +1,33 @@
+_id: RWQbd0KCYQYxIKXJ
+_key: '!items!RWQbd0KCYQYxIKXJ'
+name: Turn the Wicked
+type: spell
+img: icons/svg/book.svg
+system:
+  key: turn-the-wicked
+  description: <p>Spirits and undead within 10 yards test Composure or flee for 1
+    round</p>
+  chain: Banishing
+  tier: 1
+  difficulty: 0
+  strain: 1
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 5300
+ownership:
+  default: 0
+flags: {}

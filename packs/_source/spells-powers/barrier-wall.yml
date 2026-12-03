@@ -1,0 +1,33 @@
+_id: 9kN1ekv5MFClRaik
+_key: '!items!9kN1ekv5MFClRaik'
+name: Barrier Wall
+type: power
+img: icons/svg/eye.svg
+system:
+  key: barrier-wall
+  description: <p>A 5-yard invisible wall with armor 10 for 1 minute</p>
+  chain: Barrier
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11900
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,32 @@
+_id: 2Uo3URIGqgETvcia
+_key: '!items!2Uo3URIGqgETvcia'
+name: Read the Threads
+type: spell
+img: icons/svg/book.svg
+system:
+  key: read-the-threads
+  description: <p>Learn the exact Window, or the next Earth's Era and mana rating</p>
+  chain: Divination
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 4400
+ownership:
+  default: 0
+flags: {}

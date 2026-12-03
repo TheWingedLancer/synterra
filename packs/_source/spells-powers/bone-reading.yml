@@ -1,0 +1,32 @@
+_id: xLGoFVfdPIX8PB2U
+_key: '!items!xLGoFVfdPIX8PB2U'
+name: Bone Reading
+type: spell
+img: icons/svg/book.svg
+system:
+  key: bone-reading
+  description: <p>Ask one question per DoS about a person who is present</p>
+  chain: Divination
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 4200
+ownership:
+  default: 0
+flags: {}

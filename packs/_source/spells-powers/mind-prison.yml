@@ -1,0 +1,34 @@
+_id: 5b1DhxhnbgXtthqz
+_key: '!items!5b1DhxhnbgXtthqz'
+name: Mind Prison
+type: power
+img: icons/svg/eye.svg
+system:
+  key: mind-prison
+  description: <p>Trap the target in an illusion, unaware of the world, for 1 minute
+    per DoS (WIL test each minute to escape)</p>
+  chain: Phantasm
+  tier: 4
+  difficulty: -40
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 11200
+ownership:
+  default: 0
+flags: {}

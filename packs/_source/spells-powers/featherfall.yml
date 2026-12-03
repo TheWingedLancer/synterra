@@ -1,0 +1,34 @@
+_id: hmBqlonyNrxZKuFM
+_key: '!items!hmBqlonyNrxZKuFM'
+name: Featherfall
+type: spell
+img: icons/svg/book.svg
+system:
+  key: featherfall
+  description: <p>Cast it as your Action, or as your Reaction when you or someone
+    within 10 yards starts to fall. You, or that person, fall gently for 1 minute
+    and take no falling damage</p>
+  chain: Motion
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 8100
+ownership:
+  default: 0
+flags: {}

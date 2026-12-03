@@ -1,0 +1,33 @@
+_id: vGWbU9RekDAgzGVj
+_key: '!items!vGWbU9RekDAgzGVj'
+name: Second Glance
+type: power
+img: icons/svg/eye.svg
+system:
+  key: second-glance
+  description: <p>Once this scene, reroll any one test after seeing the result</p>
+  chain: Senses
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13100
+ownership:
+  default: 0
+flags: {}

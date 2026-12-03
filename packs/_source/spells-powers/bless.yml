@@ -1,0 +1,32 @@
+_id: lHzWaVeEUZq51c4x
+_key: '!items!lHzWaVeEUZq51c4x'
+name: Bless
+type: spell
+img: icons/svg/book.svg
+system:
+  key: bless
+  description: <p>One ally gets +10 on their next test</p>
+  chain: Blessing
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 4900
+ownership:
+  default: 0
+flags: {}

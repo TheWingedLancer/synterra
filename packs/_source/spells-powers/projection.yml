@@ -1,0 +1,36 @@
+_id: fo9sAbo77GPzp1ON
+_key: '!items!fo9sAbo77GPzp1ON'
+name: Projection
+type: power
+img: icons/svg/eye.svg
+system:
+  key: projection
+  description: <p>For 10 minutes per DoS, travel as an Incorporeal presence to any
+    place you've been on this Earth. You can use Discipline powers that target minds.
+    Harm to your projected form is Psychic damage to you, and if your body dies, you
+    die</p>
+  chain: Projection
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 20800
+ownership:
+  default: 0
+flags: {}

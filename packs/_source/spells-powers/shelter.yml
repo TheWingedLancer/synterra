@@ -1,0 +1,34 @@
+_id: iAtdtN9N0aKijypW
+_key: '!items!iAtdtN9N0aKijypW'
+name: Shelter
+type: power
+img: icons/svg/eye.svg
+system:
+  key: shelter
+  description: <p>Someone you carry through a Seam stays with the group for one more
+    Window instead of being pulled home</p>
+  chain: Hold
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 18200
+ownership:
+  default: 0
+flags: {}

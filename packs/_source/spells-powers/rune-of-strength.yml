@@ -1,0 +1,32 @@
+_id: cXzXF7nwKYP08rMb
+_key: '!items!cXzXF7nwKYP08rMb'
+name: Rune of Strength
+type: spell
+img: icons/svg/book.svg
+system:
+  key: rune-of-strength
+  description: <p>A weapon gets +2 damage, or armor +2 on all locations, for one day</p>
+  chain: Enchanting
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7000
+ownership:
+  default: 0
+flags: {}

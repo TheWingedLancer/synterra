@@ -1,0 +1,32 @@
+_id: C3PhNXpBnJXtMpAr
+_key: '!items!C3PhNXpBnJXtMpAr'
+name: Knit Bone
+type: spell
+img: icons/svg/book.svg
+system:
+  key: knit-bone
+  description: <p>Fully heal one Minor or Serious Critical Wound</p>
+  chain: Healing
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 3500
+ownership:
+  default: 0
+flags: {}

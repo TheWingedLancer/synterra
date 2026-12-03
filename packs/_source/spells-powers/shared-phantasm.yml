@@ -1,0 +1,33 @@
+_id: VW0CmQtqZmcScp85
+_key: '!items!VW0CmQtqZmcScp85'
+name: Shared Phantasm
+type: power
+img: icons/svg/eye.svg
+system:
+  key: shared-phantasm
+  description: <p>Up to 2 people per DoS share the same illusion for 10 minutes</p>
+  chain: Phantasm
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 11100
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,33 @@
+_id: RqqUfSmpExVg5Nec
+_key: '!items!RqqUfSmpExVg5Nec'
+name: Wall of Flame
+type: spell
+img: icons/svg/book.svg
+system:
+  key: wall-of-flame
+  description: <p>A 10-yard wall of fire for 1 minute. Crossing it deals 2d6 Energy
+    and sets you Burning</p>
+  chain: Fire
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: fire
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1100
+ownership:
+  default: 0
+flags: {}

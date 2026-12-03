@@ -1,0 +1,36 @@
+_id: uHwSvI9Y2buFJ1gh
+_key: '!items!uHwSvI9Y2buFJ1gh'
+name: Call Beast
+type: spell
+img: icons/svg/book.svg
+system:
+  key: call-beast
+  description: <p>The nearest wild animal of Medium size or smaller (Large with 3+
+    DoS) comes and serves you for 10 minutes. It follows Simple commands and will
+    fight for you, but flees when Bloodied unless it's a predator or you scored 3+
+    DoS. If you go Down, it returns to the wild. If you harm it, the spell ends and
+    it turns on you. Uses the Bestiary's stat blocks</p>
+  chain: Calling
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 9500
+ownership:
+  default: 0
+flags: {}

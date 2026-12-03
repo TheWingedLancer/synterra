@@ -1,0 +1,33 @@
+_id: bjKqkwMQX6wNhvgD
+_key: '!items!bjKqkwMQX6wNhvgD'
+name: Dominate
+type: power
+img: icons/svg/eye.svg
+system:
+  key: dominate
+  description: <p>Control a target's actions for 1 minute per DoS</p>
+  chain: Influence
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10400
+ownership:
+  default: 0
+flags: {}

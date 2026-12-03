@@ -1,0 +1,33 @@
+_id: r8lAyfE6kQmjjk0f
+_key: '!items!r8lAyfE6kQmjjk0f'
+name: Tidal Surge
+type: spell
+img: icons/svg/explosion.svg
+system:
+  key: tidal-surge
+  description: '<p>A wave 20 yards wide: 3d10 Kinetic, and everyone in it is swept
+    2d10 yards and Drenched</p>'
+  chain: Water
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: water
+  attack:
+    mode: area
+    defense: dive
+    damage: 3d10
+    damageType: kinetic
+    ap: 0
+    armorFactor: 1
+    rider: Swept 2d10 yards and Drenched
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1600
+ownership:
+  default: 0
+flags: {}

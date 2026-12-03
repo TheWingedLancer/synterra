@@ -1,0 +1,33 @@
+_id: oi38p3Nvgu8YmhRR
+_key: '!items!oi38p3Nvgu8YmhRR'
+name: Inferno
+type: spell
+img: icons/svg/explosion.svg
+system:
+  key: inferno
+  description: <p>10-yard radius burst, 3d10 Energy. Everyone caught is Burning, and
+    everything flammable ignites</p>
+  chain: Fire
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: fire
+  attack:
+    mode: area
+    defense: dive
+    damage: 3d10
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: Burning
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,34 @@
+_id: nCBUaS3BmTTkYJx3
+_key: '!items!nCBUaS3BmTTkYJx3'
+name: Perfect Body
+type: power
+img: icons/svg/eye.svg
+system:
+  key: perfect-body
+  description: <p>+10 STR, AGI and TOU for one scene. You take −10 to physical tests
+    the next day</p>
+  chain: Physical
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15600
+ownership:
+  default: 0
+flags: {}

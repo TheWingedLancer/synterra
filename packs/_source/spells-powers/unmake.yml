@@ -1,0 +1,33 @@
+_id: tpkd48a6dIcRSnuF
+_key: '!items!tpkd48a6dIcRSnuF'
+name: Unmake
+type: power
+img: icons/svg/eye.svg
+system:
+  key: unmake
+  description: '<p>Tear apart a lock, door, machine or vehicle: 4d10 damage to objects</p>'
+  chain: Manipulation
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 12400
+ownership:
+  default: 0
+flags: {}

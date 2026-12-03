@@ -1,0 +1,34 @@
+_id: 2hF7OT4FxWCLYGXC
+_key: '!items!2hF7OT4FxWCLYGXC'
+name: Delay
+type: power
+img: icons/svg/eye.svg
+system:
+  key: delay
+  description: <p>Push the Seam back 1 hour per DoS. Each use on the same Earth is
+    at an extra −20</p>
+  chain: Seam
+  tier: 2
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 17800
+ownership:
+  default: 0
+flags: {}

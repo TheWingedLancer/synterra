@@ -1,0 +1,33 @@
+_id: QKyBqNN2aqdE5q24
+_key: '!items!QKyBqNN2aqdE5q24'
+name: Sanctuary
+type: spell
+img: icons/svg/book.svg
+system:
+  key: sanctuary
+  description: <p>Anyone who wants to attack the target must first pass a Composure
+    test, until the target attacks</p>
+  chain: Protection
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: theurgy
+effects: []
+folder: wyJeBndVIAcvmmEd
+sort: 5700
+ownership:
+  default: 0
+flags: {}

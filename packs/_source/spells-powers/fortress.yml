@@ -1,0 +1,34 @@
+_id: Ikhc6Qx6BKBSMqUv
+_key: '!items!Ikhc6Qx6BKBSMqUv'
+name: Fortress
+type: power
+img: icons/svg/eye.svg
+system:
+  key: fortress
+  description: <p>Everyone within 10 yards is immune to mind control and fear for
+    one scene</p>
+  chain: Mind Shield
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: ''
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10800
+ownership:
+  default: 0
+flags: {}

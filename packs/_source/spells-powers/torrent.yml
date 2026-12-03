@@ -1,0 +1,33 @@
+_id: UHtIg3YhAEIflcYR
+_key: '!items!UHtIg3YhAEIflcYR'
+name: Torrent
+type: spell
+img: icons/svg/book.svg
+system:
+  key: torrent
+  description: <p>A jet of water at up to 15 yards. STR test or knocked Prone and
+    pushed 1d5 yards. The target is Drenched. Puts out fires</p>
+  chain: Water
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 15 yd
+  duration: ''
+  element: water
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1400
+ownership:
+  default: 0
+flags: {}

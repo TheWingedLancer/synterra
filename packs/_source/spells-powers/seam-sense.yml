@@ -1,0 +1,34 @@
+_id: tcs5LV8LgrXvZsxU
+_key: '!items!tcs5LV8LgrXvZsxU'
+name: Seam Sense
+type: power
+img: icons/svg/eye.svg
+system:
+  key: seam-sense
+  description: <p>Learn the Window to the minute. +20 to Drift Sense tests on this
+    Earth</p>
+  chain: Seam
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 17700
+ownership:
+  default: 0
+flags: {}

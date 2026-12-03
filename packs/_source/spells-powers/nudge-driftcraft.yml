@@ -1,0 +1,35 @@
+_id: afhRXEjbThbQ6Wpy
+_key: '!items!afhRXEjbThbQ6Wpy'
+name: Nudge
+type: power
+img: icons/svg/eye.svg
+system:
+  key: nudge-driftcraft
+  description: '<p>Choose one feature of the next Earth: its Era, its mana rating,
+    or near water / near people / far from hunters. With an Echo-Lock, target a recorded
+    Earth</p>'
+  chain: Seam
+  tier: 4
+  difficulty: -30
+  strain: 4
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 18000
+ownership:
+  default: 0
+flags: {}

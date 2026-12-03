@@ -1,0 +1,33 @@
+_id: Dg7qqmrcjhOhrYLj
+_key: '!items!Dg7qqmrcjhOhrYLj'
+name: Ironhide
+type: power
+img: icons/svg/eye.svg
+system:
+  key: ironhide
+  description: <p>+4 Kinetic and Ballistic armor on all locations for one scene</p>
+  chain: Physical
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15500
+ownership:
+  default: 0
+flags: {}

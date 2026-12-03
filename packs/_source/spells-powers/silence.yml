@@ -1,0 +1,33 @@
+_id: ZJrJbVLEA10Cu54d
+_key: '!items!ZJrJbVLEA10Cu54d'
+name: Silence
+type: power
+img: icons/svg/eye.svg
+system:
+  key: silence
+  description: <p>A 10-yard zone of total silence for 1 minute</p>
+  chain: Sound
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17400
+ownership:
+  default: 0
+flags: {}

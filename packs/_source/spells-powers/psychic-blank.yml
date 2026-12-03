@@ -1,0 +1,33 @@
+_id: 5VJirBPkVIlCAhQ1
+_key: '!items!5VJirBPkVIlCAhQ1'
+name: Psychic Blank
+type: power
+img: icons/svg/eye.svg
+system:
+  key: psychic-blank
+  description: <p>You can't be detected by telepathy or scrying for 1 hour</p>
+  chain: Mind Shield
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: ''
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10600
+ownership:
+  default: 0
+flags: {}

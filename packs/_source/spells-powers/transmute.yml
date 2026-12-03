@@ -1,0 +1,33 @@
+_id: PRaoJHWtJGJfetZQ
+_key: '!items!PRaoJHWtJGJfetZQ'
+name: Transmute
+type: spell
+img: icons/svg/book.svg
+system:
+  key: transmute
+  description: <p>Turn up to 20 lb of one material into another of similar value for
+    1 hour</p>
+  chain: Transmutation
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 3100
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,34 @@
+_id: 2Zc7mjUk9GJA6iUc
+_key: '!items!2Zc7mjUk9GJA6iUc'
+name: Open and Seal
+type: spell
+img: icons/svg/book.svg
+system:
+  key: open-and-seal
+  description: '<p>Open a mechanical lock within 10 yards, or seal a door or container
+    for 1 hour: opening it then takes a STR or Lockcraft test at −20. Electronic locks
+    are unaffected</p>'
+  chain: Craft
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 9000
+ownership:
+  default: 0
+flags: {}

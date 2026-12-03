@@ -1,0 +1,33 @@
+_id: QNt3HsmqcyQfOVSq
+_key: '!items!QNt3HsmqcyQfOVSq'
+name: Tidewalker
+type: spell
+img: icons/svg/book.svg
+system:
+  key: tidewalker
+  description: <p>Up to 1 person per DoS can breathe underwater and walk on water
+    for 1 hour</p>
+  chain: Water
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: water
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1500
+ownership:
+  default: 0
+flags: {}

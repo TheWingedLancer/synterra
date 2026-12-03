@@ -1,0 +1,32 @@
+_id: c41CP9ScBYtOKw2C
+_key: '!items!c41CP9ScBYtOKw2C'
+name: Lighten Load
+type: spell
+img: icons/svg/book.svg
+system:
+  key: lighten-load
+  description: <p>Halve the Enc of everything one person carries for 1 hour</p>
+  chain: Craft
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 9100
+ownership:
+  default: 0
+flags: {}

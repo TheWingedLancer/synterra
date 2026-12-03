@@ -1,0 +1,33 @@
+_id: 2ue1ipfKbbhCkfi9
+_key: '!items!2ue1ipfKbbhCkfi9'
+name: Alter Material
+type: spell
+img: icons/svg/book.svg
+system:
+  key: alter-material
+  description: '<p>Change the hardness of up to 2 lb for a day: soften a lock, or
+    harden cloth to +2 armor</p>'
+  chain: Transmutation
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: hermetic
+effects: []
+folder: 3sg64oTRJEecjhQv
+sort: 3000
+ownership:
+  default: 0
+flags: {}

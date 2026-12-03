@@ -1,0 +1,33 @@
+_id: ZKacBcvEmBlcxkWZ
+_key: '!items!ZKacBcvEmBlcxkWZ'
+name: Earthquake
+type: spell
+img: icons/svg/book.svg
+system:
+  key: earthquake
+  description: '<p>30-yard radius tremor. AGI test or fall Prone and be Restrained
+    under rubble. Buildings may collapse: 2d10 Kinetic to anyone caught</p>'
+  chain: Earth
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: earth
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 400
+ownership:
+  default: 0
+flags: {}

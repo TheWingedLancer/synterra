@@ -1,0 +1,33 @@
+_id: CAGVvvZKpVd8cSyZ
+_key: '!items!CAGVvvZKpVd8cSyZ'
+name: Kinetic Shield
+type: power
+img: icons/svg/eye.svg
+system:
+  key: kinetic-shield
+  description: <p>+3 armor on all locations for one scene</p>
+  chain: Barrier
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 11800
+ownership:
+  default: 0
+flags: {}

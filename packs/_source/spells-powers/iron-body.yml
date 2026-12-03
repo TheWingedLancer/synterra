@@ -1,0 +1,34 @@
+_id: lrycrkzv3QhH7UaX
+_key: '!items!lrycrkzv3QhH7UaX'
+name: Iron Body
+type: power
+img: icons/svg/eye.svg
+system:
+  key: iron-body
+  description: <p>For 1 minute, ignore Stunned, Bloodied and Fatigue, and gain +2
+    Kinetic and Ballistic armor on all locations</p>
+  chain: Body
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 20000
+ownership:
+  default: 0
+flags: {}

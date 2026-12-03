@@ -1,0 +1,34 @@
+_id: Aip4BwoWK61ucvkq
+_key: '!items!Aip4BwoWK61ucvkq'
+name: Far Hearing
+type: power
+img: icons/svg/eye.svg
+system:
+  key: far-hearing
+  description: <p>For 1 minute, hear as if you were standing at a point you can see
+    within 30 yards</p>
+  chain: Projection
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: 30 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 20500
+ownership:
+  default: 0
+flags: {}

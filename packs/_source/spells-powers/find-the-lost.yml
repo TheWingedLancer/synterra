@@ -1,0 +1,33 @@
+_id: U9be7Cx3DpP8ttAh
+_key: '!items!U9be7Cx3DpP8ttAh'
+name: Find the Lost
+type: power
+img: icons/svg/eye.svg
+system:
+  key: find-the-lost
+  description: <p>Learn the direction to a named object you've touched before</p>
+  chain: Pathfinding
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 14100
+ownership:
+  default: 0
+flags: {}

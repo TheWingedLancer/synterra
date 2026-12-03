@@ -1,0 +1,33 @@
+_id: LP5ZmSGaLLfx8u0z
+_key: '!items!LP5ZmSGaLLfx8u0z'
+name: Toxin Resistance
+type: power
+img: icons/svg/eye.svg
+system:
+  key: toxin-resistance
+  description: <p>+30 to resist poison and disease for one day</p>
+  chain: Metabolic
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15800
+ownership:
+  default: 0
+flags: {}

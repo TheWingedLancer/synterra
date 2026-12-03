@@ -1,0 +1,32 @@
+_id: zEnU3JlSy3fy75vm
+_key: '!items!zEnU3JlSy3fy75vm'
+name: Purify
+type: spell
+img: icons/svg/book.svg
+system:
+  key: purify
+  description: <p>Make up to 3 gallons of water clean and drinkable</p>
+  chain: Water
+  tier: 1
+  difficulty: 20
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: water
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1300
+ownership:
+  default: 0
+flags: {}

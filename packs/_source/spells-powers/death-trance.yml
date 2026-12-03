@@ -1,0 +1,34 @@
+_id: ctWt0spVxG8ZQB4m
+_key: '!items!ctWt0spVxG8ZQB4m'
+name: Death Trance
+type: power
+img: icons/svg/eye.svg
+system:
+  key: death-trance
+  description: <p>Appear dead, and survive suffocation, cold or blood loss for up
+    to 6 hours</p>
+  chain: Metabolic
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15900
+ownership:
+  default: 0
+flags: {}

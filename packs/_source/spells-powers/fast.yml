@@ -1,0 +1,33 @@
+_id: l3Zv9fJOHw3QvJn4
+_key: '!items!l3Zv9fJOHw3QvJn4'
+name: Fast
+type: power
+img: icons/svg/eye.svg
+system:
+  key: fast
+  description: <p>Go one day without food, water or sleep with no penalty</p>
+  chain: Metabolic
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 15700
+ownership:
+  default: 0
+flags: {}

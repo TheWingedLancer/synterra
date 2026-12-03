@@ -1,0 +1,33 @@
+_id: Yogv6fMPbZuHqIOi
+_key: '!items!Yogv6fMPbZuHqIOi'
+name: Firebolt
+type: spell
+img: icons/svg/lightning.svg
+system:
+  key: firebolt
+  description: <p>2d8 Energy damage at up to 30 yards. On 2+ net DoS, the target is
+    Burning</p>
+  chain: Fire
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 30 yd
+  duration: ''
+  element: fire
+  attack:
+    mode: single
+    defense: dodge
+    damage: 2d8
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: Burning
+    riderMinDos: 2
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 1000
+ownership:
+  default: 0
+flags: {}

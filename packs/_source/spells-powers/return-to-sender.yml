@@ -1,0 +1,34 @@
+_id: i3FPRnWJqA61b9L7
+_key: '!items!i3FPRnWJqA61b9L7'
+name: Return to Sender
+type: power
+img: icons/svg/eye.svg
+system:
+  key: return-to-sender
+  description: '<p>Reaction: stop every missile aimed at you this round, and send
+    one back at its shooter for its normal damage</p>'
+  chain: Projectile
+  tier: 4
+  difficulty: -30
+  strain: 4
+  usage: reaction
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 12800
+ownership:
+  default: 0
+flags: {}

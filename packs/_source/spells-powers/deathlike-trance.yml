@@ -1,0 +1,35 @@
+_id: xEdH2HMGz81ihyD5
+_key: '!items!xEdH2HMGz81ihyD5'
+name: Deathlike Trance
+type: power
+img: icons/svg/eye.svg
+system:
+  key: deathlike-trance
+  description: <p>Fall into a trance that looks like death for up to 1 day. You need
+    almost no air, food or water, and Bleeding, poison and disease stop advancing.
+    Noticing you're alive takes Medicine at −30</p>
+  chain: Body
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 19900
+ownership:
+  default: 0
+flags: {}

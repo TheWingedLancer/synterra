@@ -1,0 +1,32 @@
+_id: JziHTsY7c10OQWMg
+_key: '!items!JziHTsY7c10OQWMg'
+name: Rune of Deflection
+type: spell
+img: icons/svg/book.svg
+system:
+  key: rune-of-deflection
+  description: <p>A shield or armor gets +3 against one damage type for a day</p>
+  chain: Battle
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: runic
+effects: []
+folder: RzbylFeSrVOuvKK6
+sort: 7800
+ownership:
+  default: 0
+flags: {}

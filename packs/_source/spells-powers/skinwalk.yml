@@ -1,0 +1,32 @@
+_id: eIesiZnP1mIfqs6U
+_key: '!items!eIesiZnP1mIfqs6U'
+name: Skinwalk
+type: spell
+img: icons/svg/book.svg
+system:
+  key: skinwalk
+  description: <p>Take the form of an animal for 1 hour per DoS</p>
+  chain: Spirit
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 4000
+ownership:
+  default: 0
+flags: {}

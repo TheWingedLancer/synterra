@@ -1,0 +1,34 @@
+_id: nlxgNAQHNmlcOeoT
+_key: '!items!nlxgNAQHNmlcOeoT'
+name: Smooth Wake
+type: power
+img: icons/svg/eye.svg
+system:
+  key: smooth-wake
+  description: <p>Your next Driftcraft power can't be detected by anyone watching
+    for resonance</p>
+  chain: Veil
+  tier: 2
+  difficulty: -10
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: driftcraft
+  resistedBy: ''
+effects: []
+folder: WDwa6PT7x6EYgD4r
+sort: 19000
+ownership:
+  default: 0
+flags: {}

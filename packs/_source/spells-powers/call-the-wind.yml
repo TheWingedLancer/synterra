@@ -1,0 +1,34 @@
+_id: C3s8qfpTzTbUprcP
+_key: '!items!C3s8qfpTzTbUprcP'
+name: Call the Wind
+type: spell
+img: icons/svg/book.svg
+system:
+  key: call-the-wind
+  description: <p>A 20-yard gale for 1 minute. Ranged attacks through it are at −30.
+    Anyone caught in it tests TOU or is Breathless for 1d3 rounds, and STR or is knocked
+    Prone</p>
+  chain: Air
+  tier: 3
+  difficulty: -10
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: air
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: elemental
+effects: []
+folder: EipIUQkpvGFvaOPd
+sort: 700
+ownership:
+  default: 0
+flags: {}

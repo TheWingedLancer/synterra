@@ -1,0 +1,34 @@
+_id: 1E6LoW1N1m78N9C8
+_key: '!items!1E6LoW1N1m78N9C8'
+name: Hostile Adaptation
+type: power
+img: icons/svg/eye.svg
+system:
+  key: hostile-adaptation
+  description: '<p>Survive one hostile environment for a day: thin or toxic air, extreme
+    heat or cold, radiation</p>'
+  chain: Metabolic
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 16000
+ownership:
+  default: 0
+flags: {}

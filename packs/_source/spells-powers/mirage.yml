@@ -1,0 +1,33 @@
+_id: MOnC2hnEMQtggu79
+_key: '!items!MOnC2hnEMQtggu79'
+name: Mirage
+type: power
+img: icons/svg/eye.svg
+system:
+  key: mirage
+  description: <p>One person sees a false image for 1 minute</p>
+  chain: Phantasm
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 11000
+ownership:
+  default: 0
+flags: {}

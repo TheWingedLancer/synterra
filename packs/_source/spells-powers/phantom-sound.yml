@@ -1,0 +1,33 @@
+_id: knrQNpNOvnYQiEJd
+_key: '!items!knrQNpNOvnYQiEJd'
+name: Phantom Sound
+type: power
+img: icons/svg/eye.svg
+system:
+  key: phantom-sound
+  description: <p>One person hears a sound that isn't there</p>
+  chain: Phantasm
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: wil
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10900
+ownership:
+  default: 0
+flags: {}

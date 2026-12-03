@@ -1,0 +1,33 @@
+_id: nZgNrS6rMAkPsfBD
+_key: '!items!nZgNrS6rMAkPsfBD'
+name: Step Between
+type: spell
+img: icons/svg/book.svg
+system:
+  key: step-between
+  description: <p>Teleport yourself and one person per DoS to a place you've seen
+    in person, up to 10 miles away on this Earth. It can't cross between Earths</p>
+  chain: Motion
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 8400
+ownership:
+  default: 0
+flags: {}

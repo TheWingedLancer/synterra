@@ -1,0 +1,33 @@
+_id: 7odScgcNMMS6AQXj
+_key: '!items!7odScgcNMMS6AQXj'
+name: Accelerated Healing
+type: power
+img: icons/svg/eye.svg
+system:
+  key: accelerated-healing
+  description: <p>Heal 2d10 Health over 10 minutes</p>
+  chain: Self
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 14700
+ownership:
+  default: 0
+flags: {}

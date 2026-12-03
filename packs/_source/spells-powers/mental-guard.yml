@@ -1,0 +1,33 @@
+_id: FWhDaaKHExAWOnWg
+_key: '!items!FWhDaaKHExAWOnWg'
+name: Mental Guard
+type: power
+img: icons/svg/eye.svg
+system:
+  key: mental-guard
+  description: <p>+20 to resist psionics and mind-affecting magic for one scene</p>
+  chain: Mind Shield
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telepathy
+  resistedBy: ''
+effects: []
+folder: QIGpueb8jAf2eUiN
+sort: 10500
+ownership:
+  default: 0
+flags: {}

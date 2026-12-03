@@ -1,0 +1,33 @@
+_id: iXhU4F9E5aqWgPK1
+_key: '!items!iXhU4F9E5aqWgPK1'
+name: Danger Sense
+type: power
+img: icons/svg/eye.svg
+system:
+  key: danger-sense-clairsentience
+  description: <p>+20 Initiative for one fight</p>
+  chain: Senses
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 12900
+ownership:
+  default: 0
+flags: {}

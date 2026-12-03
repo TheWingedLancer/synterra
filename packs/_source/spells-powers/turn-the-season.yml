@@ -1,0 +1,33 @@
+_id: B0g8FQLnlW7g9k7n
+_key: '!items!B0g8FQLnlW7g9k7n'
+name: Turn the Season
+type: spell
+img: icons/svg/book.svg
+system:
+  key: turn-the-season
+  description: '<p>Change the weather over 6 miles for a day: heatwave, blizzard or
+    dead calm</p>'
+  chain: Weather
+  tier: 4
+  difficulty: -40
+  strain: 6
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: shamanic
+effects: []
+folder: RFEnnMygotoNPyZD
+sort: 4800
+ownership:
+  default: 0
+flags: {}

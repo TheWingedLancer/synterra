@@ -1,0 +1,33 @@
+_id: gjzdw4jcxnnNP46K
+_key: '!items!gjzdw4jcxnnNP46K'
+name: Pain Suppression
+type: power
+img: icons/svg/eye.svg
+system:
+  key: pain-suppression
+  description: <p>Ignore the Bloodied penalty for one scene</p>
+  chain: Self
+  tier: 1
+  difficulty: 10
+  strain: 1
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: biokinesis
+  resistedBy: ''
+effects: []
+folder: fgqGfqN2yVjOgwcO
+sort: 14500
+ownership:
+  default: 0
+flags: {}

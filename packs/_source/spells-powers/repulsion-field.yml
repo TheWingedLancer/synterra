@@ -1,0 +1,34 @@
+_id: vQXG8wmuFxMslbpP
+_key: '!items!vQXG8wmuFxMslbpP'
+name: Repulsion Field
+type: power
+img: icons/svg/eye.svg
+system:
+  key: repulsion-field
+  description: <p>Nothing physical can come within 2 yards of you for 1 round per
+    DoS</p>
+  chain: Barrier
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: 2 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: telekinesis
+  resistedBy: ''
+effects: []
+folder: cINhPl2L72vrBJic
+sort: 12000
+ownership:
+  default: 0
+flags: {}

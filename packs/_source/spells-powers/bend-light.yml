@@ -1,0 +1,33 @@
+_id: 7NoXG49EJooAooVf
+_key: '!items!7NoXG49EJooAooVf'
+name: Bend Light
+type: power
+img: icons/svg/eye.svg
+system:
+  key: bend-light
+  description: <p>Become invisible for 1 minute per DoS. Others take −30 to spot you</p>
+  chain: Light
+  tier: 3
+  difficulty: -20
+  strain: 3
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: energetics
+  resistedBy: ''
+effects: []
+folder: oU129n3dkU7meC7P
+sort: 17100
+ownership:
+  default: 0
+flags: {}

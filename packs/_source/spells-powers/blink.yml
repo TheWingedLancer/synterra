@@ -1,0 +1,32 @@
+_id: S6wSyhrWMMDXUlpm
+_key: '!items!S6wSyhrWMMDXUlpm'
+name: Blink
+type: spell
+img: icons/svg/book.svg
+system:
+  key: blink
+  description: <p>Teleport to a spot you can see within 10 yards, +5 yards per DoS</p>
+  chain: Motion
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: 10 yd
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 8200
+ownership:
+  default: 0
+flags: {}

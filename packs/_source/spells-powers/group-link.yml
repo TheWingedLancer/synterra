@@ -1,0 +1,34 @@
+_id: 2PeArZ2gEfKRDNde
+_key: '!items!2PeArZ2gEfKRDNde'
+name: Group Link
+type: power
+img: icons/svg/eye.svg
+system:
+  key: group-link
+  description: <p>Link up to one willing mind per DoS for 1 hour. Linked minds talk
+    silently at any distance on this Earth</p>
+  chain: Reach
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: open-mind
+  resistedBy: ''
+effects: []
+folder: 7oxKJYYjPpJjicTF
+sort: 20400
+ownership:
+  default: 0
+flags: {}

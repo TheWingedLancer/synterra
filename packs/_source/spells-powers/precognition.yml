@@ -1,0 +1,34 @@
+_id: elWTk6bIOolU9uhc
+_key: '!items!elWTk6bIOolU9uhc'
+name: Precognition
+type: power
+img: icons/svg/eye.svg
+system:
+  key: precognition
+  description: <p>Ask the GM one yes-or-no question about the next hour. Once per
+    Earth</p>
+  chain: Senses
+  tier: 4
+  difficulty: -30
+  strain: 5
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  discipline: clairsentience
+  resistedBy: ''
+effects: []
+folder: OWMtAoyRSUzrmtVM
+sort: 13200
+ownership:
+  default: 0
+flags: {}

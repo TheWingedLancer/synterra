@@ -1,0 +1,33 @@
+_id: OeLbIHWKKg2N72rd
+_key: '!items!OeLbIHWKKg2N72rd'
+name: Unseen Servant
+type: spell
+img: icons/svg/book.svg
+system:
+  key: unseen-servant-unbound
+  description: <p>An invisible force with STR 20 carries, fetches and cleans for 1
+    hour. It can't attack</p>
+  chain: Calling
+  tier: 2
+  difficulty: 0
+  strain: 2
+  usage: action
+  range: ''
+  duration: ''
+  element: ''
+  attack:
+    mode: none
+    defense: dodge
+    damage: ''
+    damageType: energy
+    ap: 0
+    armorFactor: 1
+    rider: ''
+    riderMinDos: 0
+  tradition: unbound
+effects: []
+folder: zQaV1Bh5AHMsVOiH
+sort: 9400
+ownership:
+  default: 0
+flags: {}
