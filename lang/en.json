@@ -1409,7 +1409,8 @@
       "DamageFlavor": "{label}: {type} damage, AP {ap}",
       "UnknownSkill": "No skill named \"{key}\".",
       "StarredUntrained": "{skill} can't be used untrained.",
-      "NoAbilitySkill": "You have no Tradition or Discipline that can use {name}."
+      "NoAbilitySkill": "You have no Tradition or Discipline that can use {name}.",
+      "AreaNote": "Area attack: everyone caught reacts. Dodge halves the damage (2+ DoS also avoids extra effects); Dive for cover at −20 avoids it all. DoS don't add to area damage."
     },
     "WeaponProperty": {
       "concealable": "Concealable",

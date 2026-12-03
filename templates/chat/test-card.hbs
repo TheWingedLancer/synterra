@@ -22,6 +22,7 @@
   {{#if anchorUses.length}}<p class="note">{{localize 'SYNTERRA.Test.AnchorSpent'}}: {{#each anchorUses}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
   {{#if hasAttack}}
     <p class="attack">{{localize 'SYNTERRA.Test.AttackLine' damage=system.attack.damage ap=system.attack.ap}}</p>
+    {{#if (eq system.attack.mode 'area')}}<p class="note">{{localize 'SYNTERRA.Test.AreaNote'}}</p>{{/if}}
     {{#if system.result.success}}<button type="button" data-damage data-owner-only>{{localize 'SYNTERRA.Test.RollDamage'}}</button>{{/if}}
   {{/if}}
   {{#if (ne anchorPoints null)}}

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.1 (2026-12-03)
+
+### Fixed
+
+- Area attacks (grenades, Inferno, Flashpoint and the rest) no longer add the attacker's DoS to damage, and their
+  chat card reminds everyone caught how to react (Chapter 8).
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.5.0 (2026-12-03)
 
 ### Added

@@ -205,7 +205,8 @@ export async function spendAnchorPoint(message, use) {
 export async function rollDamage(message) {
   const { attack, result } = message.system;
   if (!result.success || !attack.damage) return undefined;
-  const bonus = result.dos + (attack.damageBonus ?? 0);
+  // Area attacks don't aim, so the attacker's DoS don't add to their damage (Chapter 8).
+  const bonus = (attack.mode === 'area' ? 0 : result.dos) + (attack.damageBonus ?? 0);
   const roll = await new Roll(`${attack.damage} + ${bonus}`).evaluate();
   const flavor = game.i18n.format('SYNTERRA.Test.DamageFlavor', {
     label: message.system.label,

@@ -123,7 +123,7 @@ export default class SynterraActor extends Actor {
       label: weapon.name,
       item: weapon,
       attack: {
-        mode: 'single',
+        mode: w.properties.has('area') ? 'area' : 'single',
         defense: w.ranged ? 'dodge' : 'parry',
         damage: w.damage,
         damageType: w.loadedCell === 'concussive' ? 'kinetic' : w.damageType,

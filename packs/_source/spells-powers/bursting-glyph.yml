@@ -16,7 +16,7 @@ system:
   element: ''
   attack:
     mode: area
-    defense: dive
+    defense: dodge
     damage: 3d6
     damageType: energy
     ap: 0
