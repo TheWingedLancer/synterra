@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.4 (2026-12-05)
+
+### Fixed
+
+- Synterra blue: checkboxes and radio buttons are drawn as plain boxes with a crisp silver border and tick, so they
+  no longer look blurry.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.3 (2026-12-04)
 
 ### Fixed
