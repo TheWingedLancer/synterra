@@ -1,0 +1,28 @@
+_id: equA6K5MQFpF2eJp
+_key: '!items!equA6K5MQFpF2eJp'
+name: Engineer
+type: career
+img: icons/svg/book.svg
+system:
+  key: engineer
+  description: '<p>+10 each per Term: Mechanics, Electronics, Science, Computers,
+    Research (Signal), Comms.</p><p>Each Term costs 50 of your 200 free training points
+    and lasts about 4 years.</p>'
+  era: signal
+  military: false
+  skills:
+  - mechanics
+  - electronics
+  - science
+  - computers
+  - research-signal
+  - comms
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: 4sPt4N02JynlWmjg
+sort: 1000
+ownership:
+  default: 0
+flags: {}

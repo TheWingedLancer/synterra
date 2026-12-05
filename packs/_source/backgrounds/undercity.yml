@@ -1,0 +1,21 @@
+_id: skbClx5XEBxcx8oc
+_key: '!items!skbClx5XEBxcx8oc'
+name: Undercity
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: undercity
+  description: '<p>+5 each: Cyberware Ops, Stealth, Deceive, Survival.</p><p>Your
+    Upbringing is free.</p>'
+  era: lattice
+  skills:
+  - cyberware-ops
+  - stealth
+  - deceive
+  - survival
+effects: []
+folder: 8107KKmGd4OplPLC
+sort: 4100
+ownership:
+  default: 0
+flags: {}

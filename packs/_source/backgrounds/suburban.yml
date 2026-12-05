@@ -1,0 +1,21 @@
+_id: gpGqv5YarsrLQZ06
+_key: '!items!gpGqv5YarsrLQZ06'
+name: Suburban
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: suburban
+  description: '<p>+5 each: Drive, Computers, Research (Signal), Persuade.</p><p>Your
+    Upbringing is free.</p>'
+  era: signal
+  skills:
+  - drive
+  - computers
+  - research-signal
+  - persuade
+effects: []
+folder: 6lcxxQ86vYmY6W8W
+sort: 3600
+ownership:
+  default: 0
+flags: {}

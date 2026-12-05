@@ -1,0 +1,28 @@
+_id: 26wGjvrQBVCSww4H
+_key: '!items!26wGjvrQBVCSww4H'
+name: Hunter
+type: career
+img: icons/svg/book.svg
+system:
+  key: hunter
+  description: '<p>+10 each per Term: Archery, Tracking, Survival, Stealth, Awareness,
+    Thrown Weapons.</p><p>Each Term costs 50 of your 200 free training points and
+    lasts about 4 years.</p>'
+  era: iron
+  military: false
+  skills:
+  - archery
+  - tracking
+  - survival
+  - stealth
+  - awareness
+  - thrown-weapons
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: ueNBLAEZ9VC1MQr2
+sort: 1300
+ownership:
+  default: 0
+flags: {}

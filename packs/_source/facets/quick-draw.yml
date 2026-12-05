@@ -1,0 +1,20 @@
+_id: EypWCDKkJwWzD0Zq
+_key: '!items!EypWCDKkJwWzD0Zq'
+name: Quick Draw
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: quick-draw
+  description: <p><strong>Prerequisite:</strong> none.</p><p>Draw or holster a weapon
+    without spending an action.</p><p><em>Two Facets at character creation; after
+    that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites: []
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2100
+ownership:
+  default: 0
+flags: {}

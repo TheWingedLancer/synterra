@@ -1,0 +1,21 @@
+_id: UZg6mSb0uRGau14o
+_key: '!items!UZg6mSb0uRGau14o'
+name: Noble
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: noble
+  description: '<p>+5 each: Etiquette (Court), Riding, Letters, Leadership.</p><p>Your
+    Upbringing is free.</p>'
+  era: iron
+  skills:
+  - etiquette-court
+  - riding
+  - letters
+  - leadership
+effects: []
+folder: n5X8s7F8oggPMuoB
+sort: 2400
+ownership:
+  default: 0
+flags: {}

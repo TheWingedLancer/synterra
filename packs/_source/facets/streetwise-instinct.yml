@@ -1,0 +1,21 @@
+_id: Jc5brLjOudmFiqW7
+_key: '!items!Jc5brLjOudmFiqW7'
+name: Streetwise Instinct
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: streetwise-instinct
+  description: <p><strong>Prerequisite:</strong> none.</p><p>On a new Earth, find
+    a black market, fence or informant in 1d6 hours instead of days.</p><p><em>Two
+    Facets at character creation; after that, 15 XP each plus some in-story training
+    or practice.</em></p>
+  prerequisites: []
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2500
+ownership:
+  default: 0
+flags: {}

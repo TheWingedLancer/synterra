@@ -1,0 +1,21 @@
+_id: 5ROtCmYcgUKTXBDp
+_key: '!items!5ROtCmYcgUKTXBDp'
+name: Temple
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: temple
+  description: '<p>+5 each: Letters, Lore, Composure, Herbalism.</p><p>Your Upbringing
+    is free.</p>'
+  era: iron
+  skills:
+  - letters
+  - lore
+  - composure
+  - herbalism
+effects: []
+folder: n5X8s7F8oggPMuoB
+sort: 3700
+ownership:
+  default: 0
+flags: {}

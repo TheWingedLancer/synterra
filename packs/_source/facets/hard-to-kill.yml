@@ -1,0 +1,40 @@
+_id: plLS1R1jSl1oWOle
+_key: '!items!plLS1R1jSl1oWOle'
+name: Hard to Kill
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: hard-to-kill
+  description: <p><strong>Prerequisite:</strong> TOU 40.</p><p>+5 Health. Roll Critical
+    Wounds twice and take the lower.</p><p><em>Two Facets at character creation; after
+    that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: tou
+    min: 40
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: KaCOWac3uvfm5CxT
+  _key: '!items.effects!plLS1R1jSl1oWOle.KaCOWac3uvfm5CxT'
+  name: Hard to Kill
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.health
+      type: add
+      value: '5'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 1300
+ownership:
+  default: 0
+flags: {}

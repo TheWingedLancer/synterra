@@ -1,0 +1,24 @@
+_id: L7vAhNx1sAawyXoK
+_key: '!items!L7vAhNx1sAawyXoK'
+name: Night Eyes
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: night-eyes
+  description: <p><strong>Prerequisite:</strong> PER 35.</p><p>Halve darkness penalties.</p><p><em>Two
+    Facets at character creation; after that, 15 XP each plus some in-story training
+    or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: per
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 1900
+ownership:
+  default: 0
+flags: {}

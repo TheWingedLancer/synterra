@@ -1,0 +1,29 @@
+_id: QRxsXZ8yFlJF1kdH
+_key: '!items!QRxsXZ8yFlJF1kdH'
+name: Kip Up
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: kip-up
+  description: <p><strong>Prerequisite:</strong> AGI 35 or Acrobatics +20.</p><p>Stand
+    up from Prone for free, with no test and without spending your Move.</p><p><em>Two
+    Facets at character creation; after that, 15 XP each plus some in-story training
+    or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: agi
+    min: 35
+    group: kip
+  - type: skill
+    key: acrobatics
+    min: 20
+    group: kip
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 1600
+ownership:
+  default: 0
+flags: {}

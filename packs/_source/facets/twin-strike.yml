@@ -1,0 +1,37 @@
+_id: 7eqrWod6Utnh4ENF
+_key: '!items!7eqrWod6Utnh4ENF'
+name: Twin Strike
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: twin-strike
+  description: <p><strong>Prerequisite:</strong> AGI 35; Melee +20, Unarmed +20 or
+    Martial Arts +20.</p><p>Make a second melee attack in your turn at −20 to both
+    attacks.</p><p><em>Two Facets at character creation; after that, 15 XP each plus
+    some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: agi
+    min: 35
+    group: ''
+  - type: skill
+    key: melee
+    min: 20
+    group: melee
+  - type: skill
+    key: unarmed
+    min: 20
+    group: melee
+  - type: skill
+    key: martial-arts
+    min: 20
+    group: melee
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2800
+ownership:
+  default: 0
+flags: {}

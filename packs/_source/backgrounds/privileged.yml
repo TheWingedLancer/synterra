@@ -1,0 +1,21 @@
+_id: 491qX7vDRo5w8Wwu
+_key: '!items!491qX7vDRo5w8Wwu'
+name: Privileged
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: privileged
+  description: '<p>+5 each: Finance, Persuade, Bureaucracy, Leadership.</p><p>Your
+    Upbringing is free.</p>'
+  era: signal
+  skills:
+  - finance
+  - persuade
+  - bureaucracy
+  - leadership
+effects: []
+folder: 6lcxxQ86vYmY6W8W
+sort: 2900
+ownership:
+  default: 0
+flags: {}

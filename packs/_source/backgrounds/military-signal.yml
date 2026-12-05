@@ -1,0 +1,97 @@
+_id: MvekVQKDFbX2UwEE
+_key: '!items!MvekVQKDFbX2UwEE'
+name: Military (Signal)
+type: career
+img: icons/svg/book.svg
+system:
+  key: military-signal
+  description: <p>+10 Martial Arts per Term, plus the six skills of the Specialty
+    you choose for that Term (type it in the Specialty field). Each military Term
+    after the first also grants +5 Leadership for promotion.</p><p><strong>Specialties:</strong></p><ul><li><strong>Infantry:</strong>
+    Firearms, Athletics, Endurance, Stealth, Unarmed, Composure</li><li><strong>Medic:</strong>
+    First Aid, Medicine (Signal), Firearms, Composure, Endurance, Drive</li><li><strong>Combat
+    Engineer / EOD:</strong> Demolitions, Mechanics, Electronics, Firearms, Composure,
+    Athletics</li><li><strong>Communications / Cyber:</strong> Comms, Computers, Electronics,
+    Security Systems, Research (Signal), Firearms</li><li><strong>Aircrew:</strong>
+    Pilot (Signal), Comms, Mechanics, Awareness, Composure, Survival</li><li><strong>Intelligence:</strong>
+    Research (Signal), Insight, Language, Comms, Computers, Deceive</li><li><strong>Security
+    Forces / MP:</strong> Firearms, Unarmed, Insight, Intimidate, Drive, Security
+    Systems</li><li><strong>Logistics:</strong> Drive, Mechanics, Bureaucracy, Leadership,
+    Computers, Comms</li></ul>
+  era: signal
+  military: true
+  skills:
+  - martial-arts
+  specialties:
+  - name: Infantry
+    skills:
+    - firearms
+    - athletics
+    - endurance
+    - stealth
+    - unarmed
+    - composure
+  - name: Medic
+    skills:
+    - first-aid
+    - medicine-signal
+    - firearms
+    - composure
+    - endurance
+    - drive
+  - name: Combat Engineer / EOD
+    skills:
+    - demolitions
+    - mechanics
+    - electronics
+    - firearms
+    - composure
+    - athletics
+  - name: Communications / Cyber
+    skills:
+    - comms
+    - computers
+    - electronics
+    - security-systems
+    - research-signal
+    - firearms
+  - name: Aircrew
+    skills:
+    - pilot-signal
+    - comms
+    - mechanics
+    - awareness
+    - composure
+    - survival
+  - name: Intelligence
+    skills:
+    - research-signal
+    - insight
+    - language
+    - comms
+    - computers
+    - deceive
+  - name: Security Forces / MP
+    skills:
+    - firearms
+    - unarmed
+    - insight
+    - intimidate
+    - drive
+    - security-systems
+  - name: Logistics
+    skills:
+    - drive
+    - mechanics
+    - bureaucracy
+    - leadership
+    - computers
+    - comms
+  specialty: ''
+  terms: 1
+effects: []
+folder: 4sPt4N02JynlWmjg
+sort: 2100
+ownership:
+  default: 0
+flags: {}

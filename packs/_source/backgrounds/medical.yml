@@ -1,0 +1,28 @@
+_id: tBD2uCHcrJYJYYuy
+_key: '!items!tBD2uCHcrJYJYYuy'
+name: Medical
+type: career
+img: icons/svg/book.svg
+system:
+  key: medical
+  description: '<p>+10 each per Term: Medicine (Signal), First Aid, Science, Composure,
+    Insight, Drive.</p><p>Each Term costs 50 of your 200 free training points and
+    lasts about 4 years.</p>'
+  era: signal
+  military: false
+  skills:
+  - medicine-signal
+  - first-aid
+  - science
+  - composure
+  - insight
+  - drive
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: 4sPt4N02JynlWmjg
+sort: 1700
+ownership:
+  default: 0
+flags: {}

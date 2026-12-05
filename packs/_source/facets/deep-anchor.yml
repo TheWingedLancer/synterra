@@ -1,0 +1,40 @@
+_id: bX3RL515Ony7kLdc
+_key: '!items!bX3RL515Ony7kLdc'
+name: Deep Anchor
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: deep-anchor
+  description: <p><strong>Prerequisite:</strong> WIL 40.</p><p>+1 Anchor Point.</p><p><em>Two
+    Facets at character creation; after that, 15 XP each plus some in-story training
+    or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: wil
+    min: 40
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: hh5yP0inyvg3GL6S
+  _key: '!items.effects!bX3RL515Ony7kLdc.hh5yP0inyvg3GL6S'
+  name: Deep Anchor
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.anchorPoints
+      type: add
+      value: '1'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 900
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,21 @@
+_id: EjhTAhtacCQld8r5
+_key: '!items!EjhTAhtacCQld8r5'
+name: Arcology-born
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: arcology-born
+  description: '<p>+5 each: Interface, AI Liaison, Research (Lattice), Insight.</p><p>Your
+    Upbringing is free.</p>'
+  era: lattice
+  skills:
+  - interface
+  - ai-liaison
+  - research-lattice
+  - insight
+effects: []
+folder: 8107KKmGd4OplPLC
+sort: 200
+ownership:
+  default: 0
+flags: {}

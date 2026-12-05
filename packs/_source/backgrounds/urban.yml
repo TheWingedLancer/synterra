@@ -1,0 +1,21 @@
+_id: 27vOEKIqSP02HXgD
+_key: '!items!27vOEKIqSP02HXgD'
+name: Urban
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: urban
+  description: '<p>+5 each: Streetwise, Awareness, Stealth, Drive.</p><p>Your Upbringing
+    is free.</p>'
+  era: signal
+  skills:
+  - streetwise
+  - awareness
+  - stealth
+  - drive
+effects: []
+folder: 6lcxxQ86vYmY6W8W
+sort: 4200
+ownership:
+  default: 0
+flags: {}

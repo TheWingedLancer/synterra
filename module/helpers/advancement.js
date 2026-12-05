@@ -82,3 +82,25 @@ export const ADAPTED_PENALTY = -10;
 export function learningByDoing(roll, rating) {
   return roll > rating ? 2 : 0;
 }
+
+/**
+ * Whether a character meets a Facet's prerequisites. Prerequisites that share a `group` are alternatives (any one
+ * will do, as in "AGI 35 or Acrobatics +20"); every group, and every ungrouped prerequisite, must be met.
+ *
+ * @param {{type: 'attribute' | 'skill', key: string, min: number, group?: string}[]} prerequisites - The Facet's list.
+ * @param {(key: string) => number} attribute - An attribute's current value.
+ * @param {(key: string) => number | null} training - A skill's training, or null if the character lacks it.
+ * @returns {boolean} True when all are met.
+ */
+export function prerequisitesMet(prerequisites, attribute, training) {
+  const groups = new Map();
+  prerequisites.forEach((requirement, index) => {
+    const id = requirement.group || `#${index}`;
+    groups.set(id, [...(groups.get(id) ?? []), requirement]);
+  });
+  const met = (requirement) =>
+    requirement.type === 'attribute'
+      ? attribute(requirement.key) >= requirement.min
+      : (training(requirement.key) ?? -1) >= requirement.min;
+  return [...groups.values()].every((options) => options.some(met));
+}

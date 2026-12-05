@@ -1,0 +1,24 @@
+_id: GO0iSLjHGrR5453H
+_key: '!items!GO0iSLjHGrR5453H'
+name: Born Leader
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: born-leader
+  description: <p><strong>Prerequisite:</strong> PRE 40.</p><p>Once per fight, give
+    an ally your Action so they can act immediately.</p><p><em>Two Facets at character
+    creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: pre
+    min: 40
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 300
+ownership:
+  default: 0
+flags: {}

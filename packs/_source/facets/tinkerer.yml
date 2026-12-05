@@ -1,0 +1,33 @@
+_id: RG33u6FJkFObyXXM
+_key: '!items!RG33u6FJkFObyXXM'
+name: Tinkerer
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: tinkerer
+  description: <p><strong>Prerequisite:</strong> Mechanics +20, Craft (Iron) +20 or
+    Electronics +20.</p><p>Repairs take half the time, and Tech Gap penalties on repairs
+    are 10 lower.</p><p><em>Two Facets at character creation; after that, 15 XP each
+    plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: skill
+    key: mechanics
+    min: 20
+    group: tech
+  - type: skill
+    key: craft-iron
+    min: 20
+    group: tech
+  - type: skill
+    key: electronics
+    min: 20
+    group: tech
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2700
+ownership:
+  default: 0
+flags: {}

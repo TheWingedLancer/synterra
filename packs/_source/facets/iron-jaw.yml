@@ -1,0 +1,25 @@
+_id: L1gFVHtq0k9FNW0p
+_key: '!items!L1gFVHtq0k9FNW0p'
+name: Iron Jaw
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: iron-jaw
+  description: <p><strong>Prerequisite:</strong> TOU 35.</p><p>Once per fight, ignore
+    the Bloodied penalty and the Stunned result of a Minor Critical Wound.</p><p><em>Two
+    Facets at character creation; after that, 15 XP each plus some in-story training
+    or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: tou
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 1400
+ownership:
+  default: 0
+flags: {}

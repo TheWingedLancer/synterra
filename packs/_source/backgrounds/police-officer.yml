@@ -1,0 +1,28 @@
+_id: qMzhMUb98Frl4dv9
+_key: '!items!qMzhMUb98Frl4dv9'
+name: Police Officer
+type: career
+img: icons/svg/book.svg
+system:
+  key: police-officer
+  description: '<p>+10 each per Term: Firearms, Drive, Insight, Intimidate, Bureaucracy,
+    Martial Arts.</p><p>Each Term costs 50 of your 200 free training points and lasts
+    about 4 years.</p>'
+  era: signal
+  military: false
+  skills:
+  - firearms
+  - drive
+  - insight
+  - intimidate
+  - bureaucracy
+  - martial-arts
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: 4sPt4N02JynlWmjg
+sort: 2700
+ownership:
+  default: 0
+flags: {}

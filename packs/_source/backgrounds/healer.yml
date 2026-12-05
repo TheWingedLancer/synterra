@@ -1,0 +1,28 @@
+_id: koy6GBWeobloDPjd
+_key: '!items!koy6GBWeobloDPjd'
+name: Healer
+type: career
+img: icons/svg/book.svg
+system:
+  key: healer
+  description: '<p>+10 each per Term: Medicine (Iron), Herbalism, First Aid, Insight,
+    Composure, Persuade.</p><p>Each Term costs 50 of your 200 free training points
+    and lasts about 4 years.</p>'
+  era: iron
+  military: false
+  skills:
+  - medicine-iron
+  - herbalism
+  - first-aid
+  - insight
+  - composure
+  - persuade
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: ueNBLAEZ9VC1MQr2
+sort: 1200
+ownership:
+  default: 0
+flags: {}

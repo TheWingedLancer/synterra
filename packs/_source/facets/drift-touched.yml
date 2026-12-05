@@ -1,0 +1,41 @@
+_id: Wi6sitKl4tC2ZdTB
+_key: '!items!Wi6sitKl4tC2ZdTB'
+name: Drift-Touched
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: drift-touched
+  description: '<p><strong>Prerequisite:</strong> RES 35.</p><p>+10 Drift Sense. You
+    feel each Tell one stage earlier: the first at 48 hours, the second at 24 hours,
+    and the third at 1 hour.</p><p><em>Two Facets at character creation; after that,
+    15 XP each plus some in-story training or practice.</em></p>'
+  prerequisites:
+  - type: attribute
+    key: res
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: VW4RXmfTiP4Eojqa
+  _key: '!items.effects!Wi6sitKl4tC2ZdTB.VW4RXmfTiP4Eojqa'
+  name: Drift-Touched
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.drift-sense
+      type: add
+      value: '10'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 1000
+ownership:
+  default: 0
+flags: {}

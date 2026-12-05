@@ -1,0 +1,40 @@
+_id: rUnFO5qv8VxWQq3z
+_key: '!items!rUnFO5qv8VxWQq3z'
+name: Cool Head
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: cool-head
+  description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and
+    you can't be surprised in the first round of combat.</p><p><em>Two Facets at character
+    creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: wil
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: rmiNqNa0qdPZ6hSk
+  _key: '!items.effects!rUnFO5qv8VxWQq3z.rmiNqNa0qdPZ6hSk'
+  name: Cool Head
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.composure
+      type: add
+      value: '10'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 600
+ownership:
+  default: 0
+flags: {}

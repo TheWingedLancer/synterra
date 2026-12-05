@@ -1,0 +1,28 @@
+_id: 3HwCfcXq8S6PLRyP
+_key: '!items!3HwCfcXq8S6PLRyP'
+name: Netrunner
+type: career
+img: icons/svg/book.svg
+system:
+  key: netrunner
+  description: '<p>+10 each per Term: Interface, AI Liaison, Holo-Craft, Research
+    (Lattice), Stealth, Deceive.</p><p>Each Term costs 50 of your 200 free training
+    points and lasts about 4 years.</p>'
+  era: lattice
+  military: false
+  skills:
+  - interface
+  - ai-liaison
+  - holo-craft
+  - research-lattice
+  - stealth
+  - deceive
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: 2O9biDsBcdpm7S4F
+sort: 2300
+ownership:
+  default: 0
+flags: {}

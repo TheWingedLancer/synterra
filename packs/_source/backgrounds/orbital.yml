@@ -1,0 +1,21 @@
+_id: BRVip2KGxdrEcDhk
+_key: '!items!BRVip2KGxdrEcDhk'
+name: Orbital
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: orbital
+  description: '<p>+5 each: Zero-G, Pilot (Lattice), Endurance, Interface.</p><p>Your
+    Upbringing is free.</p>'
+  era: lattice
+  skills:
+  - zero-g
+  - pilot-lattice
+  - endurance
+  - interface
+effects: []
+folder: 8107KKmGd4OplPLC
+sort: 2500
+ownership:
+  default: 0
+flags: {}

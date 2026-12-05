@@ -1,0 +1,24 @@
+_id: ZsrEJ4q1Wogoknw5
+_key: '!items!ZsrEJ4q1Wogoknw5'
+name: Chameleon
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: chameleon
+  description: <p><strong>Prerequisite:</strong> Insight +10.</p><p>Locals take −20
+    to notice you aren't from their Earth.</p><p><em>Two Facets at character creation;
+    after that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: skill
+    key: insight
+    min: 10
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 400
+ownership:
+  default: 0
+flags: {}

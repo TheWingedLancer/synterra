@@ -1,0 +1,21 @@
+_id: ThQWiWKbbaSGl5vH
+_key: '!items!ThQWiWKbbaSGl5vH'
+name: Gene-elite
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: gene-elite
+  description: '<p>+5 each: Genetics, Leadership, Persuade, Composure.</p><p>Your
+    Upbringing is free.</p>'
+  era: lattice
+  skills:
+  - genetics
+  - leadership
+  - persuade
+  - composure
+effects: []
+folder: 8107KKmGd4OplPLC
+sort: 1100
+ownership:
+  default: 0
+flags: {}

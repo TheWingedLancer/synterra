@@ -1,0 +1,28 @@
+_id: 66L0wZ7YiDbSeydN
+_key: '!items!66L0wZ7YiDbSeydN'
+name: Courtier
+type: career
+img: icons/svg/book.svg
+system:
+  key: courtier
+  description: '<p>+10 each per Term: Etiquette (Court), Riding, Leadership, Persuade,
+    Deceive, Melee.</p><p>Each Term costs 50 of your 200 free training points and
+    lasts about 4 years.</p>'
+  era: iron
+  military: false
+  skills:
+  - etiquette-court
+  - riding
+  - leadership
+  - persuade
+  - deceive
+  - melee
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: ueNBLAEZ9VC1MQr2
+sort: 700
+ownership:
+  default: 0
+flags: {}

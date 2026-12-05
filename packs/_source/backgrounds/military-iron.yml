@@ -1,0 +1,68 @@
+_id: Eb1hJM1tPveZ22Wy
+_key: '!items!Eb1hJM1tPveZ22Wy'
+name: Military (Iron)
+type: career
+img: icons/svg/book.svg
+system:
+  key: military-iron
+  description: <p>+10 Martial Arts per Term, plus the six skills of the Specialty
+    you choose for that Term (type it in the Specialty field). Each military Term
+    after the first also grants +5 Leadership for promotion.</p><p><strong>Specialties:</strong></p><ul><li><strong>Man-at-Arms:</strong>
+    Melee, Dodge, Endurance, Athletics, Intimidate, Composure</li><li><strong>Archer:</strong>
+    Archery, Awareness, Endurance, Melee, Stealth, Thrown Weapons</li><li><strong>Cavalry:</strong>
+    Riding, Melee, Animal Handling, Leadership, Dodge, Etiquette (Court)</li><li><strong>Sapper:</strong>
+    Siegecraft, Craft (Iron), Athletics, Endurance, Melee, Leadership</li><li><strong>Scout:</strong>
+    Tracking, Stealth, Survival, Riding or Lockcraft, Awareness, Archery</li></ul>
+  era: iron
+  military: true
+  skills:
+  - martial-arts
+  specialties:
+  - name: Man-at-Arms
+    skills:
+    - melee
+    - dodge
+    - endurance
+    - athletics
+    - intimidate
+    - composure
+  - name: Archer
+    skills:
+    - archery
+    - awareness
+    - endurance
+    - melee
+    - stealth
+    - thrown-weapons
+  - name: Cavalry
+    skills:
+    - riding
+    - melee
+    - animal-handling
+    - leadership
+    - dodge
+    - etiquette-court
+  - name: Sapper
+    skills:
+    - siegecraft
+    - craft-iron
+    - athletics
+    - endurance
+    - melee
+    - leadership
+  - name: Scout
+    skills:
+    - tracking
+    - stealth
+    - survival
+    - riding|lockcraft
+    - awareness
+    - archery
+  specialty: ''
+  terms: 1
+effects: []
+folder: ueNBLAEZ9VC1MQr2
+sort: 1900
+ownership:
+  default: 0
+flags: {}

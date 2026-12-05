@@ -1,0 +1,25 @@
+_id: XMNEcXDINsFoYK7p
+_key: '!items!XMNEcXDINsFoYK7p'
+name: Eidetic Memory
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: eidetic-memory
+  description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've
+    seen with an INT test. Studying to unlock a skill takes half the time.</p><p><em>Two
+    Facets at character creation; after that, 15 XP each plus some in-story training
+    or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: int
+    min: 40
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 1100
+ownership:
+  default: 0
+flags: {}

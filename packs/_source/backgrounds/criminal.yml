@@ -1,0 +1,29 @@
+_id: t8mO9GlLxTV27ONc
+_key: '!items!t8mO9GlLxTV27ONc'
+name: Criminal
+type: career
+img: icons/svg/book.svg
+system:
+  key: criminal
+  description: '<p>+10 each per Term: Streetwise, Stealth, Security Systems, Deceive,
+    Firearms or Lockcraft, Drive.</p><p>Each Term costs 50 of your 200 free training
+    points and lasts about 4 years.</p><p>Where two skills are joined by "or", choose
+    one.</p>'
+  era: signal
+  military: false
+  skills:
+  - streetwise
+  - stealth
+  - security-systems
+  - deceive
+  - firearms|lockcraft
+  - drive
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: 4sPt4N02JynlWmjg
+sort: 800
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,21 @@
+_id: 5kLoHMd9OXPD3zX3
+_key: '!items!5kLoHMd9OXPD3zX3'
+name: Townsfolk
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: townsfolk
+  description: '<p>+5 each: Craft (Iron), Persuade, Awareness, Gambling.</p><p>Your
+    Upbringing is free.</p>'
+  era: iron
+  skills:
+  - craft-iron
+  - persuade
+  - awareness
+  - gambling
+effects: []
+folder: n5X8s7F8oggPMuoB
+sort: 3900
+ownership:
+  default: 0
+flags: {}

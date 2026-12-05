@@ -1,0 +1,28 @@
+_id: vblETI7DBO5OebpQ
+_key: '!items!vblETI7DBO5OebpQ'
+name: Sailor
+type: career
+img: icons/svg/book.svg
+system:
+  key: sailor
+  description: '<p>+10 each per Term: Sailing (Iron), Navigation (Iron), Athletics,
+    Melee, Gambling, Endurance.</p><p>Each Term costs 50 of your 200 free training
+    points and lasts about 4 years.</p>'
+  era: iron
+  military: false
+  skills:
+  - sailing-iron
+  - navigation-iron
+  - athletics
+  - melee
+  - gambling
+  - endurance
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: ueNBLAEZ9VC1MQr2
+sort: 3200
+ownership:
+  default: 0
+flags: {}

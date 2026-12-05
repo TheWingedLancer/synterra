@@ -1,0 +1,40 @@
+_id: KludXDmq1uLuPiep
+_key: '!items!KludXDmq1uLuPiep'
+name: Fleet
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: fleet
+  description: <p><strong>Prerequisite:</strong> AGI 35.</p><p>+2 yards Move, and
+    +10 to Athletics for running.</p><p><em>Two Facets at character creation; after
+    that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: agi
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: yeAUMD7t0PVgK6tR
+  _key: '!items.effects!KludXDmq1uLuPiep.yeAUMD7t0PVgK6tR'
+  name: Fleet
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.move
+      type: add
+      value: '2'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 1200
+ownership:
+  default: 0
+flags: {}

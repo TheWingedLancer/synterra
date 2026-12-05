@@ -1,0 +1,24 @@
+_id: USnPaFOX4v8H75EN
+_key: '!items!USnPaFOX4v8H75EN'
+name: Quick Study
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: quick-study
+  description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Unlocking a skill costs
+    5 XP less (minimum 5).</p><p><em>Two Facets at character creation; after that,
+    15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: int
+    min: 40
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,40 @@
+_id: tcUE1d7tFtNSEoap
+_key: '!items!tcUE1d7tFtNSEoap'
+name: Danger Instinct
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: danger-instinct
+  description: <p><strong>Prerequisite:</strong> PER 40.</p><p>+10 Initiative. You
+    always get an Awareness test when ambushed.</p><p><em>Two Facets at character
+    creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: per
+    min: 40
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: agpU18qWDOh6gsFt
+  _key: '!items.effects!tcUE1d7tFtNSEoap.agpU18qWDOh6gsFt'
+  name: Danger Instinct
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.initiative
+      type: add
+      value: '10'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 800
+ownership:
+  default: 0
+flags: {}

@@ -3,6 +3,7 @@ import {
   attributeAdvanceCost,
   costOfNextPoint,
   learningByDoing,
+  prerequisitesMet,
   trainingCost,
   unlockCost,
 } from '../../module/helpers/advancement.js';
@@ -61,5 +62,39 @@ describe('learningByDoing', () => {
   it('gives +2 when the roll is over the rating', () => {
     expect(learningByDoing(71, 70)).toBe(2);
     expect(learningByDoing(70, 70)).toBe(0);
+  });
+});
+
+describe('prerequisitesMet', () => {
+  const attrs = { agi: 30, res: 40 };
+  const skills = { acrobatics: 20, hermetic: 10 };
+  const attribute = (key) => attrs[key] ?? 0;
+  const training = (key) => skills[key] ?? null;
+
+  it('needs every ungrouped prerequisite', () => {
+    const list = [
+      { type: 'attribute', key: 'res', min: 35 },
+      { type: 'skill', key: 'acrobatics', min: 20 },
+    ];
+    expect(prerequisitesMet(list, attribute, training)).toBe(true);
+    expect(prerequisitesMet([...list, { type: 'attribute', key: 'agi', min: 35 }], attribute, training)).toBe(false);
+  });
+
+  it('accepts any one prerequisite in a group', () => {
+    const kipUp = [
+      { type: 'attribute', key: 'agi', min: 35, group: 'a' },
+      { type: 'skill', key: 'acrobatics', min: 20, group: 'a' },
+    ];
+    expect(prerequisitesMet(kipUp, attribute, training)).toBe(true);
+    const manaVessel = [
+      { type: 'attribute', key: 'res', min: 35 },
+      { type: 'skill', key: 'hermetic', min: 15, group: 'tradition' },
+      { type: 'skill', key: 'runic', min: 15, group: 'tradition' },
+    ];
+    expect(prerequisitesMet(manaVessel, attribute, training)).toBe(false);
+  });
+
+  it('treats a missing skill as unmet even at +0', () => {
+    expect(prerequisitesMet([{ type: 'skill', key: 'stealth', min: 0 }], attribute, training)).toBe(false);
   });
 });

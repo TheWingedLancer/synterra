@@ -1,0 +1,28 @@
+_id: BvLgB1ukAcWp62mf
+_key: '!items!BvLgB1ukAcWp62mf'
+name: IT Specialist
+type: career
+img: icons/svg/book.svg
+system:
+  key: it-specialist
+  description: '<p>+10 each per Term: Computers, Electronics, Comms, Research (Signal),
+    Security Systems, Persuade.</p><p>Each Term costs 50 of your 200 free training
+    points and lasts about 4 years.</p>'
+  era: signal
+  military: false
+  skills:
+  - computers
+  - electronics
+  - comms
+  - research-signal
+  - security-systems
+  - persuade
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: 4sPt4N02JynlWmjg
+sort: 1500
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,29 @@
+_id: bHFCXuNv97kl3Qke
+_key: '!items!bHFCXuNv97kl3Qke'
+name: Rapid Fire
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: rapid-fire
+  description: <p><strong>Prerequisite:</strong> Firearms +20 or Energy Weapons +20.</p><p>A
+    second ranged attack in your turn at −20 to both attacks (semi-automatic weapons
+    only).</p><p><em>Two Facets at character creation; after that, 15 XP each plus
+    some in-story training or practice.</em></p>
+  prerequisites:
+  - type: skill
+    key: firearms
+    min: 20
+    group: gun
+  - type: skill
+    key: energy-weapons
+    min: 20
+    group: gun
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2300
+ownership:
+  default: 0
+flags: {}

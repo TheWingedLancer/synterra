@@ -1,0 +1,21 @@
+_id: a1XwisLZTErtyUaE
+_key: '!items!a1XwisLZTErtyUaE'
+name: Peasant
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: peasant
+  description: '<p>+5 each: Husbandry, Animal Handling, Endurance, Survival.</p><p>Your
+    Upbringing is free.</p>'
+  era: iron
+  skills:
+  - husbandry
+  - animal-handling
+  - endurance
+  - survival
+effects: []
+folder: n5X8s7F8oggPMuoB
+sort: 2600
+ownership:
+  default: 0
+flags: {}

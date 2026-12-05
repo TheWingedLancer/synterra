@@ -1,0 +1,24 @@
+_id: MDIqM2lpF83OSibb
+_key: '!items!MDIqM2lpF83OSibb'
+name: Armor Drilled
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: armor-drilled
+  description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill
+    penalty from worn armor by 10. Can be taken twice.</p><p><em>Two Facets at character
+    creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: tou
+    min: 30
+    group: ''
+  timesTaken: 1
+  maxTimes: 2
+  choice: ''
+effects: []
+folder: null
+sort: 200
+ownership:
+  default: 0
+flags: {}

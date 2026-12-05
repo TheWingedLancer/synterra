@@ -1,0 +1,47 @@
+_id: rwXSuOeYOZAZcdd4
+_key: '!items!rwXSuOeYOZAZcdd4'
+name: Mana Vessel
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: mana-vessel
+  description: '<p><strong>Prerequisite:</strong> RES 35; Elemental +15, Hermetic
+    +15, Shamanic +15, Theurgy +15 or Runic +15.</p><p>Your body holds a Mana Reserve,
+    so you can cast limited spells on Null Earths. Choose Reservoir or Font (Chapter
+    9): type reservoir or font in this Facet''s Choice field. Can be taken twice to
+    have both: add the Facet a second time with the other choice.</p><p><em>Two Facets
+    at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>'
+  prerequisites:
+  - type: attribute
+    key: res
+    min: 35
+    group: ''
+  - type: skill
+    key: elemental
+    min: 15
+    group: tradition
+  - type: skill
+    key: hermetic
+    min: 15
+    group: tradition
+  - type: skill
+    key: shamanic
+    min: 15
+    group: tradition
+  - type: skill
+    key: theurgy
+    min: 15
+    group: tradition
+  - type: skill
+    key: runic
+    min: 15
+    group: tradition
+  timesTaken: 1
+  maxTimes: 2
+  choice: ''
+effects: []
+folder: null
+sort: 1700
+ownership:
+  default: 0
+flags: {}

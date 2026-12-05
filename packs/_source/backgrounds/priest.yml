@@ -1,0 +1,28 @@
+_id: l2hCntTnzFzeci31
+_key: '!items!l2hCntTnzFzeci31'
+name: Priest
+type: career
+img: icons/svg/book.svg
+system:
+  key: priest
+  description: '<p>+10 each per Term: Lore, Letters, Persuade, Leadership, Composure,
+    Insight.</p><p>Each Term costs 50 of your 200 free training points and lasts about
+    4 years.</p>'
+  era: iron
+  military: false
+  skills:
+  - lore
+  - letters
+  - persuade
+  - leadership
+  - composure
+  - insight
+  specialties: []
+  specialty: ''
+  terms: 1
+effects: []
+folder: ueNBLAEZ9VC1MQr2
+sort: 2800
+ownership:
+  default: 0
+flags: {}

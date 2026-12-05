@@ -1,0 +1,69 @@
+_id: gjr39fUIfhdaAWw7
+_key: '!items!gjr39fUIfhdaAWw7'
+name: Military (Lattice)
+type: career
+img: icons/svg/book.svg
+system:
+  key: military-lattice
+  description: <p>+10 Martial Arts per Term, plus the six skills of the Specialty
+    you choose for that Term (type it in the Specialty field). Each military Term
+    after the first also grants +5 Leadership for promotion.</p><p><strong>Specialties:</strong></p><ul><li><strong>Line
+    Trooper:</strong> Energy Weapons, Exo-Rig, Athletics, Endurance, Dodge, Composure</li><li><strong>Drone
+    Operator:</strong> Drone Command, Interface, Energy Weapons, Awareness, AI Liaison,
+    Composure</li><li><strong>Combat Medtech:</strong> Medicine (Lattice), First Aid,
+    Cyberware Ops, Energy Weapons, Composure, Endurance</li><li><strong>Orbital Marine:</strong>
+    Zero-G, Energy Weapons, Exo-Rig, Pilot (Lattice), Endurance, Unarmed</li><li><strong>Infowar:</strong>
+    Interface, Holo-Craft, AI Liaison, Research (Lattice), Deceive, Energy Weapons</li></ul>
+  era: lattice
+  military: true
+  skills:
+  - martial-arts
+  specialties:
+  - name: Line Trooper
+    skills:
+    - energy-weapons
+    - exo-rig
+    - athletics
+    - endurance
+    - dodge
+    - composure
+  - name: Drone Operator
+    skills:
+    - drone-command
+    - interface
+    - energy-weapons
+    - awareness
+    - ai-liaison
+    - composure
+  - name: Combat Medtech
+    skills:
+    - medicine-lattice
+    - first-aid
+    - cyberware-ops
+    - energy-weapons
+    - composure
+    - endurance
+  - name: Orbital Marine
+    skills:
+    - zero-g
+    - energy-weapons
+    - exo-rig
+    - pilot-lattice
+    - endurance
+    - unarmed
+  - name: Infowar
+    skills:
+    - interface
+    - holo-craft
+    - ai-liaison
+    - research-lattice
+    - deceive
+    - energy-weapons
+  specialty: ''
+  terms: 1
+effects: []
+folder: 2O9biDsBcdpm7S4F
+sort: 2000
+ownership:
+  default: 0
+flags: {}

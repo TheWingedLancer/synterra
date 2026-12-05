@@ -1,0 +1,40 @@
+_id: Bb4gpNLJqrgdv3iN
+_key: '!items!Bb4gpNLJqrgdv3iN'
+name: Strong Back
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: strong-back
+  description: <p><strong>Prerequisite:</strong> STR 35.</p><p>Double your Carry Limit
+    (Chapter 7).</p><p><em>Two Facets at character creation; after that, 15 XP each
+    plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: str
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects:
+- _id: avtcZyYvQnwitbZU
+  _key: '!items.effects!Bb4gpNLJqrgdv3iN.avtcZyYvQnwitbZU'
+  name: Strong Back
+  img: icons/svg/upgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.carryMultiplier
+      type: add
+      value: '1'
+  disabled: false
+  transfer: true
+  description: ''
+  origin: null
+  statuses: []
+  flags: {}
+folder: null
+sort: 2600
+ownership:
+  default: 0
+flags: {}

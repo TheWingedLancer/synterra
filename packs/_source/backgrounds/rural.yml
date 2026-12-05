@@ -1,0 +1,21 @@
+_id: abSx5kmNgQGM4fMS
+_key: '!items!abSx5kmNgQGM4fMS'
+name: Rural
+type: upbringing
+img: icons/svg/house.svg
+system:
+  key: rural
+  description: '<p>+5 each: Drive, Mechanics, Survival, Athletics.</p><p>Your Upbringing
+    is free.</p>'
+  era: signal
+  skills:
+  - drive
+  - mechanics
+  - survival
+  - athletics
+effects: []
+folder: 6lcxxQ86vYmY6W8W
+sort: 3100
+ownership:
+  default: 0
+flags: {}

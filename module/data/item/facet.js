@@ -2,6 +2,7 @@
 // Facets (Player's Handbook, Chapter 6) and creature traits (Bestiary, Chapter 1).
 
 import { choiceField, intField } from '../fields/common.js';
+import { prerequisitesMet } from '../../helpers/advancement.js';
 import ItemData from './base-item.js';
 
 const fields = foundry.data.fields;
@@ -19,6 +20,7 @@ export class FacetData extends ItemData {
           type: choiceField(['attribute', 'skill'], 'PrerequisiteType', 'attribute'),
           key: new fields.StringField({ required: true, blank: false }),
           min: intField(0),
+          group: new fields.StringField({ required: true, blank: true }),
         }),
       ),
       timesTaken: intField(1, { min: 1 }),
@@ -35,11 +37,11 @@ export class FacetData extends ItemData {
    */
   prepareActorDerived(actorSystem) {
     const skills = [...(this.parent?.actor?.items ?? [])].filter((item) => item.type === 'skill');
-    this.prerequisitesMet = this.prerequisites.every((requirement) => {
-      if (requirement.type === 'attribute')
-        return (actorSystem.attributes?.[requirement.key]?.value ?? 0) >= requirement.min;
-      return skills.some((skill) => skill.system.key === requirement.key && skill.system.training >= requirement.min);
-    });
+    this.prerequisitesMet = prerequisitesMet(
+      this.prerequisites,
+      (key) => actorSystem.attributes?.[key]?.value ?? 0,
+      (key) => skills.find((skill) => skill.system.key === key)?.system.training ?? null,
+    );
   }
 }
 

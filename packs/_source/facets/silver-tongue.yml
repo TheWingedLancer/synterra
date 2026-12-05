@@ -1,0 +1,24 @@
+_id: dqRLYP5tKypzRmG1
+_key: '!items!dqRLYP5tKypzRmG1'
+name: Silver Tongue
+type: facet
+img: icons/svg/upgrade.svg
+system:
+  key: silver-tongue
+  description: <p><strong>Prerequisite:</strong> PRE 35.</p><p>Once per Earth, reroll
+    a failed Persuade or Deceive test.</p><p><em>Two Facets at character creation;
+    after that, 15 XP each plus some in-story training or practice.</em></p>
+  prerequisites:
+  - type: attribute
+    key: pre
+    min: 35
+    group: ''
+  timesTaken: 1
+  maxTimes: 1
+  choice: ''
+effects: []
+folder: null
+sort: 2400
+ownership:
+  default: 0
+flags: {}

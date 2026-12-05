@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.7.0 (2026-12-04)
+
+### Added
+
+- Facets compendium: all 28 Facets from Handbook Chapter 6, sorted alphabetically, each showing its prerequisite.
+  Fixed bonuses apply automatically: Cool Head (+10 Composure), Danger Instinct (+10 Initiative), Deep Anchor (+1
+  Anchor Point), Drift-Touched (+10 Drift Sense), Fleet (+2 yd Move), Hard to Kill (+5 Health) and Strong Back
+  (double Carry Limit).
+- Backgrounds compendium: the 12 Upbringings and 30 Careers from Handbook Chapter 4, in Iron, Signal and Lattice
+  Era folders with Upbringings and Careers subfolders. Each Era's Military career lists its Specialties.
+- Facet prerequisites can be either/or ("AGI 35 or Acrobatics +20", "any magic Tradition +15"), and the sheet's
+  unmet-prerequisite warning understands them.
+- Armor Drilled reduces every worn-armor skill penalty by 10 for each time it's taken.
+
+### Schema
+
+- Still schema version 1. Facet prerequisites gained an optional `group`; entries that share one are alternatives.
+
 ## 0.6.1 (2026-12-03)
 
 ### Changed

@@ -161,9 +161,15 @@ export default class LivingData extends foundry.abstract.TypeDataModel {
    * @param {Iterable<any>} items - The actor's items.
    */
   #applyArmorPenalties(items) {
-    for (const item of items) {
+    const list = [...items];
+    // Armor Drilled reduces every armor skill penalty by 10 each time it's taken.
+    const drilled = list
+      .filter((item) => item.type === 'facet' && item.system.key === 'armor-drilled')
+      .reduce((sum, item) => sum + 10 * item.system.timesTaken, 0);
+    for (const item of list) {
       if (item.type !== 'armor' || item.system.carried !== 'worn') continue;
-      for (const { target, value } of item.system.skillPenalties) {
+      for (const { target, value: penalty } of item.system.skillPenalties) {
+        const value = Math.min(0, penalty + drilled);
         if (target.startsWith('attr:')) {
           const key = target.slice(5);
           if (key in this.bonuses.attributeSkills) this.bonuses.attributeSkills[key] += value;
