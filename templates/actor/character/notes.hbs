@@ -7,7 +7,13 @@
   {{#if backgrounds.length}}
     <h3>{{localize 'SYNTERRA.Sheet.Background'}}</h3>
     <ul class="item-list">
-      {{#each backgrounds}}<li data-item-id="{{id}}"><a data-action="itemEdit">{{name}}</a></li>{{/each}}
+      {{#each backgrounds}}
+        <li data-item-id="{{id}}">
+          <a data-action="itemEdit">{{name}}</a>
+          <span class="tag">{{localize (concat 'TYPES.Item.' type)}}{{#if system.specialty}}: {{system.specialty}}{{/if}}</span>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </li>
+      {{/each}}
     </ul>
   {{/if}}
   <h3>{{localize 'SYNTERRA.Sheet.Biography'}}</h3>

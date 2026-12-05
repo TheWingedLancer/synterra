@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.1 (2026-12-04)
+
+### Fixed
+
+- Upbringings and Careers on the Notes tab can be deleted, and show whether each is an Upbringing or a Career (with
+  the chosen Specialty for Military).
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.0 (2026-12-04)
 
 ### Added
