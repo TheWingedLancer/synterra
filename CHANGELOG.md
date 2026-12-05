@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.5 (2026-12-05)
+
+### Fixed
+
+- Synterra blue: the checkbox tick sits centered in its box.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.4 (2026-12-05)
 
 ### Fixed
