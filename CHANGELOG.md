@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.3 (2026-12-04)
+
+### Fixed
+
+- Synterra blue: the checkbox outline now follows the box exactly instead of sitting slightly off to one side.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.2 (2026-12-04)
 
 ### Fixed

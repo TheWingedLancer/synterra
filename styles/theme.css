@@ -226,8 +226,8 @@ body.synterra-ui .synterra {
   --synterra-success: #9fe0a6;
 }
 
-/* Checkboxes and radio buttons: a lighter box with a silver outline so they show up against the blue. Covers both
- * Foundry's drawn checkboxes (its --checkbox-* colors) and native ones (accent-color). */
+/* Checkboxes and radio buttons: Foundry draws the box as an icon inside the input, so the outline is a stroke on
+ * that icon (it follows the box exactly), with a lighter fill. Native checkboxes use accent-color. */
 body.synterra-ui input[type='checkbox'],
 body.synterra-ui input[type='radio'] {
   --checkbox-background-color: var(--synterra-blue-input);
@@ -236,21 +236,21 @@ body.synterra-ui input[type='radio'] {
   --checkbox-checkmark-color: var(--synterra-blue-900);
   --checkbox-disabled-color: var(--synterra-blue-600);
   accent-color: var(--synterra-silver-300);
-  box-shadow: 0 0 0 1px var(--synterra-silver-400);
-  border-radius: 3px;
 }
 
-body.synterra-ui input[type='radio'] {
-  border-radius: 50%;
+body.synterra-ui input[type='checkbox']::before,
+body.synterra-ui input[type='checkbox']::after,
+body.synterra-ui input[type='radio']::before,
+body.synterra-ui input[type='radio']::after {
+  -webkit-text-stroke: 1px var(--synterra-silver-400);
 }
 
 body.synterra-ui input[type='checkbox']:disabled,
 body.synterra-ui input[type='radio']:disabled {
-  box-shadow: 0 0 0 1px var(--synterra-silver-500);
   opacity: 0.7;
 }
 
-body.synterra-ui input[type='checkbox']:focus-visible,
-body.synterra-ui input[type='radio']:focus-visible {
-  box-shadow: 0 0 0 2px var(--synterra-silver-200);
+body.synterra-ui input[type='checkbox']:focus-visible::before,
+body.synterra-ui input[type='radio']:focus-visible::before {
+  -webkit-text-stroke: 1.5px var(--synterra-silver-100);
 }
