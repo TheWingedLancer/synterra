@@ -225,3 +225,32 @@ body.synterra-ui .synterra {
   --synterra-warning: #ffb08a;
   --synterra-success: #9fe0a6;
 }
+
+/* Checkboxes and radio buttons: a lighter box with a silver outline so they show up against the blue. Covers both
+ * Foundry's drawn checkboxes (its --checkbox-* colors) and native ones (accent-color). */
+body.synterra-ui input[type='checkbox'],
+body.synterra-ui input[type='radio'] {
+  --checkbox-background-color: var(--synterra-blue-input);
+  --checkbox-empty-color: var(--synterra-blue-input);
+  --checkbox-checked-color: var(--synterra-silver-200);
+  --checkbox-checkmark-color: var(--synterra-blue-900);
+  --checkbox-disabled-color: var(--synterra-blue-600);
+  accent-color: var(--synterra-silver-300);
+  box-shadow: 0 0 0 1px var(--synterra-silver-400);
+  border-radius: 3px;
+}
+
+body.synterra-ui input[type='radio'] {
+  border-radius: 50%;
+}
+
+body.synterra-ui input[type='checkbox']:disabled,
+body.synterra-ui input[type='radio']:disabled {
+  box-shadow: 0 0 0 1px var(--synterra-silver-500);
+  opacity: 0.7;
+}
+
+body.synterra-ui input[type='checkbox']:focus-visible,
+body.synterra-ui input[type='radio']:focus-visible {
+  box-shadow: 0 0 0 2px var(--synterra-silver-200);
+}

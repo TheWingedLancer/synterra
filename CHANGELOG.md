@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.2 (2026-12-04)
+
+### Fixed
+
+- Synterra blue: checkboxes and radio buttons (such as Link Actor Data in token settings) get a lighter box and a
+  silver outline so they stand out from the blue.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.1 (2026-12-04)
 
 ### Fixed

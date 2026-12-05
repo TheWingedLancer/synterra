@@ -2,7 +2,7 @@
   "id": "synterra",
   "title": "Synterra: Drifters of the Infinite Earths",
   "description": "A percentile, skill-based roleplaying game about Drifters thrown from Earth to alternate Earth.",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "compatibility": {
     "minimum": "14",
     "verified": "14.370"
@@ -174,6 +174,6 @@
   "initiative": "1d10 + @initiative",
   "url": "https://github.com/TheWingedLancer/synterra",
   "manifest": "https://github.com/TheWingedLancer/synterra/releases/latest/download/system.json",
-  "download": "https://github.com/TheWingedLancer/synterra/releases/download/v0.7.1/synterra.zip",
+  "download": "https://github.com/TheWingedLancer/synterra/releases/download/v0.7.2/synterra.zip",
   "license": "LICENSE"
 }
