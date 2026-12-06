@@ -1,0 +1,219 @@
+_id: EyHon64FGUafsfOy
+_key: '!actors!EyHon64FGUafsfOy'
+name: Fire elemental
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 50
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 10
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 50
+      advances: 0
+  health:
+    value: 24
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: humanoid
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Elementals are living Earth, Air, Fire and Water, and they follow the
+    four Chains of the Elemental Tradition. Any caster can call one with Summon Elemental (Unbound, Calling Chain, Tier 4),
+    whatever their Tradition, and on Earths where mana is Wild they sometimes form on their own around volcanoes, storms and
+    deep water. Every elemental has the Elemental trait: its attacks apply its element''s effect, it''s immune to that effect,
+    and its opposing element deals double damage. Use Earthen Grasp or Earthquake against an Air elemental, Torrent against
+    a Fire elemental, and so on. These stat blocks are lesser elementals. A greater elemental is Large, with +30 STR and TOU,
+    +10 to every skill, and Veteran threat.</p><p>Armor: Flame body (Kinetic 2, Ballistic 2, Energy 8)</p><p>Attacks: Burning
+    touch, 1d10 + 2 Energy. The target is Burning</p><p><strong>Special abilities</strong></p><p>Blaze: anything flammable
+    it touches catches fire, and anyone who touches it or grapples it takes 1d10 Energy damage.</p>'
+  kind: living flame
+  threat: seasoned
+  behavior: <p>it spreads fire wherever it goes. Drenching it with water is the fastest way to stop it.</p>
+  movement:
+    mode: fixed
+    walk: 9
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 2
+    ballistic: 2
+    energy: 8
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: hpnBsxxrEH4gMlma
+  _key: '!actors.items!EyHon64FGUafsfOy.hpnBsxxrEH4gMlma'
+  name: Elemental
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: elemental
+    description: <p>Made of Earth, Air, Fire or Water. Its attacks apply its element's effect (Player's Handbook, Chapter
+      9), and it's immune to that effect. Its opposing element (Earth and Air, Fire and Water) deals double damage to it.
+      Immune to poison, disease, Bleeding, Fatigue and Composure tests</p>
+    value: null
+    detail: Fire
+  effects: []
+  flags: {}
+- _id: 56aLwZDT1JyCl8Sx
+  _key: '!actors.items!EyHon64FGUafsfOy.56aLwZDT1JyCl8Sx'
+  name: Mana-bound
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mana-bound
+    description: '<p>It exists only where there''s mana. On a Null Earth it fades away in 1d10 rounds. Faint mana: −20 to
+      all its tests. Rich: +10. Wild: +20, and Regeneration (2)</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: muY3bAJdXnBCkiF8
+  _key: '!actors.items!EyHon64FGUafsfOy.muY3bAJdXnBCkiF8'
+  name: Summoned
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: summoned
+    description: <p>Called by a spell. It returns where it came from when the spell ends, when it reaches 0 Health, or when
+      someone Banishes it</p>
+    value: null
+    detail: when called
+  effects: []
+  flags: {}
+- _id: 1wIfqmwhPe392vl1
+  _key: '!actors.items!EyHon64FGUafsfOy.1wIfqmwhPe392vl1'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: A3JM2hZ4EcdPgdjY
+  _key: '!actors.items!EyHon64FGUafsfOy.A3JM2hZ4EcdPgdjY'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: zyZgpGMapiFEcp9l
+  _key: '!actors.items!EyHon64FGUafsfOy.zyZgpGMapiFEcp9l'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: LcFoPeEyyKKtDaQy
+  _key: '!actors.items!EyHon64FGUafsfOy.LcFoPeEyyKKtDaQy'
+  name: Burning touch
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: burning-touch
+    description: <p>Burning touch, 1d10 + 2 Energy. The target is Burning</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: energy
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Fire elemental
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: K7MyaaEvgTiTIjhV
+sort: 2700
+ownership:
+  default: 0
+flags: {}

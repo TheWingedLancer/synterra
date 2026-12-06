@@ -1,0 +1,271 @@
+_id: yqSzfbPQWCM3fuJC
+_key: '!actors!yqSzfbPQWCM3fuJC'
+name: Terran
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 35
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Skills: one job skill at 50.</p><p>Gear: a credit crystal with 1d10 × 50 credits, translator earpiece, smart
+    clothing</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: an ordinary citizen of a Lattice Earth
+  threat: minor
+  xpBudget: 0
+  wants: a comfortable life on the network. Terrans are polite and helpful, and they report anything strange to the Peacekeepers,
+    because that's what you do.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: FcdncgF0Y6TBYbga
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.FcdncgF0Y6TBYbga'
+  name: Fleet
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: fleet
+    description: <p><strong>Prerequisite:</strong> AGI 35.</p><p>+2 yards Move, and +10 to Athletics for running.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: agi
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: A5iOuePwh78fXx7k
+    _key: '!actors.items.effects!yqSzfbPQWCM3fuJC.FcdncgF0Y6TBYbga.A5iOuePwh78fXx7k'
+    name: Fleet
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.move
+        type: add
+        value: '2'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: KDFc4VMpLNESeFDe
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.KDFc4VMpLNESeFDe'
+  name: Jack of All Worlds
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: jack-of-all-worlds
+    description: <p><strong>Prerequisite:</strong> INT 35.</p><p>Improvise off-era skills at −20 instead of −40.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: XPRnRjCdZRklhVXI
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.XPRnRjCdZRklhVXI'
+  name: Interface
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: interface
+    description: <p>Neural links and mind-to-machine networks.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 8Sh8DpqRjY9sMcS4
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.8Sh8DpqRjY9sMcS4'
+  name: Pilot (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: pilot-lattice
+    description: <p>Grav vehicles, orbital craft.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: WhojXqOieGWJ29Me
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.WhojXqOieGWJ29Me'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: FtNa2XiLGp0MTVUd
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.FtNa2XiLGp0MTVUd'
+  name: Research (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: research-lattice
+    description: <p>Querying vast archives and predictive models.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ssXuvqKzqkJZORJz
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.ssXuvqKzqkJZORJz'
+  name: Internal comm
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: internal-comm
+    description: '<p>A radio good to 3 miles, or anywhere on a network. +20 to Language tests for languages it knows. Needs
+      a network for range.</p><p>Installing it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+      Era. Mark it Installed on the sheet once it takes. Each Integration point adds 1 permanent Strain and −5 to Tradition
+      and Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 8000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: 6FP7BevVrk6lz7FX
+  _key: '!actors.items!yqSzfbPQWCM3fuJC.6FP7BevVrk6lz7FX'
+  name: Translator earpiece
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: translator-earpiece
+    description: <p>+20 to Language tests for languages it knows. Learns a new one in a week.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Terran
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 6200
+ownership:
+  default: 0
+flags: {}

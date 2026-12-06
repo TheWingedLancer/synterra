@@ -1,0 +1,297 @@
+_id: de4UYY55ZDwCdcFi
+_key: '!actors!de4UYY55ZDwCdcFi'
+name: Giant
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 140
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 110
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 50
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: 30
+      advances: 0
+  health:
+    value: 69
+  strain:
+    value: 0
+  fatigue: 0
+  size: enormous
+  bodyPlan: humanoid
+  notes: '<p>Size: Enormous (3 × 3 squares, reach 3)</p><p>These live on Earths where mana is Rich or Wild. Many of them are
+    Mana-bound, so a Null Earth is the one place a Drifter is safe from them.</p><p>Armor: Hide and crude plates (Kinetic
+    4, Ballistic 2, Energy 1)</p><p>Attacks: Greatclub, 2d8 + 12 Kinetic, AP 2; Boulder, 2d10 + 12 Kinetic, range 30 / 100
+    yards, 2-yard radius. Trample</p>'
+  kind: hill or mountain giant
+  threat: elite
+  behavior: <p>giants are people, if large and short-tempered ones. Most would rather demand a toll, a feast or a favor than
+    fight.</p>
+  movement:
+    mode: fixed
+    walk: 14
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 2
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: ZeDPgBrfQVNBcgBa
+  _key: '!actors.items!de4UYY55ZDwCdcFi.ZeDPgBrfQVNBcgBa'
+  name: Fearsome
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: fearsome
+    description: <p>Seeing it for the first time needs a Composure test at the listed penalty. A failure costs the next Action</p>
+    value: -20
+    detail: ''
+  effects: []
+  flags: {}
+- _id: g87hkjeY0OcMjyHz
+  _key: '!actors.items!de4UYY55ZDwCdcFi.g87hkjeY0OcMjyHz'
+  name: Sapient
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: sapient
+    description: <p>Thinks and reasons like a person. No limit on INT. Can learn skills, use gear, wear armor and take Facets</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: 8fKNV1VNddPyMt8D
+  _key: '!actors.items!de4UYY55ZDwCdcFi.8fKNV1VNddPyMt8D'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: EUZ1uuIi14CK3Thp
+  _key: '!actors.items!de4UYY55ZDwCdcFi.EUZ1uuIi14CK3Thp'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 4gCfvjarcl6jeHs1
+  _key: '!actors.items!de4UYY55ZDwCdcFi.4gCfvjarcl6jeHs1'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: SH00fruwGKzDDepo
+  _key: '!actors.items!de4UYY55ZDwCdcFi.SH00fruwGKzDDepo'
+  name: Thrown Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: thrown-weapons
+    description: <p>Javelins, axes, slings.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: D7hh25PltyznqpTD
+  _key: '!actors.items!de4UYY55ZDwCdcFi.D7hh25PltyznqpTD'
+  name: Haggling
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: haggling
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: nyebr9Jq6KEywq6w
+  _key: '!actors.items!de4UYY55ZDwCdcFi.nyebr9Jq6KEywq6w'
+  name: Greatclub
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: greatclub
+    description: <p>Greatclub, 2d8 + 12 Kinetic, AP 2</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 2d8
+    damageType: kinetic
+    ap: 2
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: Mc33QaRay1O07hgr
+  _key: '!actors.items!de4UYY55ZDwCdcFi.Mc33QaRay1O07hgr'
+  name: Boulder
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: boulder
+    description: <p>Boulder, 2d10 + 12 Kinetic, range 30 / 100 yards, 2-yard radius. Trample</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: thrown-weapons
+    damage: 2d10
+    damageType: kinetic
+    ap: 0
+    range:
+      short: 30
+      long: 100
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: GCEGKglUAgQj9vM5
+  _key: '!actors.effects!de4UYY55ZDwCdcFi.GCEGKglUAgQj9vM5'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.athletics
+      type: add
+      value: '-80'
+    - key: system.bonuses.skills.melee
+      type: add
+      value: '-80'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Giant
+  width: 3
+  height: 3
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 3100
+ownership:
+  default: 0
+flags: {}

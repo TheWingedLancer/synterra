@@ -1,0 +1,233 @@
+_id: cPPARpkpRRwGPVSz
+_key: '!actors!cPPARpkpRRwGPVSz'
+name: Crocodile
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 80
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 70
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 5
+      advances: 0
+    wil:
+      initial: 45
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 15
+      advances: 0
+  health:
+    value: 43
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: quadruped
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>Skills: Stealth 60 (in water).</p><p>Armor: Scales (Kinetic 4, Ballistic
+    2, Energy 1)</p><p>Attacks: Bite, 1d8 + 6 Kinetic, AP 1 (Latch with 2+ net DoS); Tail, 1d8 + 6 Kinetic (target falls Prone
+    with 2+ net DoS)</p><p><strong>Special abilities</strong></p><p>Death roll: on its turn, a crocodile that has Latched
+    onto a target automatically deals its bite damage again and drags them underwater (Player''s Handbook, Chapter 15, Drowning).</p><p>Deep
+    breath: it can stay underwater for an hour.</p>'
+  kind: river ambusher
+  threat: seasoned
+  behavior: <p>waits at the water's edge, strikes, and drags its prey under.</p>
+  movement:
+    mode: fixed
+    walk: 12
+    fly: null
+    swim: 24
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 2
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: lCdRWrl5pTOCTguk
+  _key: '!actors.items!cPPARpkpRRwGPVSz.lCdRWrl5pTOCTguk'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: OwLdKMKZSVC2TBS9
+  _key: '!actors.items!cPPARpkpRRwGPVSz.OwLdKMKZSVC2TBS9'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: PADdLihAkkfKgH8E
+  _key: '!actors.items!cPPARpkpRRwGPVSz.PADdLihAkkfKgH8E'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: UN9fUVXa8SYhFYP0
+  _key: '!actors.items!cPPARpkpRRwGPVSz.UN9fUVXa8SYhFYP0'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 6b1P5gRFV4yBa1UB
+  _key: '!actors.items!cPPARpkpRRwGPVSz.6b1P5gRFV4yBa1UB'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 1d8 + 6 Kinetic, AP 1 (Latch with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: zcT4blBF0lmXDtue
+  _key: '!actors.items!cPPARpkpRRwGPVSz.zcT4blBF0lmXDtue'
+  name: Tail
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: tail
+    description: <p>Tail, 1d8 + 6 Kinetic (target falls Prone with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Crocodile
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 1700
+ownership:
+  default: 0
+flags: {}

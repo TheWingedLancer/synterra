@@ -1,0 +1,172 @@
+_id: mruAahWfiXT9abLf
+_key: '!actors!mruAahWfiXT9abLf'
+name: Wild boar
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 50
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 50
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 8
+      advances: 0
+    wil:
+      initial: 50
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 30
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Armor: Thick hide (Kinetic 3, Ballistic 1, Energy 1)</p><p>Attacks: Tusks,
+    1d10 + 3 Kinetic, AP 1 (+1d6 on a charge)</p>'
+  kind: forest animal
+  threat: minor
+  behavior: <p>charges anything that corners it, and keeps fighting long after it should have fallen.</p>
+  movement:
+    mode: fixed
+    walk: 21
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 3
+    ballistic: 1
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: jJOQmwzGqMVFHPpV
+  _key: '!actors.items!mruAahWfiXT9abLf.jJOQmwzGqMVFHPpV'
+  name: Endurance
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: endurance
+    description: ''
+    category: general
+    era: universal
+    attribute: tou
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: nJzP6ZhlEux6Jh4T
+  _key: '!actors.items!mruAahWfiXT9abLf.nJzP6ZhlEux6Jh4T'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: qS85BRwb0r0elQsX
+  _key: '!actors.items!mruAahWfiXT9abLf.qS85BRwb0r0elQsX'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ka3QAXsvwasIAQDw
+  _key: '!actors.items!mruAahWfiXT9abLf.ka3QAXsvwasIAQDw'
+  name: Tusks
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: tusks
+    description: <p>Tusks, 1d10 + 3 Kinetic, AP 1 (+1d6 on a charge)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Wild boar
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 7800
+ownership:
+  default: 0
+flags: {}

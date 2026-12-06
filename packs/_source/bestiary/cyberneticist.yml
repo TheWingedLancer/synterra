@@ -1,0 +1,337 @@
+_id: zQ1vhUStPHMaj0Gu
+_key: '!actors!zQ1vhUStPHMaj0Gu'
+name: Cyberneticist
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 40
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: med-scanner, implant tools, a clinic, licensed or not</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: implant designer and installer
+  threat: seasoned
+  xpBudget: 100
+  wants: paying clients. A cyberneticist installs implants at the listed price, cheaper for a favor, and doesn't ask where
+    the money came from.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: qEhWJkVq8YHgsu9f
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.qEhWJkVq8YHgsu9f'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: 6u3meOgkz721KwyW
+    _key: '!actors.items.effects!zQ1vhUStPHMaj0Gu.qEhWJkVq8YHgsu9f.6u3meOgkz721KwyW'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: c80r5KNlk3CznPIF
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.c80r5KNlk3CznPIF'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: e4d8SrsV9nLq7lgD
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.e4d8SrsV9nLq7lgD'
+  name: Cyberware Ops
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: cyberware-ops
+    description: <p>Using and maintaining your own implants.</p>
+    category: general
+    era: lattice
+    attribute: tou
+    starred: true
+    specialty: ''
+    training: 40
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: OPTne2tixmiT7ncP
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.OPTne2tixmiT7ncP'
+  name: Medicine (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: medicine-lattice
+    description: <p>Nanomedicine, regrowth, cybernetic surgery.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Lz8WGImhM4qujY39
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.Lz8WGImhM4qujY39'
+  name: Nanotech
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: nanotech
+    description: <p>Programmable matter, fabricators.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: lIVWe151GvLd4l7r
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.lIVWe151GvLd4l7r'
+  name: Interface
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: interface
+    description: <p>Neural links and mind-to-machine networks.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: vFA0taJ9JwOzQqox
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.vFA0taJ9JwOzQqox'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: JN7YmxWJiBZZkdSI
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.JN7YmxWJiBZZkdSI'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: L21v8rQndu0gmGvm
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.L21v8rQndu0gmGvm'
+  name: Cyber-eyes
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: cyber-eyes
+    description: '<p>Halve darkness penalties, +10 to sight-based Awareness. With a network: an AR overlay gives +10 Research
+      (Lattice).</p><p>Installing it takes surgery in a proper facility and a day: a Medicine test of the implant''s Era.
+      Mark it Installed on the sheet once it takes. Each Integration point adds 1 permanent Strain and −5 to Tradition and
+      Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 10000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: RJfOpaIlb82PZdRv
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.RJfOpaIlb82PZdRv'
+  name: Internal neural jack
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: internal-neural-jack
+    description: '<p>Works as a neural jack for Interface, and can''t be lost or taken.</p><p>Installing it takes surgery
+      in a proper facility and a day: a Medicine test of the implant''s Era. Mark it Installed on the sheet once it takes.
+      Each Integration point adds 1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 8000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: GrlkOWwD2Ic6ojf6
+  _key: '!actors.items!zQ1vhUStPHMaj0Gu.GrlkOWwD2Ic6ojf6'
+  name: Med-scanner
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: med-scanner
+    description: <p>+20 to diagnose with Medicine (Lattice), or +10 with any Medicine skill.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 3000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Cyberneticist
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 1800
+ownership:
+  default: 0
+flags: {}

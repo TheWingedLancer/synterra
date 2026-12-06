@@ -1,0 +1,362 @@
+_id: IHyT5XSmQBHjURRN
+_key: '!actors!IHyT5XSmQBHjURRN'
+name: Peacekeeper
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 35
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: stun baton (1d6 Energy, TOU test or stunned 1d3 rounds), needler with sedative rounds, neural jack, translator
+    earpiece</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: city enforcement
+  threat: minor
+  xpBudget: 0
+  wants: compliance. Peacekeepers are linked to the city network, so anything one sees, every Peacekeeper in the district
+    knows within a round.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: o8gzq8v8KDs28cgL
+  _key: '!actors.items!IHyT5XSmQBHjURRN.o8gzq8v8KDs28cgL'
+  name: Danger Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: danger-instinct
+    description: <p><strong>Prerequisite:</strong> PER 40.</p><p>+10 Initiative. You always get an Awareness test when ambushed.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: per
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: R7OvENU8Gyih7ont
+    _key: '!actors.items.effects!IHyT5XSmQBHjURRN.o8gzq8v8KDs28cgL.R7OvENU8Gyih7ont'
+    name: Danger Instinct
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.initiative
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: bXJNuFKcUzrrTTY9
+  _key: '!actors.items!IHyT5XSmQBHjURRN.bXJNuFKcUzrrTTY9'
+  name: Quick Draw
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: quick-draw
+    description: <p><strong>Prerequisite:</strong> none.</p><p>Draw or holster a weapon without spending an action.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites: []
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: 2bWDurAv3UchOH5h
+  _key: '!actors.items!IHyT5XSmQBHjURRN.2bWDurAv3UchOH5h'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: FBmFdKlm9zdm4law
+  _key: '!actors.items!IHyT5XSmQBHjURRN.FBmFdKlm9zdm4law'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: HXAwaMcOxjaQiwCr
+  _key: '!actors.items!IHyT5XSmQBHjURRN.HXAwaMcOxjaQiwCr'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: RiDChUsgLPNgbSmW
+  _key: '!actors.items!IHyT5XSmQBHjURRN.RiDChUsgLPNgbSmW'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: G8WkJAjfOrfjj73d
+  _key: '!actors.items!IHyT5XSmQBHjURRN.G8WkJAjfOrfjj73d'
+  name: Interface
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: interface
+    description: <p>Neural links and mind-to-machine networks.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: MWRH9AP9agWeI9kR
+  _key: '!actors.items!IHyT5XSmQBHjURRN.MWRH9AP9agWeI9kR'
+  name: Nanoweave
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: nanoweave
+    description: <p>Looks like normal clothing.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 6000
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - all
+    values:
+      kinetic: 4
+      ballistic: 5
+      energy: 4
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: zB2KUwGj9WPmOFSv
+  _key: '!actors.items!IHyT5XSmQBHjURRN.zB2KUwGj9WPmOFSv'
+  name: Stun baton
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: stun-baton
+    description: <p>TOU test or Stunned for 1d3 rounds.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 300
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: energy
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: ODUh9zHdPn1PRHrh
+  _key: '!actors.items!IHyT5XSmQBHjURRN.ODUh9zHdPn1PRHrh'
+  name: Neural jack
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: neural-jack
+    description: <p>Needed for Interface.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 2000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: interface
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: dcf82CWVfJEdUeFe
+  _key: '!actors.items!IHyT5XSmQBHjURRN.dcf82CWVfJEdUeFe'
+  name: Translator earpiece
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: translator-earpiece
+    description: <p>+20 to Language tests for languages it knows. Learns a new one in a week.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Peacekeeper
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 4200
+ownership:
+  default: 0
+flags: {}

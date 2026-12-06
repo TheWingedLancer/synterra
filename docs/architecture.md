@@ -243,7 +243,9 @@ work.
 | `sheets/character-sheet.js` | `character`       | Tabs: Main, Skills, Gear, Abilities, Drift, Notes. Item rows edit fields in place with `data-item-field`. |
 | `sheets/item-sheet.js`      | all 14 item types | The Details tab is generated from the item's schema; a new field shows up once it has a label.            |
 
-NPCs, creatures and vehicles use Foundry's default sheet until their own sheets are built. Field labels live in
+| `sheets/actor-sheet.js` | (base class) | Shared by the character and NPC sheets: rolls, weapon rows, skill groups, inline item edits. |
+| `sheets/npc-sheet.js` | `npc`, `creature` | A compact stat block (Stat block, Gear, Notes tabs). Creatures edit natural armor and listed Move. |
+| `sheets/vehicle-sheet.js` | `vehicle` | Structure, Speed, Handling, occupants (drag an actor on), and a Drive button for the driver's skill. | Field labels live in
 `lang/en.json` under `SYNTERRA.Fields.FIELDS.<path>.label`, which every model reads through
 `LOCALIZATION_PREFIXES`.
 

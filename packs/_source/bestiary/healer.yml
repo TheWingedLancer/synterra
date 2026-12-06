@@ -1,0 +1,349 @@
+_id: 8b0lZlvrmavC4wgx
+_key: '!actors!8b0lZlvrmavC4wgx'
+name: Healer
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 40
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: healer''s satchel, herbalist''s kit, dagger</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: herbalist, midwife, or barber-surgeon
+  threat: minor
+  xpBudget: 0
+  wants: to heal whoever comes to the door. On an Earth with mana, many healers also know Theurgy or Shamanic spells.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: 19fNIpnhcVPNesT5
+  _key: '!actors.items!8b0lZlvrmavC4wgx.19fNIpnhcVPNesT5'
+  name: Combat Medic
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: combat-medic
+    description: <p><strong>Prerequisite:</strong> First Aid +20.</p><p>First Aid takes one action in combat and heals 2 extra.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: first-aid
+      min: 20
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: f9u5lGDXLx3MsbuW
+  _key: '!actors.items!8b0lZlvrmavC4wgx.f9u5lGDXLx3MsbuW'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: vxkLdhFhoay9uJbn
+    _key: '!actors.items.effects!8b0lZlvrmavC4wgx.f9u5lGDXLx3MsbuW.vxkLdhFhoay9uJbn'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: ttz4CuntLAgidq6T
+  _key: '!actors.items!8b0lZlvrmavC4wgx.ttz4CuntLAgidq6T'
+  name: Herbalism
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: herbalism
+    description: <p>Remedies, poisons, wild medicine.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: oZ3i7NPFM63gVVEQ
+  _key: '!actors.items!8b0lZlvrmavC4wgx.oZ3i7NPFM63gVVEQ'
+  name: First Aid
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: first-aid
+    description: ''
+    category: general
+    era: universal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: MCxUkViBEDSXoWq7
+  _key: '!actors.items!8b0lZlvrmavC4wgx.MCxUkViBEDSXoWq7'
+  name: Medicine (Iron)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: medicine-iron
+    description: <p>Bonesetting and surgery without anesthetic.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: U5GxoDgPN40XGy4V
+  _key: '!actors.items!8b0lZlvrmavC4wgx.U5GxoDgPN40XGy4V'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: pl9yCjvq0NHHyWZr
+  _key: '!actors.items!8b0lZlvrmavC4wgx.pl9yCjvq0NHHyWZr'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: PreOU2GoGccE27wb
+  _key: '!actors.items!8b0lZlvrmavC4wgx.PreOU2GoGccE27wb'
+  name: Healer's satchel
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: healers-satchel
+    description: <p>+10 First Aid and Medicine (Iron). 10 uses.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 5
+      dollars: null
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: 10
+      max: 10
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: DOW2C5Wl5qiu2BxA
+  _key: '!actors.items!8b0lZlvrmavC4wgx.DOW2C5Wl5qiu2BxA'
+  name: Herbalist's kit
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: herbalists-kit
+    description: <p>+10 Herbalism.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 5
+      dollars: null
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: x7Obk6Ak8yY6Z4AZ
+  _key: '!actors.items!8b0lZlvrmavC4wgx.x7Obk6Ak8yY6Z4AZ'
+  name: Dagger
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: dagger
+    description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 3
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - concealable
+    - thrown
+  effects: []
+  flags: {}
+effects:
+- _id: 1yB02h3jh3hOJ4Sh
+  _key: '!actors.effects!8b0lZlvrmavC4wgx.1yB02h3jh3hOJ4Sh'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.composure
+      type: add
+      value: '-5'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Healer
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 3500
+ownership:
+  default: 0
+flags: {}

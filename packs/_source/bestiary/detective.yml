@@ -1,0 +1,337 @@
+_id: zN8fi26kxKNBQSIe
+_key: '!actors!zN8fi26kxKNBQSIe'
+name: Detective
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 40
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 18
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: pistol, badge, smartphone, an unmarked car</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: investigator
+  threat: seasoned
+  xpBudget: 100
+  wants: the truth. A detective who notices that the Drifters have no records, no past, and fingerprints that match a dead
+    local won't let it go.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: CKEdrZotArgp19yX
+  _key: '!actors.items!zN8fi26kxKNBQSIe.CKEdrZotArgp19yX'
+  name: Danger Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: danger-instinct
+    description: <p><strong>Prerequisite:</strong> PER 40.</p><p>+10 Initiative. You always get an Awareness test when ambushed.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: per
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: homx5Bc62TA7cFVH
+    _key: '!actors.items.effects!zN8fi26kxKNBQSIe.CKEdrZotArgp19yX.homx5Bc62TA7cFVH'
+    name: Danger Instinct
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.initiative
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: oLJ1K6AfgINwjvBR
+  _key: '!actors.items!zN8fi26kxKNBQSIe.oLJ1K6AfgINwjvBR'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: 5RGNU1IFBZuKG47Q
+  _key: '!actors.items!zN8fi26kxKNBQSIe.5RGNU1IFBZuKG47Q'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: QCGAmBFdTQ2PKXi0
+  _key: '!actors.items!zN8fi26kxKNBQSIe.QCGAmBFdTQ2PKXi0'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Aklv5j3yCFoRyNbn
+  _key: '!actors.items!zN8fi26kxKNBQSIe.Aklv5j3yCFoRyNbn'
+  name: Research (Signal)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: research-signal
+    description: <p>Libraries, archives, search engines.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: AEGZwnz5sr8HK4sZ
+  _key: '!actors.items!zN8fi26kxKNBQSIe.AEGZwnz5sr8HK4sZ'
+  name: Firearms
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: firearms
+    description: <p>Pistol, rifle, shotgun, automatic.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: CgYf6aKOh45aVpdw
+  _key: '!actors.items!zN8fi26kxKNBQSIe.CgYf6aKOh45aVpdw'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: pVagFEucrb61tva0
+  _key: '!actors.items!zN8fi26kxKNBQSIe.pVagFEucrb61tva0'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: YlT2NhBrqJM9cYEf
+  _key: '!actors.items!zN8fi26kxKNBQSIe.YlT2NhBrqJM9cYEf'
+  name: Drive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drive
+    description: <p>Car, truck, motorcycle.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: oDJ9jE5bv5FMuIrf
+  _key: '!actors.items!zN8fi26kxKNBQSIe.oDJ9jE5bv5FMuIrf'
+  name: Pistol
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: pistol
+    description: <p>15 shots.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 500
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: firearms
+    damage: 2d6
+    damageType: ballistic
+    ap: 1
+    range:
+      short: 15
+      long: 50
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: magazine
+      itemId: null
+      capacity: 15
+      loaded: 15
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: WHdTJVbNfIup8FKl
+  _key: '!actors.items!zN8fi26kxKNBQSIe.WHdTJVbNfIup8FKl'
+  name: Smartphone
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: smartphone
+    description: <p>+10 Research (Signal) where a network exists. A camera, a light and a clock anywhere.</p>
+    era: signal
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: 800
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: battery
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Detective
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 1900
+ownership:
+  default: 0
+flags: {}

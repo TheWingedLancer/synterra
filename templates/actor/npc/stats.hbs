@@ -1,0 +1,128 @@
+<section class="tab {{tab.cssClass}} statblock" data-tab="stats" data-group="primary">
+  <table class="attributes compact">
+    <thead>
+      <tr>{{#each attributes}}<th><a class="rollable" data-action="rollAttribute" data-attribute="{{key}}" data-tooltip="{{label}}: {{localize 'SYNTERRA.Sheet.RollTest'}}">{{abbr}}</a></th>{{/each}}</tr>
+    </thead>
+    <tbody>
+      <tr>
+        {{#each attributes}}
+          <td><input type="number" name="system.attributes.{{key}}.initial" value="{{initial}}" min="0" placeholder="—" data-tooltip="{{label}}" {{disabled (not @root.editable)}} /></td>
+        {{/each}}
+      </tr>
+    </tbody>
+  </table>
+
+  <dl class="derived">
+    <dt>{{localize 'SYNTERRA.Sheet.DamageBonus'}}</dt><dd>+{{system.damageBonus}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Initiative'}}</dt><dd>1d10 + {{system.initiative}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Move'}}</dt>
+    <dd>
+      {{#if fixedMove}}
+        <input type="number" name="system.movement.walk" value="{{source.movement.walk}}" min="0" {{disabled (not editable)}} />
+      {{else}}{{system.movement.walk}}{{/if}}
+      {{localize 'SYNTERRA.Sheet.Yards'}}
+    </dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Carry'}}</dt><dd>{{system.carry.total}} / {{system.carry.limit}}</dd>
+  </dl>
+
+  <div class="movement-extra">
+    {{#each extraMovement}}
+      <label>{{label}} <input type="number" name="system.movement.{{key}}" value="{{value}}" min="0" placeholder="—" {{disabled (not @root.editable)}} /></label>
+    {{/each}}
+    {{#if isCreature}}
+      <label>{{localize 'SYNTERRA.Sheet.MovementMode'}}
+        <select name="system.movement.mode" {{disabled (not editable)}}>{{selectOptions fields.movement.fields.mode.choices selected=source.movement.mode localize=true}}</select>
+      </label>
+    {{/if}}
+    <label>{{localize 'SYNTERRA.Sheet.BodyPlan'}}
+      <select name="system.bodyPlan" {{disabled (not editable)}}>{{selectOptions bodyPlanOptions selected=source.bodyPlan}}</select>
+    </label>
+  </div>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Armor'}}</h3>
+  {{#if isCreature}}
+    <div class="natural-armor">
+      <span>{{localize 'SYNTERRA.Sheet.NaturalArmor'}}</span>
+      <label>{{localize 'SYNTERRA.DamageType.kinetic'}} <input type="number" name="system.natural.kinetic" value="{{source.natural.kinetic}}" min="0" {{disabled (not editable)}} /></label>
+      <label>{{localize 'SYNTERRA.DamageType.ballistic'}} <input type="number" name="system.natural.ballistic" value="{{source.natural.ballistic}}" min="0" {{disabled (not editable)}} /></label>
+      <label>{{localize 'SYNTERRA.DamageType.energy'}} <input type="number" name="system.natural.energy" value="{{source.natural.energy}}" min="0" {{disabled (not editable)}} /></label>
+    </div>
+  {{/if}}
+  {{#if armorSummary.uniform}}
+    <p class="armor-line">{{localize 'SYNTERRA.Sheet.ArmorAll'}}: {{localize 'SYNTERRA.DamageType.kinetic'}} {{armorSummary.kinetic}} · {{localize 'SYNTERRA.DamageType.ballistic'}} {{armorSummary.ballistic}} · {{localize 'SYNTERRA.DamageType.energy'}} {{armorSummary.energy}}</p>
+  {{else}}
+    <table class="armor-locations">
+      <thead><tr><th>{{localize 'SYNTERRA.Sheet.Location'}}</th><th>{{localize 'SYNTERRA.DamageType.kinetic'}}</th><th>{{localize 'SYNTERRA.DamageType.ballistic'}}</th><th>{{localize 'SYNTERRA.DamageType.energy'}}</th></tr></thead>
+      <tbody>{{#each armorLocations}}<tr><td>{{label}}</td><td>{{kinetic}}</td><td>{{ballistic}}</td><td>{{energy}}</td></tr>{{/each}}</tbody>
+    </table>
+  {{/if}}
+
+  <h3>{{localize 'SYNTERRA.Sheet.Attacks'}}</h3>
+  {{> "systems/synterra/templates/actor/character/weapon-table.hbs"}}
+
+  <h3>{{localize 'SYNTERRA.Sheet.Tab.skills'}} {{#if editable}}<a data-action="itemCreate" data-type="skill" data-tooltip="{{localize 'SYNTERRA.Sheet.CustomSkill'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+  <ul class="skill-chips">
+    {{#each skillList}}
+      <li data-item-id="{{id}}">
+        <a class="rollable" data-action="rollSkill" data-key="{{key}}" data-tooltip="{{localize 'SYNTERRA.Sheet.RollTest'}}">{{name}} <strong>{{rating}}</strong></a>
+        <input type="number" data-item-field="system.training" value="{{training}}" min="0" max="70" data-tooltip="{{localize 'SYNTERRA.Sheet.Training'}}" {{disabled (not @root.editable)}} />
+        <a data-action="itemEdit" data-tooltip="{{localize 'SYNTERRA.Sheet.Edit'}}"><i class="fa-solid fa-pen"></i></a>
+        {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </li>
+    {{else}}
+      <li class="empty">{{localize 'SYNTERRA.Sheet.SkillsHint'}}</li>
+    {{/each}}
+  </ul>
+
+  {{#if traits.length}}
+    <h3>{{localize 'SYNTERRA.Sheet.Traits'}}</h3>
+    <ul class="item-list inline">
+      {{#each traits}}
+        <li data-item-id="{{id}}">
+          <a data-action="itemEdit">{{name}}{{#if system.detail}} ({{system.detail}}){{else if system.value}} ({{system.value}}){{/if}}</a>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </li>
+      {{/each}}
+    </ul>
+  {{/if}}
+
+  {{#if facets.length}}
+    <h3>{{localize 'SYNTERRA.Sheet.Facets'}}</h3>
+    <ul class="item-list inline">
+      {{#each facets}}
+        <li data-item-id="{{id}}">
+          <a data-action="itemEdit">{{name}}{{#if system.choice}} ({{system.choice}}){{/if}}{{#if (gt system.timesTaken 1)}} ×{{system.timesTaken}}{{/if}}</a>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </li>
+      {{/each}}
+    </ul>
+  {{/if}}
+
+  {{#each abilityGroups}}
+    {{#if list.length}}
+      <h3>{{localize label}}</h3>
+      <ul class="item-list inline">
+        {{#each list}}
+          <li data-item-id="{{id}}">
+            <a class="rollable" data-action="castAbility" data-tooltip="{{localize 'SYNTERRA.Sheet.Cast'}}">{{name}}</a>
+            <span class="tag">{{system.chain}} {{system.tier}}</span>
+            <a data-action="itemEdit" data-tooltip="{{localize 'SYNTERRA.Sheet.Edit'}}"><i class="fa-solid fa-pen"></i></a>
+          </li>
+        {{/each}}
+      </ul>
+    {{/if}}
+  {{/each}}
+
+  {{#if injuries.length}}
+    <h3>{{localize 'SYNTERRA.Sheet.Injuries'}}</h3>
+    <ul class="item-list">
+      {{#each injuries}}
+        <li data-item-id="{{id}}">
+          <a data-action="itemEdit">{{name}}</a>
+          <span class="tag">{{localize (concat 'SYNTERRA.Severity.' system.severity)}}</span>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </li>
+      {{/each}}
+    </ul>
+  {{/if}}
+</section>

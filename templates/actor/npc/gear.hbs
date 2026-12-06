@@ -1,0 +1,31 @@
+<section class="tab {{tab.cssClass}}" data-tab="gear" data-group="primary">
+  <h3>{{localize 'SYNTERRA.Sheet.Armor'}}</h3>
+  {{> "systems/synterra/templates/actor/character/item-rows.hbs" items=armor type="armor"}}
+  <h3>{{localize 'SYNTERRA.Sheet.Gear'}}</h3>
+  {{> "systems/synterra/templates/actor/character/item-rows.hbs" items=gear type="gear"}}
+  <h3>{{localize 'SYNTERRA.Sheet.Containers'}}</h3>
+  {{> "systems/synterra/templates/actor/character/item-rows.hbs" items=containers type="container"}}
+  <h3>{{localize 'SYNTERRA.Sheet.Cyberware'}}</h3>
+  <table class="item-table cyberware">
+    <thead>
+      <tr>
+        <th>{{localize 'TYPES.Item.cyberware'}}</th>
+        <th>{{localize 'SYNTERRA.Fields.FIELDS.integration.label'}}</th>
+        <th>{{localize 'SYNTERRA.Fields.FIELDS.installed.label'}}</th>
+        <th class="controls">{{#if editable}}<a data-action="itemCreate" data-type="cyberware" data-tooltip="{{localize 'SYNTERRA.Sheet.Add'}}"><i class="fa-solid fa-plus"></i></a>{{/if}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each cyberware}}
+        <tr data-item-id="{{id}}">
+          <td><a data-action="itemEdit">{{name}}</a></td>
+          <td>{{system.integration}}</td>
+          <td><input type="checkbox" data-item-field="system.installed" {{checked system.installed}} {{disabled (not @root.editable)}} /></td>
+          <td class="controls">{{#if @root.editable}}<a data-action="itemDelete" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+        </tr>
+      {{else}}
+        <tr><td colspan="4" class="empty">{{localize 'SYNTERRA.Sheet.DropHint'}}</td></tr>
+      {{/each}}
+    </tbody>
+  </table>
+</section>

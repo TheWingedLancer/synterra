@@ -1,0 +1,369 @@
+_id: ssriGJGEsprTl5UY
+_key: '!actors!ssriGJGEsprTl5UY'
+name: Censor
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 35
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: iron-shod staff (as a club), crossbow, a brass whistle to summon others</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: knowledge enforcer of Alexandria
+  threat: minor
+  xpBudget: 0
+  wants: an unlicensed fact to report. Every arrest counts toward promotion. (From Landfall, Game Master's Guide, Chapter
+    10.)
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: mcu4Nba71qn1GlMM
+  _key: '!actors.items!ssriGJGEsprTl5UY.mcu4Nba71qn1GlMM'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 1
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: M8xAvqbTDqT1hTz3
+  _key: '!actors.items!ssriGJGEsprTl5UY.M8xAvqbTDqT1hTz3'
+  name: Danger Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: danger-instinct
+    description: <p><strong>Prerequisite:</strong> PER 40.</p><p>+10 Initiative. You always get an Awareness test when ambushed.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: per
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: s1FCrTBHqo1tTOJW
+    _key: '!actors.items.effects!ssriGJGEsprTl5UY.M8xAvqbTDqT1hTz3.s1FCrTBHqo1tTOJW'
+    name: Danger Instinct
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.initiative
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: bf9z2hhNeKflwoyu
+  _key: '!actors.items!ssriGJGEsprTl5UY.bf9z2hhNeKflwoyu'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: j1T9j7ROWX77FRih
+  _key: '!actors.items!ssriGJGEsprTl5UY.j1T9j7ROWX77FRih'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ucXOfy3OdmaUynq7
+  _key: '!actors.items!ssriGJGEsprTl5UY.ucXOfy3OdmaUynq7'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Fnc5891WOYsYbC4z
+  _key: '!actors.items!ssriGJGEsprTl5UY.Fnc5891WOYsYbC4z'
+  name: Lore
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: lore
+    description: <p>Scripture, law, history, heraldry.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: true
+    specialty: Licensed Facts
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gVUglV2qWDfv4gHP
+  _key: '!actors.items!ssriGJGEsprTl5UY.gVUglV2qWDfv4gHP'
+  name: Archery
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: archery
+    description: <p>Bows and crossbows.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ob4JVnvqD2WOXn2i
+  _key: '!actors.items!ssriGJGEsprTl5UY.ob4JVnvqD2WOXn2i'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: UPO4Rq2gltW45qJZ
+  _key: '!actors.items!ssriGJGEsprTl5UY.UPO4Rq2gltW45qJZ'
+  name: Chainmail
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: chainmail
+    description: <p>−10 Stealth.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: iron
+    enc: 3
+    quantity: 1
+    price:
+      marks: 100
+      dollars: null
+      credits: null
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: medium
+    coverage:
+    - torso
+    - arms
+    - legs
+    values:
+      kinetic: 4
+      ballistic: 2
+      energy: 1
+    encUnpowered: null
+    skillPenalties:
+    - target: stealth
+      value: -10
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: j4MFGUITM1wrUUAU
+  _key: '!actors.items!ssriGJGEsprTl5UY.j4MFGUITM1wrUUAU'
+  name: Club or staff
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: club-or-staff
+    description: <p>Easy to improvise from a branch, a chair leg or a pipe.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 0.25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: SLuCEMK6ahf5Ki1q
+  _key: '!actors.items!ssriGJGEsprTl5UY.SLuCEMK6ahf5Ki1q'
+  name: Crossbow
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: crossbow
+    description: <p>1 action to reload. Can be braced.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 20
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: archery
+    damage: 2d6
+    damageType: kinetic
+    ap: 3
+    range:
+      short: 40
+      long: 120
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: bolts
+      itemId: null
+      capacity: 1
+      loaded: 1
+      perShot: 1
+      reloadActions: 1
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - braceable
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Censor
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 1000
+ownership:
+  default: 0
+flags: {}

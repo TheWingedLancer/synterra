@@ -1,0 +1,181 @@
+_id: rdy19cCPGrahAwUF
+_key: '!actors!rdy19cCPGrahAwUF'
+name: Insect swarm
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 1
+      advances: 0
+    agi:
+      initial: 50
+      advances: 0
+    tou:
+      initial: 2
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 1
+      advances: 0
+    wil:
+      initial: 15
+      advances: 0
+    pre:
+      initial: 1
+      advances: 0
+    res:
+      initial: 5
+      advances: 0
+  health:
+    value: 15
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: manyLimbed
+  notes: '<p>Size: Medium or Large swarm</p><p>Attacks: Stings, 1d5 Kinetic to everyone in its squares each turn (Dodge halves),
+    plus venom</p><p>Attributes are for each member of the swarm.</p>'
+  kind: wasps, hornets, or bees
+  threat: minor
+  behavior: <p>defends its nest, and follows anyone who runs. Smoke calms it, and jumping into water escapes it.</p>
+  movement:
+    mode: fixed
+    walk: 2
+    fly: 12
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 0
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: OLkfkgYxgbwqD2MO
+  _key: '!actors.items!rdy19cCPGrahAwUF.OLkfkgYxgbwqD2MO'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: efEvx33XuzAnQRq7
+  _key: '!actors.items!rdy19cCPGrahAwUF.efEvx33XuzAnQRq7'
+  name: Mindless
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mindless
+    description: <p>Immune to Composure tests, and to spells and powers that target a mind. It can't be persuaded or deceived</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: c319vHSxYMn0ffX2
+  _key: '!actors.items!rdy19cCPGrahAwUF.c319vHSxYMn0ffX2'
+  name: Swarm
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: swarm
+    description: <p>See Swarms</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: TyqeP6bkRSf85smq
+  _key: '!actors.items!rdy19cCPGrahAwUF.TyqeP6bkRSf85smq'
+  name: Venomous
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: venomous
+    description: <p>Its stinger, bite or spray carries venom of that Potency</p>
+    value: 10
+    detail: mild venom
+  effects: []
+  flags: {}
+- _id: ZAuociufYkcGCX9y
+  _key: '!actors.items!rdy19cCPGrahAwUF.ZAuociufYkcGCX9y'
+  name: Stings
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: stings
+    description: <p>Stings, 1d5 Kinetic to everyone in its squares each turn (Dodge halves), plus venom</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d5
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: 21heKgSsJQB2a72C
+  _key: '!actors.effects!rdy19cCPGrahAwUF.21heKgSsJQB2a72C'
+  name: Stat block Health
+  img: icons/svg/regen.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.health
+      type: add
+      value: '14'
+  disabled: false
+  transfer: false
+  description: <p>Matches the Health in the Bestiary stat block.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Insect swarm
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 3600
+ownership:
+  default: 0
+flags: {}

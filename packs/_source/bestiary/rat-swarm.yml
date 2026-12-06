@@ -1,0 +1,194 @@
+_id: Me6tpRn3JvqnFD7A
+_key: '!actors!Me6tpRn3JvqnFD7A'
+name: Rat swarm
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 2
+      advances: 0
+    agi:
+      initial: 45
+      advances: 0
+    tou:
+      initial: 8
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 5
+      advances: 0
+    wil:
+      initial: 20
+      advances: 0
+    pre:
+      initial: 5
+      advances: 0
+    res:
+      initial: 10
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: manyLimbed
+  notes: '<p>Size: Medium swarm (1 square). A large nest is a Large swarm</p><p>Attacks: Bites, 1d5 Kinetic to everyone in
+    its squares each turn (Dodge halves)</p><p>Attributes are for each member of the swarm.</p><p><strong>Special abilities</strong></p><p>Plague-bearers:
+    anyone bitten tests Endurance or catches a disease the rats carry (Game Master''s Guide, Chapter 9).</p>'
+  kind: swarm
+  threat: minor
+  behavior: <p>pours out of walls and sewers when disturbed, and scatters from fire.</p>
+  movement:
+    mode: fixed
+    walk: 12
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 0
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: ZHaTx0I5i1bgaFtc
+  _key: '!actors.items!Me6tpRn3JvqnFD7A.ZHaTx0I5i1bgaFtc'
+  name: Climber
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: climber
+    description: <p>Climbs at full Move, with no test</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: dJQz3DlubBj2g0bf
+  _key: '!actors.items!Me6tpRn3JvqnFD7A.dJQz3DlubBj2g0bf'
+  name: Swarm
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: swarm
+    description: <p>See Swarms</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: DVH5VmlRhzuySwNR
+  _key: '!actors.items!Me6tpRn3JvqnFD7A.DVH5VmlRhzuySwNR'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: judaPM4ev7YdagTS
+  _key: '!actors.items!Me6tpRn3JvqnFD7A.judaPM4ev7YdagTS'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 4HxeYwLkxmRGhrAw
+  _key: '!actors.items!Me6tpRn3JvqnFD7A.4HxeYwLkxmRGhrAw'
+  name: Bites
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bites
+    description: <p>Bites, 1d5 Kinetic to everyone in its squares each turn (Dodge halves)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d5
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: CMQogHR07Dfal0ob
+  _key: '!actors.effects!Me6tpRn3JvqnFD7A.CMQogHR07Dfal0ob'
+  name: Stat block Health
+  img: icons/svg/regen.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.health
+      type: add
+      value: '16'
+  disabled: false
+  transfer: false
+  description: <p>Matches the Health in the Bestiary stat block.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Rat swarm
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 4600
+ownership:
+  default: 0
+flags: {}

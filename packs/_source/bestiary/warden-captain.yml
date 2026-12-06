@@ -1,0 +1,492 @@
+_id: VmzqhNdeLCUfn2PV
+_key: '!actors!VmzqhNdeLCUfn2PV'
+name: Warden-Captain
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 45
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 42
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 35
+      advances: 0
+    wil:
+      initial: 45
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 25
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>A Warden-Captain commands several squads, and at Attention 8–9 one can be assigned to the Drifters personally,
+    following them from Earth to Earth. Give each Captain a name, a face, and a grudge.</p><p>Gear: plasma rifle (3d10 Energy,
+    AP 6), monofilament blade (2d8 + 4 Kinetic in the hardsuit, AP 6), recall beacon, command of one or more Warden squads
+    and a pair of Null Hounds</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: Meridian commander
+  threat: elite
+  xpBudget: 500
+  wants: the Drifters, and the shards they carry. After the first time they escape, it's personal.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: bz7Vm5Ir8jYMN8Q6
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.bz7Vm5Ir8jYMN8Q6'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 1
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: GhtcwXZ8Nmkqcqsw
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.GhtcwXZ8Nmkqcqsw'
+  name: Born Leader
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: born-leader
+    description: <p><strong>Prerequisite:</strong> PRE 40.</p><p>Once per fight, give an ally your Action so they can act
+      immediately.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: Rkx3UN2IukPwptH4
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.Rkx3UN2IukPwptH4'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: B1VOMeNqwuLabVfK
+    _key: '!actors.items.effects!VmzqhNdeLCUfn2PV.Rkx3UN2IukPwptH4.B1VOMeNqwuLabVfK'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: m8dDDrvbceKWSS2N
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.m8dDDrvbceKWSS2N'
+  name: Hard to Kill
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: hard-to-kill
+    description: <p><strong>Prerequisite:</strong> TOU 40.</p><p>+5 Health. Roll Critical Wounds twice and take the lower.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: 0dafKpOIUCkh6wdm
+    _key: '!actors.items.effects!VmzqhNdeLCUfn2PV.m8dDDrvbceKWSS2N.0dafKpOIUCkh6wdm'
+    name: Hard to Kill
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.health
+        type: add
+        value: '5'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: D5CvL5OxlcieaHme
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.D5CvL5OxlcieaHme'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 35
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gfux3M9nR32hAFqZ
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.gfux3M9nR32hAFqZ'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: rN0CanLQYlMmc2e4
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.rN0CanLQYlMmc2e4'
+  name: Leadership
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: leadership
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: RqCgWJ0Bb8HRhum5
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.RqCgWJ0Bb8HRhum5'
+  name: Exo-Rig
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: exo-rig
+    description: <p>Powered armor and work frames.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 9fQyG4Xv1yT0By7g
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.9fQyG4Xv1yT0By7g'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: SJhvOBqeikU91ezN
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.SJhvOBqeikU91ezN'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ThnAw3sgV8pEhnsG
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.ThnAw3sgV8pEhnsG'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ywFR1iDUZ4zeQJR9
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.ywFR1iDUZ4zeQJR9'
+  name: Dodge
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: dodge
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: E9izbwvvaj5OgV0U
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.E9izbwvvaj5OgV0U'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: pr6H5oolxqNeryuP
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.pr6H5oolxqNeryuP'
+  name: Exo-Rig hardsuit
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: exo-rig-hardsuit
+    description: <p>Military. +20 STR. Needs the Exo-Rig skill and a power cell. Enc 10 if unpowered.</p><p>Armor carried
+      rather than worn counts double its Enc.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 60000
+    restricted: true
+    carried: worn
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    class: heavy
+    coverage:
+    - all
+    values:
+      kinetic: 10
+      ballistic: 10
+      energy: 8
+    encUnpowered: 10
+    skillPenalties: []
+    requiresSkill: exo-rig
+    barding: false
+  effects:
+  - _id: a0UBhEFM8RxzWI5N
+    name: Exo-Rig strength
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.attributes.str
+        type: add
+        value: '20'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+    _key: '!actors.items.effects!VmzqhNdeLCUfn2PV.pr6H5oolxqNeryuP.a0UBhEFM8RxzWI5N'
+  flags: {}
+- _id: F4kCxbHfuffd3X7s
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.F4kCxbHfuffd3X7s'
+  name: Plasma rifle
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: plasma-rifle
+    description: <p>Military.</p><p>Sets fires.</p>
+    era: lattice
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 8000
+    restricted: true
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 3d10
+    damageType: energy
+    ap: 6
+    range:
+      short: 40
+      long: 200
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - setsFires
+  effects: []
+  flags: {}
+- _id: SlgrlVyLm4SjUS0Q
+  _key: '!actors.items!VmzqhNdeLCUfn2PV.SlgrlVyLm4SjUS0Q'
+  name: Monofilament blade
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: monofilament-blade
+    description: <p>A fumble cuts you.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1500
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 2d8
+    damageType: kinetic
+    ap: 6
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Warden-Captain
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 7500
+ownership:
+  default: 0
+flags: {}

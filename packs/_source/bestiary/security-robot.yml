@@ -1,0 +1,265 @@
+_id: Xi8EFeQG0oYHOm7u
+_key: '!actors!Xi8EFeQG0oYHOm7u'
+name: Security robot
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 50
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 50
+      advances: 0
+    per:
+      initial: 45
+      advances: 0
+    int:
+      initial: 20
+      advances: 0
+    wil:
+      initial: null
+      advances: 0
+    pre:
+      initial: null
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 30
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: humanoid
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Armor: Plating (Kinetic 6, Ballistic 6, Energy 5)</p><p>Attacks: Stun
+    baton, 1d6 + 3 Energy (TOU test or stunned 1d3 rounds); Needler, 2d6 Kinetic, AP 2, sedative rounds</p><p>Security: −20</p><p><strong>Special
+    abilities</strong></p><p>Restraint protocol: it tries to grapple and restrain before it uses force, with +10 to grapple.</p><p>Network
+    link: anything it sees is sent to the local Peacekeepers at once.</p>'
+  kind: guard robot
+  threat: seasoned
+  behavior: <p>orders a suspect to stop, then restrains them, then stuns them. It doesn't negotiate, and it doesn't get tired.</p>
+  movement:
+    mode: fixed
+    walk: 7
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 6
+    ballistic: 6
+    energy: 5
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: RTlxhEtZolggWEml
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.RTlxhEtZolggWEml'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: ABjQJw5TqP2uqPvg
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.ABjQJw5TqP2uqPvg'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: NCV7Z1vcqIc8mdeO
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.NCV7Z1vcqIc8mdeO'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: MQ0p8Y12FhJGO4ek
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.MQ0p8Y12FhJGO4ek'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 8OpzuiuKnuUJRv1o
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.8OpzuiuKnuUJRv1o'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Em0LDhBAg16Jj1eG
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.Em0LDhBAg16Jj1eG'
+  name: Stun baton
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: stun-baton
+    description: <p>TOU test or Stunned for 1d3 rounds.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 300
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: energy
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: zffDIgbzMbgINu9x
+  _key: '!actors.items!Xi8EFeQG0oYHOm7u.zffDIgbzMbgINu9x'
+  name: Needler
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: needler
+    description: '<p>Can carry a sedative: TOU test or unconscious.</p>'
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1200
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 2d6
+    damageType: kinetic
+    ap: 2
+    range:
+      short: 20
+      long: 60
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: ehtebp5WaIjVzjXL
+  _key: '!actors.effects!Xi8EFeQG0oYHOm7u.ehtebp5WaIjVzjXL'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.athletics
+      type: add
+      value: '-5'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Security robot
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: A4UxlnhZ3C6tBXa7
+sort: 5300
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,173 @@
+_id: QfyQOXF61lZilRc7
+_key: '!actors!QfyQOXF61lZilRc7'
+name: Harvester rig
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 150
+      advances: 0
+    agi:
+      initial: 15
+      advances: 0
+    tou:
+      initial: 120
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 10
+      advances: 0
+    wil:
+      initial: null
+      advances: 0
+    pre:
+      initial: null
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 75
+  strain:
+    value: 0
+  fatigue: 0
+  size: enormous
+  bodyPlan: machine
+  notes: '<p>Size: Enormous (3 × 3 squares, reach 3)</p><p>A Tithe Crew strips an Earth of whatever Meridian Prime needs:
+    ore, timber, water, crops, art. A typical crew is an Overseer, 2d6 Tithe Hands, one or more harvester rigs, and a Warden
+    squad for security. Crews work at night, in remote places, or behind a cover story arranged by a Proctor.</p><p>Armor:
+    Armored hull (Kinetic 12, Ballistic 12, Energy 10)</p><p>Attacks: Grinder, 2d10 + 13 Kinetic, AP 4 (only against targets
+    in front of it). Trample</p>'
+  kind: Meridian mining machine
+  threat: veteran
+  behavior: <p>it ignores people unless they're in its path or attacking it, and stops when the Overseer's command slate tells
+    it to. Shutting it down by hand means reaching its control panel (a Systems location) and passing an Interface or Electronics
+    test at −20.</p>
+  movement:
+    mode: fixed
+    walk: 6
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 12
+    ballistic: 12
+    energy: 10
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: 94OhBtm3GDibcQKh
+  _key: '!actors.items!QfyQOXF61lZilRc7.94OhBtm3GDibcQKh'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: WYiIH3evYluXknzZ
+  _key: '!actors.items!QfyQOXF61lZilRc7.WYiIH3evYluXknzZ'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: l4yC1DlmUBi8pYD2
+  _key: '!actors.items!QfyQOXF61lZilRc7.l4yC1DlmUBi8pYD2'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: jEmJIx1eldaAlGaG
+  _key: '!actors.items!QfyQOXF61lZilRc7.jEmJIx1eldaAlGaG'
+  name: Grinder
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: grinder
+    description: <p>Grinder, 2d10 + 13 Kinetic, AP 4 (only against targets in front of it). Trample</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 2d10
+    damageType: kinetic
+    ap: 4
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Harvester rig
+  width: 3
+  height: 3
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 3400
+ownership:
+  default: 0
+flags: {}

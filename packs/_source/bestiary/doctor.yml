@@ -1,0 +1,337 @@
+_id: FlInJqQuvAiewjGt
+_key: '!actors!FlInJqQuvAiewjGt'
+name: Doctor
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 45
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: trauma bag, medical kit, smartphone, hospital access</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: physician or ER doctor
+  threat: seasoned
+  xpBudget: 100
+  wants: 'to treat the patient in front of them. A Drifter''s blood work shows things that shouldn''t be possible: antibodies
+    to diseases no one has heard of, and a shard that doesn''t show up on any scan.'
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: XvIfF5EP6DmiEqsK
+  _key: '!actors.items!FlInJqQuvAiewjGt.XvIfF5EP6DmiEqsK'
+  name: Combat Medic
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: combat-medic
+    description: <p><strong>Prerequisite:</strong> First Aid +20.</p><p>First Aid takes one action in combat and heals 2 extra.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: first-aid
+      min: 20
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: ypBGLpaAKvvrhioL
+  _key: '!actors.items!FlInJqQuvAiewjGt.ypBGLpaAKvvrhioL'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: hWpWy2m4IKmAhiQF
+    _key: '!actors.items.effects!FlInJqQuvAiewjGt.ypBGLpaAKvvrhioL.hWpWy2m4IKmAhiQF'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: g5Lw69SGlLUY3ik8
+  _key: '!actors.items!FlInJqQuvAiewjGt.g5Lw69SGlLUY3ik8'
+  name: Medicine (Signal)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: medicine-signal
+    description: <p>Modern diagnosis, pharmacology, surgery.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: q7XOBtwhXzzjfP1X
+  _key: '!actors.items!FlInJqQuvAiewjGt.q7XOBtwhXzzjfP1X'
+  name: First Aid
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: first-aid
+    description: ''
+    category: general
+    era: universal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: McJbWogvBtbY0jyk
+  _key: '!actors.items!FlInJqQuvAiewjGt.McJbWogvBtbY0jyk'
+  name: Science
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: science
+    description: <p>Chemistry, physics, biology, geology.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: Biology
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 6rc2SX3xWmhd5SEE
+  _key: '!actors.items!FlInJqQuvAiewjGt.6rc2SX3xWmhd5SEE'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: yuPMZujQIplhMYyQ
+  _key: '!actors.items!FlInJqQuvAiewjGt.yuPMZujQIplhMYyQ'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: OxNGNDYY6tsM6sau
+  _key: '!actors.items!FlInJqQuvAiewjGt.OxNGNDYY6tsM6sau'
+  name: Research (Signal)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: research-signal
+    description: <p>Libraries, archives, search engines.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ghzjQgyuoWI4RuUk
+  _key: '!actors.items!FlInJqQuvAiewjGt.ghzjQgyuoWI4RuUk'
+  name: Trauma bag
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: trauma-bag
+    description: <p>+10 Medicine (Signal).</p>
+    era: signal
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: 400
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: lavjk8BR4EiOe2Au
+  _key: '!actors.items!FlInJqQuvAiewjGt.lavjk8BR4EiOe2Au'
+  name: Medical kit
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: medical-kit
+    description: <p>+10 First Aid. 10 uses.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 50
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: 10
+      max: 10
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: h7UpeZPF8iAOLI2h
+  _key: '!actors.items!FlInJqQuvAiewjGt.h7UpeZPF8iAOLI2h'
+  name: Smartphone
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: smartphone
+    description: <p>+10 Research (Signal) where a network exists. A camera, a light and a clock anywhere.</p>
+    era: signal
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: 800
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: battery
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Doctor
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 2100
+ownership:
+  default: 0
+flags: {}

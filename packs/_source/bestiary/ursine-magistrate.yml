@@ -1,0 +1,291 @@
+_id: EldXOPTU0Iu7CKPh
+_key: '!actors!EldXOPTU0Iu7CKPh'
+name: Ursine magistrate
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 85
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 70
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 40
+      advances: 0
+    wil:
+      initial: 45
+      advances: 0
+    pre:
+      initial: 45
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 43
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: humanoid
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>On some Earths, another species became the people. To build a sapient
+    animal citizen, take an animal from Chapter 4 and: On these Earths the humans are the strange animals: rare, distrusted,
+    or not even believed to be able to talk.</p><p>Armor: Thick hide (Kinetic 3, Ballistic 1, Energy 1)</p><p>Attacks: Claws,
+    1d6 + 6 Kinetic</p>'
+  kind: a judge on an Earth where bears built the cities
+  threat: seasoned
+  behavior: <p>order in the court. Two hairless apes claiming to be citizens of another world are either a hoax or a matter
+    for the highest court in the land.</p>
+  movement:
+    mode: fixed
+    walk: 21
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 3
+    ballistic: 1
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: 7TcMtSsOBh8jRA4n
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.7TcMtSsOBh8jRA4n'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: smell
+  effects: []
+  flags: {}
+- _id: GiGFwxHxdUMR9vku
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.GiGFwxHxdUMR9vku'
+  name: Sapient
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: sapient
+    description: <p>Thinks and reasons like a person. No limit on INT. Can learn skills, use gear, wear armor and take Facets</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: PguX1Zy3dvvG9yO2
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.PguX1Zy3dvvG9yO2'
+  name: Born Leader
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: born-leader
+    description: <p><strong>Prerequisite:</strong> PRE 40.</p><p>Once per fight, give an ally your Action so they can act
+      immediately.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: sCcdMagy0lGQW5Zv
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.sCcdMagy0lGQW5Zv'
+  name: Silver Tongue
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: silver-tongue
+    description: <p><strong>Prerequisite:</strong> PRE 35.</p><p>Once per Earth, reroll a failed Persuade or Deceive test.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: AyuJbKJfjMS324wB
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.AyuJbKJfjMS324wB'
+  name: Bureaucracy
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: bureaucracy
+    description: <p>Law, paperwork, institutions.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: HLLfKgbPmcIBM6fs
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.HLLfKgbPmcIBM6fs'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: oUtREiVHJGW5eqnk
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.oUtREiVHJGW5eqnk'
+  name: Lore
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: lore
+    description: <p>Scripture, law, history, heraldry.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: true
+    specialty: Law
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: YryRmxek0S5lfbax
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.YryRmxek0S5lfbax'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: BysyhBhJmh32YovB
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.BysyhBhJmh32YovB'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: vNjBvu08DGmkykhv
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.vNjBvu08DGmkykhv'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: I0g5YLbPc3NuueKj
+  _key: '!actors.items!EldXOPTU0Iu7CKPh.I0g5YLbPc3NuueKj'
+  name: Claws
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: claws
+    description: <p>Claws, 1d6 + 6 Kinetic</p>
+    era: signal
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Ursine magistrate
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 7000
+ownership:
+  default: 0
+flags: {}

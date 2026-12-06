@@ -1,0 +1,337 @@
+_id: uOd7m35uB7f4Dmfw
+_key: '!actors!uOd7m35uB7f4Dmfw'
+name: Surgeon
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 45
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: med-scanner, three nanomed injectors, access to a surgical suite</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: hospital or clinic surgeon
+  threat: seasoned
+  xpBudget: 100
+  wants: to heal, and to be paid for it. Only Lattice medicine can regrow a lost limb (a Maiming wound), which can make a
+    surgeon the most important person on an Earth.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: shhhoCdBUhZMqOls
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.shhhoCdBUhZMqOls'
+  name: Combat Medic
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: combat-medic
+    description: <p><strong>Prerequisite:</strong> First Aid +20.</p><p>First Aid takes one action in combat and heals 2 extra.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: first-aid
+      min: 20
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: dC2dO0CxjL2qv8Xv
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.dC2dO0CxjL2qv8Xv'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: ruFAOhoLm9rNMKP9
+    _key: '!actors.items.effects!uOd7m35uB7f4Dmfw.dC2dO0CxjL2qv8Xv.ruFAOhoLm9rNMKP9'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: in4IaeLDp4HrYpiz
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.in4IaeLDp4HrYpiz'
+  name: Medicine (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: medicine-lattice
+    description: <p>Nanomedicine, regrowth, cybernetic surgery.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: pYoqgPaH5O3hFA6a
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.pYoqgPaH5O3hFA6a'
+  name: First Aid
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: first-aid
+    description: ''
+    category: general
+    era: universal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: dKcLVc2ZlQfDs5nb
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.dKcLVc2ZlQfDs5nb'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 7x59fSysYm1PnBAf
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.7x59fSysYm1PnBAf'
+  name: Cyberware Ops
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: cyberware-ops
+    description: <p>Using and maintaining your own implants.</p>
+    category: general
+    era: lattice
+    attribute: tou
+    starred: true
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 1czJ1W3IMvXrdRu5
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.1czJ1W3IMvXrdRu5'
+  name: Science
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: science
+    description: <p>Chemistry, physics, biology, geology.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: Biology
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Ytqg4tcDbyOcme61
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.Ytqg4tcDbyOcme61'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: XQeoLZzDikdFVwMS
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.XQeoLZzDikdFVwMS'
+  name: Cyber-eyes
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: cyber-eyes
+    description: '<p>Halve darkness penalties, +10 to sight-based Awareness. With a network: an AR overlay gives +10 Research
+      (Lattice).</p><p>Installing it takes surgery in a proper facility and a day: a Medicine test of the implant''s Era.
+      Mark it Installed on the sheet once it takes. Each Integration point adds 1 permanent Strain and −5 to Tradition and
+      Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 10000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: Cd7NoLEsxKEN1FvJ
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.Cd7NoLEsxKEN1FvJ'
+  name: Med-scanner
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: med-scanner
+    description: <p>+20 to diagnose with Medicine (Lattice), or +10 with any Medicine skill.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 3000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: tpVoqB8XJnwlxUnt
+  _key: '!actors.items!uOd7m35uB7f4Dmfw.tpVoqB8XJnwlxUnt'
+  name: Nanomed injector
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: nanomed-injector
+    description: '<p>One use: heal 1d10 Health instantly and stop bleeding.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 500
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: 1
+      max: 1
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Surgeon
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 6100
+ownership:
+  default: 0
+flags: {}

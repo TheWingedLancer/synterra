@@ -1227,7 +1227,8 @@
       "overloaded": "Overloaded",
       "itemDifficulty": "Item difficulty",
       "situational": "Situational",
-      "localLaws": "Local Laws"
+      "localLaws": "Local Laws",
+      "handling": "Handling"
     },
     "Encumbrance": {
       "unencumbered": "Unencumbered",
@@ -1281,7 +1282,8 @@
         "notes": "Notes",
         "description": "Description",
         "details": "Details",
-        "effects": "Effects"
+        "effects": "Effects",
+        "stats": "Stat block"
       },
       "SkillGroup": {
         "universal": "Universal",
@@ -1380,7 +1382,39 @@
       "Disabled": "Disabled",
       "NoEffects": "No effects.",
       "AddEffect": "Add effect",
-      "Ammo": "Ammo"
+      "Ammo": "Ammo",
+      "NpcSheet": "Synterra NPC and Creature Sheet",
+      "Kind": "What it is",
+      "Role": "Role",
+      "Threat": "Threat",
+      "SizeLabel": "Size",
+      "XpBudget": "XP",
+      "MovementMode": "Moves as",
+      "BodyPlan": "Body plan",
+      "NaturalArmor": "Natural armor",
+      "ArmorAll": "All locations",
+      "Attacks": "Attacks",
+      "Traits": "Traits",
+      "Behavior": "Behavior",
+      "Wants": "Wants",
+      "Frayed": "Frayed (carries a shard)",
+      "VehicleSheet": "Synterra Vehicle Sheet",
+      "Structure": "Structure",
+      "Performance": "Performance",
+      "Speed": "Speed",
+      "Handling": "Handling",
+      "VehicleSkill": "Driven with",
+      "Crew": "Crew",
+      "Passengers": "Passengers",
+      "Remote": "Remote-controlled",
+      "NeedsNetwork": "Needs a network",
+      "Burning": "Burning",
+      "Hits": "Critical hits",
+      "Aboard": "Aboard",
+      "Drive": "Drive",
+      "NoDriver": "This vehicle has no driver. Drag an actor onto the sheet first.",
+      "AboardHint": "Drag a character or NPC onto this sheet to put them aboard. The first one drives.",
+      "MissingActor": "(missing actor)"
     },
     "Test": {
       "DialogTitle": "{label} test",
@@ -1440,6 +1474,20 @@
       "Empty": "{weapon} is empty. Reload it first.",
       "Full": "{weapon} is already fully loaded.",
       "NoMagazine": "{weapon} doesn't load from a magazine."
+    },
+    "VehicleState": {
+      "intact": "Intact",
+      "damaged": "Damaged",
+      "disabled": "Disabled",
+      "destroyed": "Destroyed"
+    },
+    "VehicleSkill": {
+      "drive": "Drive",
+      "riding": "Riding",
+      "pilot-signal": "Pilot (Signal)",
+      "pilot-lattice": "Pilot (Lattice)",
+      "sailing-iron": "Sailing (Iron)",
+      "zero-g": "Zero-G"
     }
   }
 }

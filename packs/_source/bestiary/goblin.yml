@@ -1,0 +1,327 @@
+_id: I25cK4gij5FC4a8o
+_key: '!actors!I25cK4gij5FC4a8o'
+name: Goblin
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 20
+      advances: 0
+    agi:
+      initial: 45
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 25
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 30
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: small
+  bodyPlan: humanoid
+  notes: '<p>Size: Small (1 square, 2 can share)</p><p>These live on Earths where mana is Rich or Wild. Many of them are Mana-bound,
+    so a Null Earth is the one place a Drifter is safe from them.</p><p>Armor: Scavenged leather (Kinetic 2, Ballistic 1,
+    Energy 1)</p><p>Attacks: Spear, 1d10 Kinetic, AP 1; sling, 1d6 Kinetic</p>'
+  kind: small, cunning raider
+  threat: minor
+  behavior: <p>goblins ambush in gangs and flee when a fight turns, but they love a deal even more than a raid. A Drifter
+    with something shiny can buy a guide, a secret or a way out.</p>
+  movement:
+    mode: fixed
+    walk: 8
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 2
+    ballistic: 1
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: QPUWPATievXTfVkW
+  _key: '!actors.items!I25cK4gij5FC4a8o.QPUWPATievXTfVkW'
+  name: Dark Sight
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: dark-sight
+    description: <p>No darkness penalties</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: Y3xHgvk8Le97ughi
+  _key: '!actors.items!I25cK4gij5FC4a8o.Y3xHgvk8Le97ughi'
+  name: Sapient
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: sapient
+    description: <p>Thinks and reasons like a person. No limit on INT. Can learn skills, use gear, wear armor and take Facets</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: VrGaP6tq4bFgRwv2
+  _key: '!actors.items!I25cK4gij5FC4a8o.VrGaP6tq4bFgRwv2'
+  name: Fleet
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: fleet
+    description: <p><strong>Prerequisite:</strong> AGI 35.</p><p>+2 yards Move, and +10 to Athletics for running.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: agi
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: F4qufNYTcYH2l0g9
+    _key: '!actors.items.effects!I25cK4gij5FC4a8o.VrGaP6tq4bFgRwv2.F4qufNYTcYH2l0g9'
+    name: Fleet
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.move
+        type: add
+        value: '2'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: HC3e9uQT8pcJJVvg
+  _key: '!actors.items!I25cK4gij5FC4a8o.HC3e9uQT8pcJJVvg'
+  name: Streetwise Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: streetwise-instinct
+    description: <p><strong>Prerequisite:</strong> none.</p><p>On a new Earth, find a black market, fence or informant in
+      1d6 hours instead of days.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training
+      or practice.</em></p>
+    prerequisites: []
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: e6MHUM07pcflsD9i
+  _key: '!actors.items!I25cK4gij5FC4a8o.e6MHUM07pcflsD9i'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: C2AmwGd9NQkt8L7k
+  _key: '!actors.items!I25cK4gij5FC4a8o.C2AmwGd9NQkt8L7k'
+  name: Haggling
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: haggling
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 4Vg6zdLVNm1W8U88
+  _key: '!actors.items!I25cK4gij5FC4a8o.4Vg6zdLVNm1W8U88'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: JGOPeKAQPUdbfPxe
+  _key: '!actors.items!I25cK4gij5FC4a8o.JGOPeKAQPUdbfPxe'
+  name: Thrown Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: thrown-weapons
+    description: <p>Javelins, axes, slings.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: GTe7a9nzIdOsTq6k
+  _key: '!actors.items!I25cK4gij5FC4a8o.GTe7a9nzIdOsTq6k'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: YWGmFdWHSdYA91ex
+  _key: '!actors.items!I25cK4gij5FC4a8o.YWGmFdWHSdYA91ex'
+  name: Spear
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: spear
+    description: <p>Reach 2 yd. +10 against charges.</p>
+    era: iron
+    enc: 3
+    quantity: 1
+    price:
+      marks: 5
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 2
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: chG7ej9ZSJBctNFG
+  _key: '!actors.items!I25cK4gij5FC4a8o.chG7ej9ZSJBctNFG'
+  name: Sling
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: sling
+    description: <p>−20 when used prone.</p>
+    era: iron
+    enc: 0
+    quantity: 1
+    price:
+      marks: 0.25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: thrown-weapons
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    range:
+      short: 20
+      long: 60
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Goblin
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 3200
+ownership:
+  default: 0
+flags: {}

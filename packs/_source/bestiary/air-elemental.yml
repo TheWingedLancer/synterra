@@ -1,0 +1,294 @@
+_id: fJ6x7CqTErHIWf3r
+_key: '!actors!fJ6x7CqTErHIWf3r'
+name: Air elemental
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 65
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 50
+      advances: 0
+    int:
+      initial: 15
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 50
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: humanoid
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Elementals are living Earth, Air, Fire and Water, and they follow the
+    four Chains of the Elemental Tradition. Any caster can call one with Summon Elemental (Unbound, Calling Chain, Tier 4),
+    whatever their Tradition, and on Earths where mana is Wild they sometimes form on their own around volcanoes, storms and
+    deep water. Every elemental has the Elemental trait: its attacks apply its element''s effect, it''s immune to that effect,
+    and its opposing element deals double damage. Use Earthen Grasp or Earthquake against an Air elemental, Torrent against
+    a Fire elemental, and so on. These stat blocks are lesser elementals. A greater elemental is Large, with +30 STR and TOU,
+    +10 to every skill, and Veteran threat.</p><p>Attacks: Buffet, 1d8 + 1 Kinetic; the target tests TOU or is Breathless
+    for 1d3 rounds. Lightning, 2d10 Energy, AP 3, range 20 yards; the target tests TOU or is Stunned for 1 round</p><p><strong>Special
+    abilities</strong></p><p>Body of wind: Kinetic and Ballistic attacks deal half damage to it.</p>'
+  kind: living storm
+  threat: seasoned
+  behavior: <p>fast and hard to pin down. It knocks enemies breathless, then strikes the ones who are Drenched.</p>
+  movement:
+    mode: fixed
+    walk: 0
+    fly: 30
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 0
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: vZ3esr9fCrBQogrf
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.vZ3esr9fCrBQogrf'
+  name: Elemental
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: elemental
+    description: <p>Made of Earth, Air, Fire or Water. Its attacks apply its element's effect (Player's Handbook, Chapter
+      9), and it's immune to that effect. Its opposing element (Earth and Air, Fire and Water) deals double damage to it.
+      Immune to poison, disease, Bleeding, Fatigue and Composure tests</p>
+    value: null
+    detail: Air
+  effects: []
+  flags: {}
+- _id: WBXGt4Om2uyfhM7p
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.WBXGt4Om2uyfhM7p'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: dzHlNazyOD1ecNJu
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.dzHlNazyOD1ecNJu'
+  name: Mana-bound
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mana-bound
+    description: '<p>It exists only where there''s mana. On a Null Earth it fades away in 1d10 rounds. Faint mana: −20 to
+      all its tests. Rich: +10. Wild: +20, and Regeneration (2)</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: G1uhR4b1hOFwyQn4
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.G1uhR4b1hOFwyQn4'
+  name: Summoned
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: summoned
+    description: <p>Called by a spell. It returns where it came from when the spell ends, when it reaches 0 Health, or when
+      someone Banishes it</p>
+    value: null
+    detail: when called
+  effects: []
+  flags: {}
+- _id: rFCYJOvqqh8uWa41
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.rFCYJOvqqh8uWa41'
+  name: Dodge
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: dodge
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Gd7Sfog5dCHUHDLv
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.Gd7Sfog5dCHUHDLv'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: qAiIvh25zFLTBhKM
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.qAiIvh25zFLTBhKM'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gxteGHsxURvTkkie
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.gxteGHsxURvTkkie'
+  name: Buffet
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: buffet
+    description: <p>Buffet, 1d8 + 1 Kinetic</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: iFpA1VumVSkGcYve
+  _key: '!actors.items!fJ6x7CqTErHIWf3r.iFpA1VumVSkGcYve'
+  name: Lightning
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: lightning
+    description: <p>Lightning, 2d10 Energy, AP 3, range 20 yards</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 2d10
+    damageType: energy
+    ap: 3
+    range:
+      short: 20
+      long: 40
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: gOlQpHIM4STtBax3
+  _key: '!actors.effects!fJ6x7CqTErHIWf3r.gOlQpHIM4STtBax3'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.dodge
+      type: add
+      value: '-5'
+    - key: system.bonuses.skills.natural-weapons
+      type: add
+      value: '-10'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Air elemental
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: K7MyaaEvgTiTIjhV
+sort: 100
+ownership:
+  default: 0
+flags: {}

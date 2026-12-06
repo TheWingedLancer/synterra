@@ -1,0 +1,280 @@
+_id: 1j2YMX86jHKzYaZj
+_key: '!actors!1j2YMX86jHKzYaZj'
+name: Null Hound
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 50
+      advances: 0
+    tou:
+      initial: 44
+      advances: 0
+    per:
+      initial: 55
+      advances: 0
+    int:
+      initial: 15
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 10
+      advances: 0
+    res:
+      initial: 30
+      advances: 0
+  health:
+    value: 26
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Null Hounds are bred on Meridian Prime to hunt shards. A Null Hound is
+    long, hairless and eyeless, and it hunts by smell. Every Hound has a handler, usually a Warden or a Frayed agent.</p><p>Armor:
+    Hide (Kinetic 4, Ballistic 2, Energy 2)</p><p>Attacks: Bite, 1d10 + 2 Kinetic, AP 2 (Latch, or Bring Down a shard bearer,
+    with 2+ net DoS)</p><p><strong>Special abilities</strong></p><p>Shard Scent: it can track a shard up to 3 miles away,
+    and gets +20 to sense a Seam opening.</p><p>Bring Down: when its bite hits a shard bearer with 2+ net DoS, it drags them
+    to the ground and pins them: the target is Prone and Restrained. The Hound holds the pin with its Action each turn and
+    makes no other attacks. The target can try to break free with their Action, with an opposed Athletics, Unarmed or Martial
+    Arts test against the Hound''s Natural Weapons (Size modifiers apply). If they fail, the Hound bites down for 1d10 + 2
+    damage. One Hound can pin a Small or Medium target; a Large target takes two</p>'
+  kind: bred hunting beast
+  threat: seasoned
+  behavior: '<p>goes straight for whoever carries a shard, ignoring everyone else unless they get in the way. It''s trained
+    not to kill: it brings the bearer down, pins them, and waits for its handler to come, kill the target, and cut out the
+    shard. It holds on until it''s Down or its handler whistles it off.</p>'
+  movement:
+    mode: fixed
+    walk: 27
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 2
+    energy: 2
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: D7smSkqb3qAefW2i
+  _key: '!actors.items!1j2YMX86jHKzYaZj.D7smSkqb3qAefW2i'
+  name: Eyeless
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: eyeless
+    description: <p>Senses the world without eyes. Immune to Blinded, darkness and illusions that rely on sight</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: zafnF3pMPect8eq9
+  _key: '!actors.items!1j2YMX86jHKzYaZj.zafnF3pMPect8eq9'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: smell
+  effects: []
+  flags: {}
+- _id: ymOoozNiC5qKZYDN
+  _key: '!actors.items!1j2YMX86jHKzYaZj.ymOoozNiC5qKZYDN'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: LGlhqfguDU4nfbLU
+  _key: '!actors.items!1j2YMX86jHKzYaZj.LGlhqfguDU4nfbLU'
+  name: Pack Hunter
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: pack-hunter
+    description: <p>+10 to attack a target that an ally is already engaging in melee</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: sd2HwWOJw1YZujws
+  _key: '!actors.items!1j2YMX86jHKzYaZj.sd2HwWOJw1YZujws'
+  name: Trained
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: trained
+    description: <p>Obeys a handler's commands (Animal Handling), and can wear barding</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: RkoMVtZroMxWqDnR
+  _key: '!actors.items!1j2YMX86jHKzYaZj.RkoMVtZroMxWqDnR'
+  name: Tracking
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: tracking
+    description: <p>Following trails in the wild.</p>
+    category: general
+    era: iron
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 2h7iVGOVzTkWnSC4
+  _key: '!actors.items!1j2YMX86jHKzYaZj.2h7iVGOVzTkWnSC4'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: sxGJDOADsYOFQjtW
+  _key: '!actors.items!1j2YMX86jHKzYaZj.sxGJDOADsYOFQjtW'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Xz4d4pNXClUEdbp8
+  _key: '!actors.items!1j2YMX86jHKzYaZj.Xz4d4pNXClUEdbp8'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: EoeEiQLwfH5nnAAN
+  _key: '!actors.items!1j2YMX86jHKzYaZj.EoeEiQLwfH5nnAAN'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: BIeJ3vBQqAeEYjek
+  _key: '!actors.items!1j2YMX86jHKzYaZj.BIeJ3vBQqAeEYjek'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 1d10 + 2 Kinetic, AP 2 (Latch, or Bring Down a shard bearer, with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: kinetic
+    ap: 2
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Null Hound
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 4100
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,235 @@
+_id: lQ1HoWgBAuKUVT3V
+_key: '!actors!lQ1HoWgBAuKUVT3V'
+name: Elephant
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 120
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 100
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 20
+      advances: 0
+    wil:
+      initial: 50
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 62
+  strain:
+    value: 0
+  fatigue: 0
+  size: enormous
+  bodyPlan: humanoid
+  notes: '<p>Size: Enormous (3 × 3 squares, reach 3)</p><p>Armor: Thick hide (Kinetic 3, Ballistic 1, Energy 1). War elephants
+    wear mail or plate barding</p><p>Attacks: Tusks, 1d10 + 10 Kinetic, AP 1 (+1d6 on a charge). Trample</p><p>Carry Limit
+    88.</p>'
+  kind: giant herbivore
+  threat: veteran
+  behavior: <p>peaceful, until its herd is threatened. An angry elephant charges, and doesn't stop.</p>
+  movement:
+    mode: fixed
+    walk: 21
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 3
+    ballistic: 1
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: KJxfvX7LxCXg2WGb
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.KJxfvX7LxCXg2WGb'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: smell and hearing
+  effects: []
+  flags: {}
+- _id: 5zYGmIpqiYvKc0wn
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.5zYGmIpqiYvKc0wn'
+  name: Trained
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: trained
+    description: <p>Obeys a handler's commands (Animal Handling), and can wear barding</p>
+    value: null
+    detail: war and work elephants
+  effects: []
+  flags: {}
+- _id: 3ktHJqyfpXz4ZuUe
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.3ktHJqyfpXz4ZuUe'
+  name: Endurance
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: endurance
+    description: ''
+    category: general
+    era: universal
+    attribute: tou
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: rFHRhZ2wEHPiMeRB
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.rFHRhZ2wEHPiMeRB'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: rfMoQSK2fCfYiYsn
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.rfMoQSK2fCfYiYsn'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: M9zcd97ZfnGNV54R
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.M9zcd97ZfnGNV54R'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 9aekBemxWhEhnC4F
+  _key: '!actors.items!lQ1HoWgBAuKUVT3V.9aekBemxWhEhnC4F'
+  name: Tusks
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: tusks
+    description: <p>Tusks, 1d10 + 10 Kinetic, AP 1 (+1d6 on a charge). Trample</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: eYxn5qxaXSHTykDZ
+  _key: '!actors.effects!lQ1HoWgBAuKUVT3V.eYxn5qxaXSHTykDZ'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.athletics
+      type: add
+      value: '-75'
+    - key: system.bonuses.skills.endurance
+      type: add
+      value: '-35'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Elephant
+  width: 3
+  height: 3
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 2600
+ownership:
+  default: 0
+flags: {}

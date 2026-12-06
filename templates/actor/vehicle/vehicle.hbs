@@ -1,0 +1,69 @@
+<section class="vehicle-body">
+  <header class="sheet-header">
+    <img class="portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editImage" data-edit="img" />
+    <div class="identity">
+      <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'SYNTERRA.Sheet.Name'}}" {{disabled (not editable)}} />
+      <div class="origin">
+        <select name="system.era" {{disabled (not editable)}}>{{selectOptions eraOptions selected=source.era}}</select>
+        <select name="system.size" {{disabled (not editable)}}>{{selectOptions sizeOptions selected=source.size}}</select>
+        <span class="tag state-{{system.state}}">{{stateLabel}}</span>
+      </div>
+    </div>
+    <div class="trackers">
+      <label class="tracker">
+        <span>{{localize 'SYNTERRA.Sheet.Structure'}}</span>
+        <span class="pair"><input type="number" name="system.structure.value" value="{{source.structure.value}}" {{disabled (not editable)}} /> / <input type="number" name="system.structure.max" value="{{source.structure.max}}" min="1" {{disabled (not editable)}} /></span>
+      </label>
+      <label class="tracker">
+        <span>{{localize 'SYNTERRA.Sheet.Armor'}}</span>
+        <input type="number" name="system.armor" value="{{source.armor}}" min="0" {{disabled (not editable)}} />
+      </label>
+    </div>
+  </header>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Performance'}}</h3>
+  <dl class="derived">
+    <dt>{{localize 'SYNTERRA.Sheet.Speed'}}</dt>
+    <dd><input type="number" name="system.speed.base" value="{{source.speed.base}}" min="1" max="9" {{disabled (not editable)}} /> → {{system.speed.value}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Handling'}}</dt>
+    <dd><input type="number" name="system.handling.base" value="{{source.handling.base}}" step="5" {{disabled (not editable)}} /> → {{system.handling.value}}</dd>
+    <dt>{{localize 'SYNTERRA.Sheet.VehicleSkill'}}</dt>
+    <dd><select name="system.skill" {{disabled (not editable)}}>{{selectOptions skillOptions selected=source.skill}}</select></dd>
+    <dt>{{localize 'SYNTERRA.Fields.FIELDS.power.label'}}</dt>
+    <dd><select name="system.power" {{disabled (not editable)}}>{{selectOptions powerOptions selected=source.power}}</select></dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Crew'}}</dt>
+    <dd><input type="number" name="system.crew" value="{{source.crew}}" min="0" {{disabled (not editable)}} /></dd>
+    <dt>{{localize 'SYNTERRA.Sheet.Passengers'}}</dt>
+    <dd><input type="number" name="system.passengers" value="{{source.passengers}}" min="0" {{disabled (not editable)}} /></dd>
+  </dl>
+  <div class="movement-extra">
+    <label><input type="checkbox" name="system.remote" {{checked source.remote}} {{disabled (not editable)}} /> {{localize 'SYNTERRA.Sheet.Remote'}}</label>
+    <label><input type="checkbox" name="system.needsNetwork" {{checked source.needsNetwork}} {{disabled (not editable)}} /> {{localize 'SYNTERRA.Sheet.NeedsNetwork'}}</label>
+    <label><input type="checkbox" name="system.burning" {{checked source.burning}} {{disabled (not editable)}} /> {{localize 'SYNTERRA.Sheet.Burning'}}</label>
+  </div>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Hits'}}</h3>
+  <div class="movement-extra">
+    <label>{{localize 'SYNTERRA.Location.propulsion'}} <input type="number" name="system.hits.propulsion" value="{{source.hits.propulsion}}" min="0" {{disabled (not editable)}} /></label>
+    <label>{{localize 'SYNTERRA.Location.controls'}} <input type="number" name="system.hits.controls" value="{{source.hits.controls}}" min="0" {{disabled (not editable)}} /></label>
+  </div>
+
+  <h3>
+    {{localize 'SYNTERRA.Sheet.Aboard'}}
+    {{#if hasDriver}}<a class="button drive" data-action="drive"><i class="fa-solid fa-dice-d20"></i> {{localize 'SYNTERRA.Sheet.Drive'}}</a>{{/if}}
+  </h3>
+  <ul class="item-list">
+    {{#each occupants}}
+      <li>
+        <a data-action="openOccupant" data-index="{{index}}">{{name}}</a>
+        <select name="system.occupants.{{index}}.role" {{disabled (not @root.editable)}}>{{selectOptions @root.roleOptions selected=role}}</select>
+        {{#if @root.editable}}<a data-action="removeOccupant" data-index="{{index}}" data-tooltip="{{localize 'SYNTERRA.Sheet.Delete'}}"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </li>
+    {{else}}
+      <li class="empty">{{localize 'SYNTERRA.Sheet.AboardHint'}}</li>
+    {{/each}}
+  </ul>
+
+  <h3>{{localize 'SYNTERRA.Sheet.Notes'}}</h3>
+  {{formInput fields.notes name="system.notes" value=source.notes enriched=enrichedNotes toggled=true disabled=(not editable)}}
+</section>

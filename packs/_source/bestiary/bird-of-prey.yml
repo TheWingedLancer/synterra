@@ -1,0 +1,190 @@
+_id: KH3hFvle5Ql4nnx5
+_key: '!actors!KH3hFvle5Ql4nnx5'
+name: Bird of prey
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 10
+      advances: 0
+    agi:
+      initial: 55
+      advances: 0
+    tou:
+      initial: 20
+      advances: 0
+    per:
+      initial: 65
+      advances: 0
+    int:
+      initial: 10
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 11
+  strain:
+    value: 0
+  fatigue: 0
+  size: small
+  bodyPlan: winged
+  notes: '<p>Size: Small (1 square, reach 1)</p><p>Attacks: Talons, 1d6 Kinetic (aimed at the eyes: a called shot to the head
+    leaves the target Blinded for 1 round)</p>'
+  kind: hawk or eagle
+  threat: minor
+  behavior: <p>a trained bird scouts and hunts for its handler. A wild one defends its nest, and leaves.</p>
+  movement:
+    mode: fixed
+    walk: 4
+    fly: 36
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 0
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: 6zXzVQJnNnPLptIH
+  _key: '!actors.items!KH3hFvle5Ql4nnx5.6zXzVQJnNnPLptIH'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: Kbj4B1N3FblB4HwJ
+  _key: '!actors.items!KH3hFvle5Ql4nnx5.Kbj4B1N3FblB4HwJ'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: sight
+  effects: []
+  flags: {}
+- _id: X3d2HKeo7ce9bBFQ
+  _key: '!actors.items!KH3hFvle5Ql4nnx5.X3d2HKeo7ce9bBFQ'
+  name: Trained
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: trained
+    description: <p>Obeys a handler's commands (Animal Handling), and can wear barding</p>
+    value: null
+    detail: falconry
+  effects: []
+  flags: {}
+- _id: kqaPus6mUqM8mwcp
+  _key: '!actors.items!KH3hFvle5Ql4nnx5.kqaPus6mUqM8mwcp'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 8zRau5EHZRPdMaPz
+  _key: '!actors.items!KH3hFvle5Ql4nnx5.8zRau5EHZRPdMaPz'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: FRaw0aKHxHY9aioG
+  _key: '!actors.items!KH3hFvle5Ql4nnx5.FRaw0aKHxHY9aioG'
+  name: Talons
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: talons
+    description: '<p>Talons, 1d6 Kinetic (aimed at the eyes: a called shot to the head leaves the target Blinded for 1 round)</p>'
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Bird of prey
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 800
+ownership:
+  default: 0
+flags: {}

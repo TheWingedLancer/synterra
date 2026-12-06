@@ -1,0 +1,344 @@
+_id: xctCnW8ndSUWXlLt
+_key: '!actors!xctCnW8ndSUWXlLt'
+name: Street augment
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 21
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: hidden blade (1d10 + 4 Kinetic, AP 2), monofilament blade for the boss''s favorites</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: cybered ganger or enforcer
+  threat: minor
+  xpBudget: 0
+  wants: to make a name, and to pay off the clinic that did the arm.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: rCGdg1qAbC0yCx0I
+  _key: '!actors.items!xctCnW8ndSUWXlLt.rCGdg1qAbC0yCx0I'
+  name: Iron Jaw
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: iron-jaw
+    description: <p><strong>Prerequisite:</strong> TOU 35.</p><p>Once per fight, ignore the Bloodied penalty and the Stunned
+      result of a Minor Critical Wound.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: Yb2XEVu5p54udyho
+  _key: '!actors.items!xctCnW8ndSUWXlLt.Yb2XEVu5p54udyho'
+  name: Twin Strike
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: twin-strike
+    description: <p><strong>Prerequisite:</strong> AGI 35; Melee +20, Unarmed +20 or Martial Arts +20.</p><p>Make a second
+      melee attack in your turn at −20 to both attacks.</p><p><em>Two Facets at character creation; after that, 15 XP each
+      plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: agi
+      min: 35
+      group: ''
+    - type: skill
+      key: melee
+      min: 20
+      group: melee
+    - type: skill
+      key: unarmed
+      min: 20
+      group: melee
+    - type: skill
+      key: martial-arts
+      min: 20
+      group: melee
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: MARce7ZLIRBbO2R8
+  _key: '!actors.items!xctCnW8ndSUWXlLt.MARce7ZLIRBbO2R8'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: h7TijNcUSye3tbCS
+  _key: '!actors.items!xctCnW8ndSUWXlLt.h7TijNcUSye3tbCS'
+  name: Unarmed
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: unarmed
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: UUbdi4xkT5iyU2po
+  _key: '!actors.items!xctCnW8ndSUWXlLt.UUbdi4xkT5iyU2po'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: QISFDuxcua5GVaPa
+  _key: '!actors.items!xctCnW8ndSUWXlLt.QISFDuxcua5GVaPa'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: QgPLF8nSqOzpccPq
+  _key: '!actors.items!xctCnW8ndSUWXlLt.QgPLF8nSqOzpccPq'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Z4RhNtD1hCg43g0a
+  _key: '!actors.items!xctCnW8ndSUWXlLt.Z4RhNtD1hCg43g0a'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: bq0ov9qmHMkiHWJh
+  _key: '!actors.items!xctCnW8ndSUWXlLt.bq0ov9qmHMkiHWJh'
+  name: Cyber-arm
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: cyber-arm
+    description: '<p>+20 STR for actions with that arm, and armor 4 on that arm.</p><p>Installing it takes surgery in a proper
+      facility and a day: a Medicine test of the implant''s Era. Mark it Installed on the sheet once it takes. Each Integration
+      point adds 1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 20000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 2
+    implantPower: cell
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: s4UkVtWDTEJa3Jda
+  _key: '!actors.items!xctCnW8ndSUWXlLt.s4UkVtWDTEJa3Jda'
+  name: Hidden blade
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: hidden-blade
+    description: '<p>Needs a cyber-arm. 1d10 Kinetic, AP 2, concealed.</p><p>Installing it takes surgery in a proper facility
+      and a day: a Medicine test of the implant''s Era. Mark it Installed on the sheet once it takes. Each Integration point
+      adds 1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 6000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: MQHMVZvGYrctz5kU
+  _key: '!actors.items!xctCnW8ndSUWXlLt.MQHMVZvGYrctz5kU'
+  name: Hidden blade
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: hidden-blade
+    description: <p>Built into the cyber-arm. Concealed.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d10
+    damageType: kinetic
+    ap: 2
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Street augment
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 5900
+ownership:
+  default: 0
+flags: {}

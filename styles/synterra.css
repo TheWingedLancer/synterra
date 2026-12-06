@@ -321,3 +321,110 @@
   margin: 0 0.25rem;
   font-weight: bold;
 }
+
+/* ---------- NPC and creature sheet ---------- */
+.synterra.sheet.npc .npc-header .origin label {
+  gap: 0.25rem;
+}
+
+.synterra.sheet.npc .npc-header .origin input[type='number'] {
+  width: 5em;
+}
+
+.synterra.sheet.npc .trackers {
+  grid-template-columns: repeat(3, auto);
+}
+
+.synterra.sheet table.attributes.compact th,
+.synterra.sheet table.attributes.compact td {
+  text-align: center;
+  padding: 2px;
+}
+
+.synterra.sheet table.attributes.compact input {
+  width: 3.5em;
+  text-align: center;
+}
+
+.synterra.sheet .statblock dl.derived {
+  margin-top: 0.5rem;
+}
+
+.synterra.sheet .statblock dl.derived dd input {
+  width: 4em;
+}
+
+.synterra.sheet .movement-extra,
+.synterra.sheet .natural-armor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  align-items: center;
+  margin: 0.4rem 0;
+}
+
+.synterra.sheet .movement-extra input,
+.synterra.sheet .natural-armor input {
+  width: 3.5em;
+}
+
+.synterra.sheet .armor-line {
+  margin: 0.25rem 0;
+}
+
+.synterra.sheet ul.skill-chips {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 1rem;
+}
+
+.synterra.sheet ul.skill-chips li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.synterra.sheet ul.skill-chips li > a.rollable {
+  flex: 1;
+}
+
+.synterra.sheet ul.skill-chips li input {
+  width: 3.2em;
+}
+
+.synterra.sheet .item-list.inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.synterra.sheet .item-list.inline li > a:last-child {
+  margin-left: 0;
+}
+
+.synterra.sheet.npc textarea {
+  width: 100%;
+}
+
+/* ---------- Vehicle sheet ---------- */
+.synterra.sheet.vehicle .trackers {
+  grid-template-columns: repeat(2, auto);
+}
+
+.synterra.sheet.vehicle .tracker .pair input {
+  width: 3.5em;
+}
+
+.synterra.sheet.vehicle .drive {
+  margin-left: auto;
+  font-size: 0.85rem;
+}
+
+.synterra.sheet.vehicle .state-damaged,
+.synterra.sheet.vehicle .state-disabled,
+.synterra.sheet.vehicle .state-destroyed {
+  color: var(--synterra-warning);
+}

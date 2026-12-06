@@ -1,0 +1,253 @@
+_id: ce6gEEfUP6FpvaEg
+_key: '!actors!ce6gEEfUP6FpvaEg'
+name: Citizen
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Skills: one job skill at 50.</p><p>Gear: smartphone, keys, a wallet with $1d10 × 10</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: an ordinary person
+  threat: minor
+  xpBudget: 0
+  wants: a normal day. In a crisis, citizens call the police, film it on their phones, and post it online.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: AdWLQPhqrZq41N5C
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.AdWLQPhqrZq41N5C'
+  name: Fleet
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: fleet
+    description: <p><strong>Prerequisite:</strong> AGI 35.</p><p>+2 yards Move, and +10 to Athletics for running.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: agi
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: BYklTiioDtEJdW0m
+    _key: '!actors.items.effects!ce6gEEfUP6FpvaEg.AdWLQPhqrZq41N5C.BYklTiioDtEJdW0m'
+    name: Fleet
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.move
+        type: add
+        value: '2'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: 8a9gO7wC3SE3MZvu
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.8a9gO7wC3SE3MZvu'
+  name: Streetwise Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: streetwise-instinct
+    description: <p><strong>Prerequisite:</strong> none.</p><p>On a new Earth, find a black market, fence or informant in
+      1d6 hours instead of days.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training
+      or practice.</em></p>
+    prerequisites: []
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: h0hpyINeSFnRzv8o
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.h0hpyINeSFnRzv8o'
+  name: Drive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drive
+    description: <p>Car, truck, motorcycle.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: L4JIJ4pLhWwOdjHP
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.L4JIJ4pLhWwOdjHP'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Kk2hI2cQMaofQT8j
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.Kk2hI2cQMaofQT8j'
+  name: Computers
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: computers
+    description: <p>Using, programming and breaking into networks.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: cmMecZa2J74ZMgLN
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.cmMecZa2J74ZMgLN'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gdZSvO7ZoROd2pW7
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.gdZSvO7ZoROd2pW7'
+  name: First Aid
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: first-aid
+    description: ''
+    category: general
+    era: universal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: dDfc5vyTRElDmbp2
+  _key: '!actors.items!ce6gEEfUP6FpvaEg.dDfc5vyTRElDmbp2'
+  name: Smartphone
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: smartphone
+    description: <p>+10 Research (Signal) where a network exists. A camera, a light and a clock anywhere.</p>
+    era: signal
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: 800
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: battery
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Citizen
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 1100
+ownership:
+  default: 0
+flags: {}

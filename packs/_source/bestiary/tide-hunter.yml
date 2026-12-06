@@ -1,0 +1,269 @@
+_id: 8e2JVfoapcLRTruL
+_key: '!actors!8e2JVfoapcLRTruL'
+name: Tide hunter
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 65
+      advances: 0
+    agi:
+      initial: 45
+      advances: 0
+    tou:
+      initial: 55
+      advances: 0
+    per:
+      initial: 45
+      advances: 0
+    int:
+      initial: 10
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 33
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: quadruped
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>On some Earths, the world itself is the enemy. These creatures fit
+    the Twist "the planet is actively hostile," and Earths where the oceans are gone or the tides are deadly.</p><p>Skills:
+    Stealth 55 (in water).</p><p>Armor: Scales (Kinetic 4, Ballistic 2, Energy 1)</p><p>Attacks: Bite, 1d8 + 4 Kinetic, AP
+    1 (Latch with 2+ net DoS); Claws, 1d6 + 4 Kinetic. Both in one turn at −20 each</p><p><strong>Special abilities</strong></p><p>Hunting
+    the surge: +20 to attack anyone standing in water.</p>'
+  kind: amphibious pack predator
+  threat: seasoned
+  behavior: <p>packs come in with the high tide, hunt through flooded streets, and go out with the water.</p>
+  movement:
+    mode: fixed
+    walk: 15
+    fly: null
+    swim: 30
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 2
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: EcjYZ4qgBT1jjjZb
+  _key: '!actors.items!8e2JVfoapcLRTruL.EcjYZ4qgBT1jjjZb'
+  name: Amphibious
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: amphibious
+    description: <p>Breathes air and water</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: ahnN4NGva0vVpAlF
+  _key: '!actors.items!8e2JVfoapcLRTruL.ahnN4NGva0vVpAlF'
+  name: Dark Sight
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: dark-sight
+    description: <p>No darkness penalties</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: cUu8M8CESOo5SRZo
+  _key: '!actors.items!8e2JVfoapcLRTruL.cUu8M8CESOo5SRZo'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: PygICB2deUg9AfJ8
+  _key: '!actors.items!8e2JVfoapcLRTruL.PygICB2deUg9AfJ8'
+  name: Pack Hunter
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: pack-hunter
+    description: <p>+10 to attack a target that an ally is already engaging in melee</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: flO04kwNoshIjyGz
+  _key: '!actors.items!8e2JVfoapcLRTruL.flO04kwNoshIjyGz'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: jTqQAPg2fAAwaiKH
+  _key: '!actors.items!8e2JVfoapcLRTruL.jTqQAPg2fAAwaiKH'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 518Owg3iVXwkaaMn
+  _key: '!actors.items!8e2JVfoapcLRTruL.518Owg3iVXwkaaMn'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: B2p6M7tDAKcO4jIE
+  _key: '!actors.items!8e2JVfoapcLRTruL.B2p6M7tDAKcO4jIE'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 1d8 + 4 Kinetic, AP 1 (Latch with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: zmMkFZfPpgxE5Ld6
+  _key: '!actors.items!8e2JVfoapcLRTruL.zmMkFZfPpgxE5Ld6'
+  name: Claws
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: claws
+    description: <p>Claws, 1d6 + 4 Kinetic. Both in one turn at −20 each</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Tide hunter
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 6400
+ownership:
+  default: 0
+flags: {}

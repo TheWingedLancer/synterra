@@ -1,0 +1,444 @@
+_id: Zcsfx6Ca9TJxyvXS
+_key: '!actors!Zcsfx6Ca9TJxyvXS'
+name: Soldier
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 24
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: assault rifle (2d8 + 2 Ballistic, AP 2, burst), pistol, two frag grenades, radio, military rucksack</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: infantry or mercenary
+  threat: seasoned
+  xpBudget: 100
+  wants: to complete the mission with the squad intact. Soldiers move in fire teams of four, and use suppressing fire and
+    cover.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: qluQQEf0gkhOFcko
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.qluQQEf0gkhOFcko'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 1
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: ARMER3WIKBF5g2t6
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.ARMER3WIKBF5g2t6'
+  name: Rapid Fire
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: rapid-fire
+    description: <p><strong>Prerequisite:</strong> Firearms +20 or Energy Weapons +20.</p><p>A second ranged attack in your
+      turn at −20 to both attacks (semi-automatic weapons only).</p><p><em>Two Facets at character creation; after that, 15
+      XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: firearms
+      min: 20
+      group: gun
+    - type: skill
+      key: energy-weapons
+      min: 20
+      group: gun
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: GhZDUBLIipLov8MP
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.GhZDUBLIipLov8MP'
+  name: Firearms
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: firearms
+    description: <p>Pistol, rifle, shotgun, automatic.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gxDe884hAKcJiG8Q
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.gxDe884hAKcJiG8Q'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: IthzX2eBW4ZcnYdV
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.IthzX2eBW4ZcnYdV'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: VeHbTqd2fksRCISU
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.VeHbTqd2fksRCISU'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: qQd1yRiFMSsMlJPu
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.qQd1yRiFMSsMlJPu'
+  name: Endurance
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: endurance
+    description: ''
+    category: general
+    era: universal
+    attribute: tou
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: txYrKKIGHqz3mkKx
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.txYrKKIGHqz3mkKx'
+  name: Thrown Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: thrown-weapons
+    description: <p>Javelins, axes, slings.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: kWMz5dK98V0Pvhzx
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.kWMz5dK98V0Pvhzx'
+  name: First Aid
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: first-aid
+    description: ''
+    category: general
+    era: universal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 0mmunawHO7nK1cEL
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.0mmunawHO7nK1cEL'
+  name: Kevlar vest
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: kevlar-vest
+    description: <p>Concealable.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 800
+      credits: null
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - torso
+    values:
+      kinetic: 2
+      ballistic: 6
+      energy: 1
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: kKe4AYwra3vbXBda
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.kKe4AYwra3vbXBda'
+  name: Assault rifle
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: assault-rifle
+    description: '<p>Restricted.</p><p>Burst: +1d6 damage, uses 3 rounds.</p>'
+    era: signal
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: 1200
+      credits: null
+    restricted: true
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: firearms
+    damage: 2d8+2
+    damageType: ballistic
+    ap: 2
+    range:
+      short: 50
+      long: 300
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: magazine
+      itemId: null
+      capacity: 30
+      loaded: 30
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - burst
+  effects: []
+  flags: {}
+- _id: 6ld3JiD8EZwzGhVC
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.6ld3JiD8EZwzGhVC'
+  name: Pistol
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: pistol
+    description: <p>15 shots.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 500
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: firearms
+    damage: 2d6
+    damageType: ballistic
+    ap: 1
+    range:
+      short: 15
+      long: 50
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: magazine
+      itemId: null
+      capacity: 15
+      loaded: 15
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: rpPy20FxN7zhfvRf
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.rpPy20FxN7zhfvRf'
+  name: Frag grenade
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: frag-grenade
+    description: <p>Military only.</p><p>5-yard radius (area attack, Chapter 8). Characters with a military Term can throw
+      it prone with no penalty.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 50
+      credits: null
+    restricted: true
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: thrown-weapons
+    damage: 4d6
+    damageType: ballistic
+    ap: 1
+    range:
+      short: 10
+      long: 30
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - area
+  effects: []
+  flags: {}
+- _id: MRcSEe4gv2OXSc2y
+  _key: '!actors.items!Zcsfx6Ca9TJxyvXS.MRcSEe4gv2OXSc2y'
+  name: Military rucksack
+  type: container
+  img: icons/svg/chest.svg
+  system:
+    key: military-rucksack
+    description: '<p>Anything inside counts as Enc 0: only the container''s own Enc counts. Items of Enc 3 or more don''t
+      fit in any container.</p>'
+    era: signal
+    enc: 3
+    quantity: 1
+    price:
+      marks: null
+      dollars: 250
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    capacity: 15
+    accepts: any
+    mountedOnly: false
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Soldier
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 5700
+ownership:
+  default: 0
+flags: {}

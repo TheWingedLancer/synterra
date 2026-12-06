@@ -1,0 +1,258 @@
+_id: EvTWk5nlmmojth0z
+_key: '!actors!EvTWk5nlmmojth0z'
+name: Salesperson
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: smartphone, business cards, a company car</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: retail, sales, or marketing
+  threat: minor
+  xpBudget: 0
+  wants: to close the sale. A good salesperson reads people quickly, and notices when someone doesn't know how anything works.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: Fy6TUpmWU9TCS7dk
+  _key: '!actors.items!EvTWk5nlmmojth0z.Fy6TUpmWU9TCS7dk'
+  name: Chameleon
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: chameleon
+    description: <p><strong>Prerequisite:</strong> Insight +10.</p><p>Locals take −20 to notice you aren't from their Earth.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: insight
+      min: 10
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: 1GTcwFIq462qwohx
+  _key: '!actors.items!EvTWk5nlmmojth0z.1GTcwFIq462qwohx'
+  name: Silver Tongue
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: silver-tongue
+    description: <p><strong>Prerequisite:</strong> PRE 35.</p><p>Once per Earth, reroll a failed Persuade or Deceive test.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: RdKx06tnUExTBR8Q
+  _key: '!actors.items!EvTWk5nlmmojth0z.RdKx06tnUExTBR8Q'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: aK2BmNU4xc7WRfZN
+  _key: '!actors.items!EvTWk5nlmmojth0z.aK2BmNU4xc7WRfZN'
+  name: Deceive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: deceive
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: hPKGb2U8krcdamzF
+  _key: '!actors.items!EvTWk5nlmmojth0z.hPKGb2U8krcdamzF'
+  name: Haggling
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: haggling
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: nYNchGRJNNNdURsI
+  _key: '!actors.items!EvTWk5nlmmojth0z.nYNchGRJNNNdURsI'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: o5gt2ZJ2kTFgTKa7
+  _key: '!actors.items!EvTWk5nlmmojth0z.o5gt2ZJ2kTFgTKa7'
+  name: Computers
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: computers
+    description: <p>Using, programming and breaking into networks.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 3ac0maslGfQaRwEx
+  _key: '!actors.items!EvTWk5nlmmojth0z.3ac0maslGfQaRwEx'
+  name: Drive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drive
+    description: <p>Car, truck, motorcycle.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: u37EzD5QglUvkfjW
+  _key: '!actors.items!EvTWk5nlmmojth0z.u37EzD5QglUvkfjW'
+  name: Smartphone
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: smartphone
+    description: <p>+10 Research (Signal) where a network exists. A camera, a light and a clock anywhere.</p>
+    era: signal
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: 800
+      credits: null
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: battery
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Salesperson
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 4900
+ownership:
+  default: 0
+flags: {}

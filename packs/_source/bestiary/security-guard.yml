@@ -1,0 +1,268 @@
+_id: 5S4KBn5HuZU2AHf6
+_key: '!actors!5S4KBn5HuZU2AHf6'
+name: Security guard
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: taser (1d5 Energy, TOU test or stunned 1d3 rounds), flashlight, radio, keycard. Armed guards carry a pistol</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: private security
+  threat: minor
+  xpBudget: 0
+  wants: to call it in, not to be a hero.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: L6rylotLLz44megE
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.L6rylotLLz44megE'
+  name: Danger Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: danger-instinct
+    description: <p><strong>Prerequisite:</strong> PER 40.</p><p>+10 Initiative. You always get an Awareness test when ambushed.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: per
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: TfQBuu4Jjl8OWGIY
+    _key: '!actors.items.effects!5S4KBn5HuZU2AHf6.L6rylotLLz44megE.TfQBuu4Jjl8OWGIY'
+    name: Danger Instinct
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.initiative
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: qaRHTbWCMEXezZFO
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.qaRHTbWCMEXezZFO'
+  name: Night Eyes
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: night-eyes
+    description: <p><strong>Prerequisite:</strong> PER 35.</p><p>Halve darkness penalties.</p><p><em>Two Facets at character
+      creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: per
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: I4FSfgI9lAholhoC
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.I4FSfgI9lAholhoC'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: QIwjPmWy5jRHpVjH
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.QIwjPmWy5jRHpVjH'
+  name: Firearms
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: firearms
+    description: <p>Pistol, rifle, shotgun, automatic.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 6RBuF4nLjHYsEuLK
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.6RBuF4nLjHYsEuLK'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gCzv1zJePiN7dOwF
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.gCzv1zJePiN7dOwF'
+  name: Computers
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: computers
+    description: <p>Using, programming and breaking into networks.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: e4qH7lbmZG5NfaHO
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.e4qH7lbmZG5NfaHO'
+  name: Unarmed
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: unarmed
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: fj6jmMmJ8RaeuWrj
+  _key: '!actors.items!5S4KBn5HuZU2AHf6.fj6jmMmJ8RaeuWrj'
+  name: Taser
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: taser
+    description: <p>TOU test or Stunned for 1d3 rounds.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 400
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: firearms
+    damage: 1d5
+    damageType: energy
+    ap: 0
+    range:
+      short: 5
+      long: 10
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Security guard
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 5200
+ownership:
+  default: 0
+flags: {}

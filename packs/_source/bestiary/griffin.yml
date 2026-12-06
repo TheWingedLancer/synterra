@@ -1,0 +1,300 @@
+_id: xyVZFwBufF0FVQIq
+_key: '!actors!xyVZFwBufF0FVQIq'
+name: Griffin
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 75
+      advances: 0
+    agi:
+      initial: 50
+      advances: 0
+    tou:
+      initial: 60
+      advances: 0
+    per:
+      initial: 60
+      advances: 0
+    int:
+      initial: 15
+      advances: 0
+    wil:
+      initial: 45
+      advances: 0
+    pre:
+      initial: 35
+      advances: 0
+    res:
+      initial: 40
+      advances: 0
+  health:
+    value: 37
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: winged
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>These live on Earths where mana is Rich or Wild. Many of them are
+    Mana-bound, so a Null Earth is the one place a Drifter is safe from them.</p><p>Armor: Feathers and hide (Kinetic 1, Ballistic
+    0, Energy 0)</p><p>Attacks: Beak, 1d8 + 5 Kinetic, AP 1; Talons, 1d6 + 5 Kinetic (Latch with 2+ net DoS). Both in one
+    turn at −20 each</p><p>Carry Limit 54.</p><p><strong>Special abilities</strong></p><p>Carry off: when its talons Latch
+    onto a Medium or smaller target, it can fly away with them.</p>'
+  kind: winged predator and rare mount
+  threat: seasoned
+  behavior: <p>a wild griffin takes horses, cattle and anyone who looks like either. A griffin raised from the egg is the
+    most prized mount on its Earth, and it accepts one rider for life.</p>
+  movement:
+    mode: fixed
+    walk: 27
+    fly: 54
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 1
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: mfIgfWH65pGYQaYM
+  _key: '!actors.items!xyVZFwBufF0FVQIq.mfIgfWH65pGYQaYM'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: lbhnyYM7ykz1DysR
+  _key: '!actors.items!xyVZFwBufF0FVQIq.lbhnyYM7ykz1DysR'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: sight
+  effects: []
+  flags: {}
+- _id: MWzo8DgSoD4Tilt2
+  _key: '!actors.items!xyVZFwBufF0FVQIq.MWzo8DgSoD4Tilt2'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: NiuNPJkZfjwWhtUt
+  _key: '!actors.items!xyVZFwBufF0FVQIq.NiuNPJkZfjwWhtUt'
+  name: Mana-bound
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mana-bound
+    description: '<p>It exists only where there''s mana. On a Null Earth it fades away in 1d10 rounds. Faint mana: −20 to
+      all its tests. Rich: +10. Wild: +20, and Regeneration (2)</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: YxR1b6are32Nlzf0
+  _key: '!actors.items!xyVZFwBufF0FVQIq.YxR1b6are32Nlzf0'
+  name: Trained
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: trained
+    description: <p>Obeys a handler's commands (Animal Handling), and can wear barding</p>
+    value: null
+    detail: rarely
+  effects: []
+  flags: {}
+- _id: kb3nmS5tQjdv14RR
+  _key: '!actors.items!xyVZFwBufF0FVQIq.kb3nmS5tQjdv14RR'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 0HsXCDskjMYZHcdK
+  _key: '!actors.items!xyVZFwBufF0FVQIq.0HsXCDskjMYZHcdK'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: C9Yda0UshWXccZvi
+  _key: '!actors.items!xyVZFwBufF0FVQIq.C9Yda0UshWXccZvi'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: NZlYC3o40kOCpfGl
+  _key: '!actors.items!xyVZFwBufF0FVQIq.NZlYC3o40kOCpfGl'
+  name: Beak
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: beak
+    description: <p>Beak, 1d8 + 5 Kinetic, AP 1</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: zgVRC7KvH4pXbo0J
+  _key: '!actors.items!xyVZFwBufF0FVQIq.zgVRC7KvH4pXbo0J'
+  name: Talons
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: talons
+    description: <p>Talons, 1d6 + 5 Kinetic (Latch with 2+ net DoS). Both in one turn at −20 each</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: 7wVjhZ3iOGgpQbvd
+  _key: '!actors.effects!xyVZFwBufF0FVQIq.7wVjhZ3iOGgpQbvd'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.athletics
+      type: add
+      value: '-20'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Griffin
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 3300
+ownership:
+  default: 0
+flags: {}

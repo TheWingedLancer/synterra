@@ -1,0 +1,453 @@
+_id: NRyYWhCcXkVK3e8e
+_key: '!actors!NRyYWhCcXkVK3e8e'
+name: Director
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 45
+      advances: 0
+    int:
+      initial: 55
+      advances: 0
+    wil:
+      initial: 55
+      advances: 0
+    pre:
+      initial: 55
+      advances: 0
+    res:
+      initial: 40
+      advances: 0
+  health:
+    value: 19
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>The Directorate is seven people who rule Meridian Prime and never leave it, until the final arc. A Director fights
+    with words, Wardens, and the full weight of the Authority. Director Clint Gilfoyle uses this stat block, with his own
+    secrets (Game Master''s Guide, Chapter 1).</p><p>Gear: concealed laser pistol, recall beacon, a Warden honor guard (one
+    squad and a Warden-Captain) wherever they go</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: ruler of Meridian
+  threat: legendary
+  xpBudget: 1000
+  wants: Meridian Prime's survival, and their own place in it. Each Director has a private agenda, and none of them fully
+    trusts the others.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: TrpoWRkGR6ZiF0XU
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.TrpoWRkGR6ZiF0XU'
+  name: Born Leader
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: born-leader
+    description: <p><strong>Prerequisite:</strong> PRE 40.</p><p>Once per fight, give an ally your Action so they can act
+      immediately.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: qfwdf4njecYOOK3x
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.qfwdf4njecYOOK3x'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: NAR0ysfEFxgtu1Iw
+    _key: '!actors.items.effects!NRyYWhCcXkVK3e8e.qfwdf4njecYOOK3x.NAR0ysfEFxgtu1Iw'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: 7lf9ZY37eHY9qoFg
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.7lf9ZY37eHY9qoFg'
+  name: Deep Anchor
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: deep-anchor
+    description: <p><strong>Prerequisite:</strong> WIL 40.</p><p>+1 Anchor Point.</p><p><em>Two Facets at character creation;
+      after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: 8wedhg68vYj3iBXR
+    _key: '!actors.items.effects!NRyYWhCcXkVK3e8e.7lf9ZY37eHY9qoFg.8wedhg68vYj3iBXR'
+    name: Deep Anchor
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.anchorPoints
+        type: add
+        value: '1'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: YfKjCqyTc5MMSmZF
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.YfKjCqyTc5MMSmZF'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: 2oLTvZcBJNREkEmg
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.2oLTvZcBJNREkEmg'
+  name: Silver Tongue
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: silver-tongue
+    description: <p><strong>Prerequisite:</strong> PRE 35.</p><p>Once per Earth, reroll a failed Persuade or Deceive test.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: ncVDrhOFUOFE7FyN
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.ncVDrhOFUOFE7FyN'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 40
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: u8aXrCZ4iqj4nzVd
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.u8aXrCZ4iqj4nzVd'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 0Byjh9nX8ezloLTb
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.0Byjh9nX8ezloLTb'
+  name: Bureaucracy
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: bureaucracy
+    description: <p>Law, paperwork, institutions.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: sFEYxMTfOUdXeW8B
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.sFEYxMTfOUdXeW8B'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: HJZsklwZ0FQw2htG
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.HJZsklwZ0FQw2htG'
+  name: Deceive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: deceive
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 8K264pYbTM6VE5di
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.8K264pYbTM6VE5di'
+  name: Leadership
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: leadership
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 3WJMA0X2csIXdoIJ
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.3WJMA0X2csIXdoIJ'
+  name: Research (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: research-lattice
+    description: <p>Querying vast archives and predictive models.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: h2gLNCqMSfC0DePi
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.h2gLNCqMSfC0DePi'
+  name: Resonance Theory
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: resonance-theory
+    description: <p>The physics of the multiverse.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: B1rIV2w0SeaqlCEP
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.B1rIV2w0SeaqlCEP'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: c2ffxNs6IB7AkqHz
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.c2ffxNs6IB7AkqHz'
+  name: Nanoweave
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: nanoweave
+    description: <p>Looks like normal clothing.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 6000
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - all
+    values:
+      kinetic: 4
+      ballistic: 5
+      energy: 4
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: qh1aBRaujkslYRtS
+  _key: '!actors.items!NRyYWhCcXkVK3e8e.qh1aBRaujkslYRtS'
+  name: Laser pistol
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: laser-pistol
+    description: <p>Silent, no recoil.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 2500
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 3d6
+    damageType: energy
+    ap: 4
+    range:
+      short: 30
+      long: 100
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - silent
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Director
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 2000
+ownership:
+  default: 0
+flags: {}

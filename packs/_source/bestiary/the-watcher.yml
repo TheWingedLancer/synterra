@@ -1,0 +1,234 @@
+_id: mk9qPbE0WnLhwYv1
+_key: '!actors!mk9qPbE0WnLhwYv1'
+name: The Watcher
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: null
+      advances: 0
+    agi:
+      initial: 60
+      advances: 0
+    tou:
+      initial: 60
+      advances: 0
+    per:
+      initial: 80
+      advances: 0
+    int:
+      initial: 60
+      advances: 0
+    wil:
+      initial: 90
+      advances: 0
+    pre:
+      initial: 70
+      advances: 0
+    res:
+      initial: 100
+      advances: 0
+  health:
+    value: 30
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: humanoid
+  notes: '<p>Size: Large, though its shape is never quite the same twice</p><p>When a caster rolls a 10 on the Backlash table
+    (Player''s Handbook, Chapter 9), something on the other side notices them. Most of the time it''s only a feeling, a nightmare
+    or a stain of frost on a window. On Earths where mana is Rich or Wild, sometimes it comes through.</p><p>Attacks: Unmaking
+    gaze, 2d10 Psychic, range 30 yards (WIL ÷ 10 reduces it)</p><p><strong>Special abilities</strong></p><p>Marked: the caster
+    who drew it is marked. They take −20 on their next Backlash roll, and dream of it every night until it''s driven off.</p><p>Not
+    really here: at 0 Health it isn''t destroyed. It withdraws, and it may come back the next time the caster fumbles.</p><p>Bargains:
+    it would rather talk than fight. It offers knowledge, power, or a way home, always at a price.</p>'
+  kind: a thing from beyond
+  threat: elite
+  behavior: <p>it's curious about the caster, and about the shard they carry. It wants to come through properly, and it'll
+    use anyone willing to help.</p>
+  movement:
+    mode: fixed
+    walk: 0
+    fly: 12
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 0
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: H4a5qcV123nz5vSm
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.H4a5qcV123nz5vSm'
+  name: Fearsome
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: fearsome
+    description: <p>Seeing it for the first time needs a Composure test at the listed penalty. A failure costs the next Action</p>
+    value: -30
+    detail: ''
+  effects: []
+  flags: {}
+- _id: GLhe4T8TrhhyZHcZ
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.GLhe4T8TrhhyZHcZ'
+  name: Incorporeal
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: incorporeal
+    description: <p>No physical body. Kinetic and Ballistic attacks pass through it. Energy weapons deal half damage. Spells,
+      powers, Psychic damage and enchanted weapons affect it normally. It moves through walls and solid objects, and can't
+      be grappled</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: N00DxOfzliq2Zmbm
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.N00DxOfzliq2Zmbm'
+  name: Mana-bound
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mana-bound
+    description: '<p>It exists only where there''s mana. On a Null Earth it fades away in 1d10 rounds. Faint mana: −20 to
+      all its tests. Rich: +10. Wild: +20, and Regeneration (2)</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: sRnlr5PERUcTFQZ4
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.sRnlr5PERUcTFQZ4'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: TeKufzFDf9FedHU2
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.TeKufzFDf9FedHU2'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 0p0els5BfrAhS88A
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.0p0els5BfrAhS88A'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: IRdZpJWE21QLL8zh
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.IRdZpJWE21QLL8zh'
+  name: Deceive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: deceive
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: P57KCfbbRqi0YJVb
+  _key: '!actors.items!mk9qPbE0WnLhwYv1.P57KCfbbRqi0YJVb'
+  name: Unmaking gaze
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: unmaking-gaze
+    description: <p>Unmaking gaze, 2d10 Psychic, range 30 yards (WIL ÷ 10 reduces it)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 2d10
+    damageType: psychic
+    ap: 0
+    range:
+      short: 30
+      long: 60
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: The Watcher
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: K7MyaaEvgTiTIjhV
+sort: 6300
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,355 @@
+_id: sJ4bMbQQFUqsZPoy
+_key: '!actors!sJ4bMbQQFUqsZPoy'
+name: Tithe Hand
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 24
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>A Tithe Crew strips an Earth of whatever Meridian Prime needs: ore, timber, water, crops, art. A typical crew
+    is an Overseer, 2d6 Tithe Hands, one or more harvester rigs, and a Warden squad for security. Crews work at night, in
+    remote places, or behind a cover story arranged by a Proctor.</p><p>Gear: plasma cutter (melee, 2d8 Energy, AP 4, sets
+    fires), power cells</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: Meridian laborer
+  threat: minor
+  xpBudget: 0
+  wants: to finish the shift. Most Hands have never been told what happens to the Earths they work on, and some would be horrified
+    to find out.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: aUDO6a7QmgrC3VWr
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.aUDO6a7QmgrC3VWr'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 1
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: WPsvllOZ5MHQw7Mk
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.WPsvllOZ5MHQw7Mk'
+  name: Strong Back
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: strong-back
+    description: <p><strong>Prerequisite:</strong> STR 35.</p><p>Double your Carry Limit (Chapter 7).</p><p><em>Two Facets
+      at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: str
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: GhwZdc2qfMKZO7Bf
+    _key: '!actors.items.effects!sJ4bMbQQFUqsZPoy.WPsvllOZ5MHQw7Mk.GhwZdc2qfMKZO7Bf'
+    name: Strong Back
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.carryMultiplier
+        type: add
+        value: '1'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: HciTBG9stUL4iwkA
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.HciTBG9stUL4iwkA'
+  name: Exo-Rig
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: exo-rig
+    description: <p>Powered armor and work frames.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: oZ8sIlVN33eBHryJ
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.oZ8sIlVN33eBHryJ'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: B3vzgPdHsMftf6u4
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.B3vzgPdHsMftf6u4'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: DPaKeye3lYj5hzID
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.DPaKeye3lYj5hzID'
+  name: Nanotech
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: nanotech
+    description: <p>Programmable matter, fabricators.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: AeYAS3kIx1kgfd4Q
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.AeYAS3kIx1kgfd4Q'
+  name: Drone Command
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drone-command
+    description: <p>Drone swarms and remote units.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: qiNETDIOaDDRLy1C
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.qiNETDIOaDDRLy1C'
+  name: Exo-Rig work frame
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: exo-rig-work-frame
+    description: <p>+20 STR. Needs the Exo-Rig skill and a power cell. Built for labor, not combat. Enc 8 if unpowered.</p><p>Armor
+      carried rather than worn counts double its Enc.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 20000
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    class: heavy
+    coverage:
+    - all
+    values:
+      kinetic: 6
+      ballistic: 4
+      energy: 4
+    encUnpowered: 8
+    skillPenalties: []
+    requiresSkill: exo-rig
+    barding: false
+  effects:
+  - _id: TpebJz5jzPpfByMt
+    name: Exo-Rig strength
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.attributes.str
+        type: add
+        value: '20'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+    _key: '!actors.items.effects!sJ4bMbQQFUqsZPoy.qiNETDIOaDDRLy1C.TpebJz5jzPpfByMt'
+  flags: {}
+- _id: RvYal1c4qW4LKUT4
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.RvYal1c4qW4LKUT4'
+  name: Plasma cutter
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: plasma-cutter
+    description: <p>A tool. Sets fires, and cuts through doors and metal.</p>
+    era: lattice
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1800
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 2d8
+    damageType: energy
+    ap: 4
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - setsFires
+  effects: []
+  flags: {}
+- _id: 45xMxjRkHaASmP8V
+  _key: '!actors.items!sJ4bMbQQFUqsZPoy.45xMxjRkHaASmP8V'
+  name: Power cell
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: power-cell
+    description: <p>Runs Lattice gear for a week. Recharges only from a Signal or Lattice power grid, with an adapter.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 200
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Tithe Hand
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 6500
+ownership:
+  default: 0
+flags: {}

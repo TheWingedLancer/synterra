@@ -1,0 +1,245 @@
+_id: CFuS4Gb8VDBOmUVL
+_key: '!actors!CFuS4Gb8VDBOmUVL'
+name: Constrictor
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 60
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 50
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 5
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 15
+      advances: 0
+    res:
+      initial: 15
+      advances: 0
+  health:
+    value: 31
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: serpentine
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>Armor: Scales (Kinetic 4, Ballistic 2, Energy 1)</p><p>Attacks: Bite,
+    1d8 + 4 Kinetic, AP 1, then Coil; Constriction, 1d8 + 4 Kinetic at the start of each of its turns against a coiled target.
+    Breaking free is opposed by its STR 60, +20 for its Size</p>'
+  kind: giant python or anaconda
+  threat: seasoned
+  behavior: <p>drops from a tree or rises from the water, bites to anchor itself, and coils around its prey. It squeezes until
+    the prey stops moving, and lets go only if it's badly hurt (Bloodied).</p>
+  movement:
+    mode: fixed
+    walk: 9
+    fly: null
+    swim: 9
+    climb: 6
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 2
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: st2C2QmeUSEmroy3
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.st2C2QmeUSEmroy3'
+  name: Climber
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: climber
+    description: <p>Climbs at full Move, with no test</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: RsLTaXe2gOOmGnDu
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.RsLTaXe2gOOmGnDu'
+  name: Coil
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: coil
+    description: '<p>When its bite hits, it automatically coils around the target. The target is Restrained and Breathless
+      for as long as it''s held, and takes Constriction damage at the start of each of the creature''s turns. While it holds
+      one target, it can''t bite or coil another. The target breaks free with their Action: an opposed test of their Athletics,
+      Unarmed or Martial Arts against the creature''s STR, with Size modifiers on both sides</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: z9kLBlJh5p3lnMfF
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.z9kLBlJh5p3lnMfF'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 56ifAZNkonbGJzFX
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.56ifAZNkonbGJzFX'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: o6ZZL0dnATTdQcw6
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.o6ZZL0dnATTdQcw6'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: MZUYM9sanRBHsiOD
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.MZUYM9sanRBHsiOD'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 1d8 + 4 Kinetic, AP 1, then Coil</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: zZy7NAIuQtOTbpiu
+  _key: '!actors.items!CFuS4Gb8VDBOmUVL.zZy7NAIuQtOTbpiu'
+  name: Constriction
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: constriction
+    description: <p>Constriction, 1d8 + 4 Kinetic at the start of each of its turns against a coiled target. Breaking free
+      is opposed by its STR 60, +20 for its Size</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Constrictor
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 1300
+ownership:
+  default: 0
+flags: {}

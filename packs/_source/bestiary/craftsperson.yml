@@ -1,0 +1,296 @@
+_id: 3Ugpit6wMSHWYj1p
+_key: '!actors!3Ugpit6wMSHWYj1p'
+name: Craftsperson
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 35
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 35
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Skills: the other two at 45.</p><p>Gear: toolkit, a crowbar (as a club), a pickup truck</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: mechanic, electrician, or carpenter
+  threat: minor
+  xpBudget: 0
+  wants: steady work, paid in cash. A craftsperson can fix almost anything the Drifters break, and knows who sells what they
+    can't buy in a store.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: KA0MHkLnMHKTo963
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.KA0MHkLnMHKTo963'
+  name: Strong Back
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: strong-back
+    description: <p><strong>Prerequisite:</strong> STR 35.</p><p>Double your Carry Limit (Chapter 7).</p><p><em>Two Facets
+      at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: str
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: TZWlsJzE1XLS4iCP
+    _key: '!actors.items.effects!3Ugpit6wMSHWYj1p.KA0MHkLnMHKTo963.TZWlsJzE1XLS4iCP'
+    name: Strong Back
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.carryMultiplier
+        type: add
+        value: '1'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: rcJ3engu2yqlYpDN
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.rcJ3engu2yqlYpDN'
+  name: Tinkerer
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: tinkerer
+    description: <p><strong>Prerequisite:</strong> Mechanics +20, Craft (Iron) +20 or Electronics +20.</p><p>Repairs take
+      half the time, and Tech Gap penalties on repairs are 10 lower.</p><p><em>Two Facets at character creation; after that,
+      15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: mechanics
+      min: 20
+      group: tech
+    - type: skill
+      key: craft-iron
+      min: 20
+      group: tech
+    - type: skill
+      key: electronics
+      min: 20
+      group: tech
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: zEHCXZhN9qhxwXcX
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.zEHCXZhN9qhxwXcX'
+  name: Mechanics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: mechanics
+    description: <p>Engines, machinery, vehicles.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: zdRW5VgNLV7R1LJ5
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.zdRW5VgNLV7R1LJ5'
+  name: Electronics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: electronics
+    description: <p>Building, repairing and bypassing circuits.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: btMuAyYcnslkRN3K
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.btMuAyYcnslkRN3K'
+  name: Craft (Iron)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: craft-iron
+    description: <p>Smithing, carpentry, masonry, weaving.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Y1wIvSM758PVMfhR
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.Y1wIvSM758PVMfhR'
+  name: Drive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drive
+    description: <p>Car, truck, motorcycle.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Iwv6qWDO0BEX3NkK
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.Iwv6qWDO0BEX3NkK'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: e5CtKYfmVibEwou2
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.e5CtKYfmVibEwou2'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: QHAfjjZaqZ3XL21e
+  _key: '!actors.items!3Ugpit6wMSHWYj1p.QHAfjjZaqZ3XL21e'
+  name: Club or staff
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: club-or-staff
+    description: <p>Easy to improvise from a branch, a chair leg or a pipe.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 0.25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Craftsperson
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 1600
+ownership:
+  default: 0
+flags: {}

@@ -46,4 +46,6 @@ scene controls and run "Synterra: data models".
    - A player rolls a skill from the character sheet; the card shows on both clients, but the Anchor Point and
      damage buttons only on the player's (and the GM's).
    - Spending an Anchor Point updates the card and the actor's Anchor Points on both clients.
+   - An NPC dragged from the Bestiary shows the stat block's numbers, and its attacks and skills roll.
+   - A vehicle with a driver aboard rolls the driver's skill with Handling from the Drive button.
 4. `CHANGELOG.md` records the version and any schema change.

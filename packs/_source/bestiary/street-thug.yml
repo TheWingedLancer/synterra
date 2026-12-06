@@ -1,0 +1,312 @@
+_id: h2Te5s6xhUk9JGKO
+_key: '!actors!h2Te5s6xhUk9JGKO'
+name: Street thug
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 21
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: knife (as a dagger, 1d6 + 2 Kinetic, AP 1), and for one in three, a pistol (2d6 Ballistic, AP 1)</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: signal
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: gang member or hired muscle
+  threat: minor
+  xpBudget: 0
+  wants: respect on the street. Thugs fight in groups, and scatter at the first sirens.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: 8iOcXTb9n42ChsJh
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.8iOcXTb9n42ChsJh'
+  name: Iron Jaw
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: iron-jaw
+    description: <p><strong>Prerequisite:</strong> TOU 35.</p><p>Once per fight, ignore the Bloodied penalty and the Stunned
+      result of a Minor Critical Wound.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: LaVCqXxkR4bDKqDz
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.LaVCqXxkR4bDKqDz'
+  name: Quick Draw
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: quick-draw
+    description: <p><strong>Prerequisite:</strong> none.</p><p>Draw or holster a weapon without spending an action.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites: []
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: IMKeKb5tAuLsknN2
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.IMKeKb5tAuLsknN2'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 1W02TsyfD9bWhx20
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.1W02TsyfD9bWhx20'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: vE3dVxqRqHGgxeWK
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.vE3dVxqRqHGgxeWK'
+  name: Unarmed
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: unarmed
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: OTgKVVRaSTfJghNU
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.OTgKVVRaSTfJghNU'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: fWBdDD3CTYifkQyk
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.fWBdDD3CTYifkQyk'
+  name: Firearms
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: firearms
+    description: <p>Pistol, rifle, shotgun, automatic.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: l1i47azHkDGseXdc
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.l1i47azHkDGseXdc'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: wwkznpUHTTIR9kZL
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.wwkznpUHTTIR9kZL'
+  name: Dagger
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: dagger
+    description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 3
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - concealable
+    - thrown
+  effects: []
+  flags: {}
+- _id: wD2u3FCmtsE1ULkM
+  _key: '!actors.items!h2Te5s6xhUk9JGKO.wD2u3FCmtsE1ULkM'
+  name: Pistol
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: pistol
+    description: <p>15 shots.</p>
+    era: signal
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: 500
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: firearms
+    damage: 2d6
+    damageType: ballistic
+    ap: 1
+    range:
+      short: 15
+      long: 50
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: magazine
+      itemId: null
+      capacity: 15
+      loaded: 15
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Street thug
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: shlNT0pZG1Z0ZAzR
+sort: 6000
+ownership:
+  default: 0
+flags: {}

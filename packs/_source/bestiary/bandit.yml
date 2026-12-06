@@ -1,0 +1,407 @@
+_id: 4UulbMiURY5lCTt5
+_key: '!actors!4UulbMiURY5lCTt5'
+name: Bandit
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 35
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: 25
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 30
+      advances: 0
+  health:
+    value: 18
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: club (1d8 + 1 Kinetic), dagger, longbow (1d10 + 1 Kinetic, AP 1)</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: robber, raider, or outlaw
+  threat: minor
+  xpBudget: 0
+  wants: easy money. Bandits ambush from cover, and run when the fight turns.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: bpFbAcZnQ4JM3hMC
+  _key: '!actors.items!4UulbMiURY5lCTt5.bpFbAcZnQ4JM3hMC'
+  name: Fleet
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: fleet
+    description: <p><strong>Prerequisite:</strong> AGI 35.</p><p>+2 yards Move, and +10 to Athletics for running.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: agi
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: m3fdDMddhB57OEL0
+    _key: '!actors.items.effects!4UulbMiURY5lCTt5.bpFbAcZnQ4JM3hMC.m3fdDMddhB57OEL0'
+    name: Fleet
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.move
+        type: add
+        value: '2'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: PgtQN5QP7kh3bOd2
+  _key: '!actors.items!4UulbMiURY5lCTt5.PgtQN5QP7kh3bOd2'
+  name: Streetwise Instinct
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: streetwise-instinct
+    description: <p><strong>Prerequisite:</strong> none.</p><p>On a new Earth, find a black market, fence or informant in
+      1d6 hours instead of days.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training
+      or practice.</em></p>
+    prerequisites: []
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: Bl7azPabHfCs36hc
+  _key: '!actors.items!4UulbMiURY5lCTt5.Bl7azPabHfCs36hc'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: lsZ10UENGrTSJsTO
+  _key: '!actors.items!4UulbMiURY5lCTt5.lsZ10UENGrTSJsTO'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: tlXrs5lduYRg1yWf
+  _key: '!actors.items!4UulbMiURY5lCTt5.tlXrs5lduYRg1yWf'
+  name: Archery
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: archery
+    description: <p>Bows and crossbows.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: K1qi6fPgizYXcInM
+  _key: '!actors.items!4UulbMiURY5lCTt5.K1qi6fPgizYXcInM'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 9DRaCAPJCqTnpyBp
+  _key: '!actors.items!4UulbMiURY5lCTt5.9DRaCAPJCqTnpyBp'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 8vZqXcd2WShGrv1D
+  _key: '!actors.items!4UulbMiURY5lCTt5.8vZqXcd2WShGrv1D'
+  name: Survival
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: survival
+    description: <p>Choose a terrain when you train it.</p>
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: tNMhmI3uEDl4GV6m
+  _key: '!actors.items!4UulbMiURY5lCTt5.tNMhmI3uEDl4GV6m'
+  name: Heavy leather
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: heavy-leather
+    description: <p>Armor carried rather than worn counts double its Enc.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 15
+      dollars: null
+      credits: null
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - torso
+    - arms
+    values:
+      kinetic: 2
+      ballistic: 1
+      energy: 1
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: eF5z0p1LP4ODpedE
+  _key: '!actors.items!4UulbMiURY5lCTt5.eF5z0p1LP4ODpedE'
+  name: Club or staff
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: club-or-staff
+    description: <p>Easy to improvise from a branch, a chair leg or a pipe.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 0.25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: fOEERl8KnSbgq8Lv
+  _key: '!actors.items!4UulbMiURY5lCTt5.fOEERl8KnSbgq8Lv'
+  name: Dagger
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: dagger
+    description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 3
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - concealable
+    - thrown
+  effects: []
+  flags: {}
+- _id: w699q3Qi55nrVITv
+  _key: '!actors.items!4UulbMiURY5lCTt5.w699q3Qi55nrVITv'
+  name: Longbow
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: longbow
+    description: <p>Your Damage Bonus applies.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 15
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: archery
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: 50
+      long: 150
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: arrows
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - damageBonus
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Bandit
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 500
+ownership:
+  default: 0
+flags: {}

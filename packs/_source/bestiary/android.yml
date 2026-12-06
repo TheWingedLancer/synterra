@@ -1,0 +1,339 @@
+_id: bFwGlLEcUT6GzvgW
+_key: '!actors!bFwGlLEcUT6GzvgW'
+name: Android
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 45
+      advances: 0
+    agi:
+      initial: 50
+      advances: 0
+    tou:
+      initial: 45
+      advances: 0
+    per:
+      initial: 50
+      advances: 0
+    int:
+      initial: 50
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 26
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: humanoid
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Skills: one profession at 60.</p><p>Armor: Synthetic skin over an alloy
+    frame (Kinetic 4, Ballistic 4, Energy 3)</p><p>Attacks: Martial Arts, 1d8 + 2 Kinetic; laser pistol, 3d6 Energy, AP 4</p><p>Security:
+    a true AI. It opposes hacking with its Interface</p><p><strong>Special abilities</strong></p><p>Passing as human: noticing
+    that it isn''t human takes an Awareness or Medicine test at −30.</p><p>Built-in jack: it uses Interface without a neural
+    jack.</p>'
+  kind: synthetic person
+  threat: veteran
+  behavior: <p>an android thinks and feels like a person, and each one is different. On some Earths androids are citizens,
+    on others property. One who wants to be free is a natural ally for people who want to go home.</p>
+  movement:
+    mode: fixed
+    walk: 9
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 4
+    energy: 3
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: l33VjKsgNY8joYOn
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.l33VjKsgNY8joYOn'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: KBWHFatE6dA81CBS
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.KBWHFatE6dA81CBS'
+  name: Sapient
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: sapient
+    description: <p>Thinks and reasons like a person. No limit on INT. Can learn skills, use gear, wear armor and take Facets</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: Z81RnpMbKTORc95J
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.Z81RnpMbKTORc95J'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: nUvilmi5OEHHqdcv
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.nUvilmi5OEHHqdcv'
+  name: Quick Study
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: quick-study
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Unlocking a skill costs 5 XP less (minimum 5).</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: Zx8C9KEfYFdaY5k8
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.Zx8C9KEfYFdaY5k8'
+  name: Interface
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: interface
+    description: <p>Neural links and mind-to-machine networks.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: z3nMazAvBqJ6yp2h
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.z3nMazAvBqJ6yp2h'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Io6MUJ9c3eGpW1ja
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.Io6MUJ9c3eGpW1ja'
+  name: Martial Arts
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: martial-arts
+    description: <p>Choose a style when you train it.</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 2JKDhI9d9ONdhbi7
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.2JKDhI9d9ONdhbi7'
+  name: Deceive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: deceive
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: WONPIbnhzBx0ul1D
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.WONPIbnhzBx0ul1D'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: isxNNOgIJLxax2uJ
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.isxNNOgIJLxax2uJ'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 4Z4m5guP8dO53eum
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.4Z4m5guP8dO53eum'
+  name: Martial Arts strike
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: martial-arts-strike
+    description: <p>A trained strike or kick using Martial Arts. Your Damage Bonus applies. See Chapter 8 for Martial Arts
+      maneuvers.</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: martial-arts
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: HPU8nLLIhLpfzDV4
+  _key: '!actors.items!bFwGlLEcUT6GzvgW.HPU8nLLIhLpfzDV4'
+  name: Laser pistol
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: laser-pistol
+    description: <p>Silent, no recoil.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 2500
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 3d6
+    damageType: energy
+    ap: 4
+    range:
+      short: 30
+      long: 100
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - silent
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Android
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: A4UxlnhZ3C6tBXa7
+sort: 200
+ownership:
+  default: 0
+flags: {}

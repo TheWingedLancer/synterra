@@ -1,0 +1,43 @@
+<header class="sheet-header npc-header">
+  <img class="portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editImage" data-edit="img" />
+  <div class="identity">
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'SYNTERRA.Sheet.Name'}}" {{disabled (not editable)}} />
+    <div class="origin">
+      {{#if isCreature}}
+        <input type="text" name="system.kind" value="{{source.kind}}" placeholder="{{localize 'SYNTERRA.Sheet.Kind'}}" {{disabled (not editable)}} />
+      {{else}}
+        <input type="text" name="system.role" value="{{source.role}}" placeholder="{{localize 'SYNTERRA.Sheet.Role'}}" {{disabled (not editable)}} />
+        <select name="system.origin.era" data-tooltip="{{localize 'SYNTERRA.Fields.FIELDS.origin.FIELDS.era.label'}}" {{disabled (not editable)}}>
+          {{selectOptions fields.origin.fields.era.choices selected=source.origin.era localize=true}}
+        </select>
+      {{/if}}
+    </div>
+    <div class="origin">
+      <label>{{localize 'SYNTERRA.Sheet.Threat'}}
+        <select name="system.threat" {{disabled (not editable)}}>{{selectOptions threatOptions selected=source.threat}}</select>
+      </label>
+      <label>{{localize 'SYNTERRA.Sheet.SizeLabel'}}
+        <select name="system.size" {{disabled (not editable)}}>{{selectOptions sizeOptions selected=source.size}}</select>
+      </label>
+      {{#unless isCreature}}
+        <label>{{localize 'SYNTERRA.Sheet.XpBudget'}}
+          <input type="number" name="system.xpBudget" value="{{source.xpBudget}}" min="0" step="50" {{disabled (not editable)}} />
+        </label>
+      {{/unless}}
+    </div>
+  </div>
+  <div class="trackers">
+    <label class="tracker {{#if system.bloodied}}bloodied{{/if}} {{#if system.down}}down{{/if}}">
+      <span>{{localize 'SYNTERRA.Sheet.Health'}}</span>
+      <span class="pair"><input type="number" name="system.health.value" value="{{source.health.value}}" {{disabled (not editable)}} /> / {{system.health.max}}</span>
+    </label>
+    <label class="tracker">
+      <span>{{localize 'SYNTERRA.Sheet.Strain'}}</span>
+      <span class="pair"><input type="number" name="system.strain.value" value="{{source.strain.value}}" min="0" {{disabled (not editable)}} /> / {{system.strain.threshold}}</span>
+    </label>
+    <label class="tracker">
+      <span>{{localize 'SYNTERRA.Sheet.Fatigue'}}</span>
+      <input type="number" name="system.fatigue" value="{{source.fatigue}}" min="0" max="4" {{disabled (not editable)}} />
+    </label>
+  </div>
+</header>

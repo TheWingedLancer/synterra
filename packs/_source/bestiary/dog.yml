@@ -1,0 +1,241 @@
+_id: 4wcF6V0Huu9eO34s
+_key: '!actors!4wcF6V0Huu9eO34s'
+name: Dog
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 45
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 50
+      advances: 0
+    int:
+      initial: 15
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: small
+  bodyPlan: quadruped
+  notes: '<p>Size: Small (1 square, reach 1)</p><p>Armor: Fur (Kinetic 1, Ballistic 0, Energy 0). War dogs wear leather barding
+    or a K-9 tactical vest</p><p>Attacks: Bite, 1d8 Kinetic, AP 1 (Latch with 2+ net DoS)</p>'
+  kind: guard dog, hunting dog, or war dog
+  threat: minor
+  behavior: <p>barks first, bites second. A trained dog obeys its handler, and keeps hold of a target until it's called off.</p>
+  movement:
+    mode: fixed
+    walk: 16
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 1
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: bwGKoMUG91cv4reb
+  _key: '!actors.items!4wcF6V0Huu9eO34s.bwGKoMUG91cv4reb'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: smell
+  effects: []
+  flags: {}
+- _id: N14hneN00rbNbNrO
+  _key: '!actors.items!4wcF6V0Huu9eO34s.N14hneN00rbNbNrO'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: d01Tsrxq7IuSijtb
+  _key: '!actors.items!4wcF6V0Huu9eO34s.d01Tsrxq7IuSijtb'
+  name: Pack Hunter
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: pack-hunter
+    description: <p>+10 to attack a target that an ally is already engaging in melee</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: 6CoQ4dHnZKff7NtI
+  _key: '!actors.items!4wcF6V0Huu9eO34s.6CoQ4dHnZKff7NtI'
+  name: Trained
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: trained
+    description: <p>Obeys a handler's commands (Animal Handling), and can wear barding</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: wVQx1pTW1UuzocHJ
+  _key: '!actors.items!4wcF6V0Huu9eO34s.wVQx1pTW1UuzocHJ'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: kt3bs21MArl8NUax
+  _key: '!actors.items!4wcF6V0Huu9eO34s.kt3bs21MArl8NUax'
+  name: Tracking
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: tracking
+    description: <p>Following trails in the wild.</p>
+    category: general
+    era: iron
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: VFjv9pquPxl6ooD7
+  _key: '!actors.items!4wcF6V0Huu9eO34s.VFjv9pquPxl6ooD7'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: s042W0u8ZCgdgHK2
+  _key: '!actors.items!4wcF6V0Huu9eO34s.s042W0u8ZCgdgHK2'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: A5xB8FTpMCX0EB8y
+  _key: '!actors.items!4wcF6V0Huu9eO34s.A5xB8FTpMCX0EB8y'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 1d8 Kinetic, AP 1 (Latch with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Dog
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 2200
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,372 @@
+_id: 7WPkCsZCuA9t4hVa
+_key: '!actors!7WPkCsZCuA9t4hVa'
+name: Tithe Overseer
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 35
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 40
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 35
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 20
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>A Tithe Crew strips an Earth of whatever Meridian Prime needs: ore, timber, water, crops, art. A typical crew
+    is an Overseer, 2d6 Tithe Hands, one or more harvester rigs, and a Warden squad for security. Crews work at night, in
+    remote places, or behind a cover story arranged by a Proctor.</p><p>Gear: needler (2d6 Kinetic, AP 2, sedative), command
+    slate that controls the crew''s harvester rigs and drones, recall beacon</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: Meridian foreman
+  threat: seasoned
+  xpBudget: 100
+  wants: 'to make quota and go home. Overseers think of the locals as weather: a problem to schedule around.'
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: ky0ZCqfYXXUwE6IT
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.ky0ZCqfYXXUwE6IT'
+  name: Cool Head
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: cool-head
+    description: <p><strong>Prerequisite:</strong> WIL 35.</p><p>+10 Composure, and you can't be surprised in the first round
+      of combat.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: wil
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: QKgqgEPvn93GcMMa
+    _key: '!actors.items.effects!7WPkCsZCuA9t4hVa.ky0ZCqfYXXUwE6IT.QKgqgEPvn93GcMMa'
+    name: Cool Head
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.skills.composure
+        type: add
+        value: '10'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: rjliKvEAFtrr6XTZ
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.rjliKvEAFtrr6XTZ'
+  name: Jack of All Worlds
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: jack-of-all-worlds
+    description: <p><strong>Prerequisite:</strong> INT 35.</p><p>Improvise off-era skills at −20 instead of −40.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: ymWf8j4aKYNVIVGA
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.ymWf8j4aKYNVIVGA'
+  name: Nanotech
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: nanotech
+    description: <p>Programmable matter, fabricators.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: mE8Ck0yP4eik6hFz
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.mE8Ck0yP4eik6hFz'
+  name: Drone Command
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drone-command
+    description: <p>Drone swarms and remote units.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: XbFYi3dZctDdmB5h
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.XbFYi3dZctDdmB5h'
+  name: Leadership
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: leadership
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: PCR1cmttpcvzEYVL
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.PCR1cmttpcvzEYVL'
+  name: Bureaucracy
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: bureaucracy
+    description: <p>Law, paperwork, institutions.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 9eB3mMfY5JSfgF7y
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.9eB3mMfY5JSfgF7y'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: JZyzkoKpCBVBZk0X
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.JZyzkoKpCBVBZk0X'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: sc70myQcaFDRv6FO
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.sc70myQcaFDRv6FO'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: LG9yNRQUQjzHF6Xo
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.LG9yNRQUQjzHF6Xo'
+  name: Nanoweave
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: nanoweave
+    description: <p>Looks like normal clothing.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 6000
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - all
+    values:
+      kinetic: 4
+      ballistic: 5
+      energy: 4
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: XBeXva1Bw4MNM44e
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.XBeXva1Bw4MNM44e'
+  name: Needler
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: needler
+    description: '<p>Can carry a sedative: TOU test or unconscious.</p>'
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1200
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 2d6
+    damageType: kinetic
+    ap: 2
+    range:
+      short: 20
+      long: 60
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: eCwl8nUpEHp3VhvW
+  _key: '!actors.items!7WPkCsZCuA9t4hVa.eCwl8nUpEHp3VhvW'
+  name: Command slate
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: command-slate
+    description: <p>Controls linked machines, such as harvester rigs and drones. Uses Drone Command or Interface.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 3000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Tithe Overseer
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 6600
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,153 @@
+_id: zUWggfGy0lqhfWHh
+_key: '!actors!zUWggfGy0lqhfWHh'
+name: Quadcopter drone
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 2
+      advances: 0
+    agi:
+      initial: 45
+      advances: 0
+    tou:
+      initial: 10
+      advances: 0
+    per:
+      initial: 45
+      advances: 0
+    int:
+      initial: 5
+      advances: 0
+    wil:
+      initial: null
+      advances: 0
+    pre:
+      initial: null
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 5
+  strain:
+    value: 0
+  fatigue: 0
+  size: tiny
+  bodyPlan: machine
+  notes: '<p>Size: Tiny (4 share a square)</p><p>Security: +0</p>'
+  kind: camera drone
+  threat: minor
+  behavior: <p>watches and records, for 30 minutes of battery, within half a mile of its operator. Whoever is flying it sees
+    everything it sees.</p>
+  movement:
+    mode: fixed
+    walk: 0
+    fly: 18
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 0
+    ballistic: 0
+    energy: 0
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: r4Jroo3zfJ9E9Cs8
+  _key: '!actors.items!zUWggfGy0lqhfWHh.r4Jroo3zfJ9E9Cs8'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: 5XfEFlVXdKrYnaeh
+  _key: '!actors.items!zUWggfGy0lqhfWHh.5XfEFlVXdKrYnaeh'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: kIVOtcgkV8QwHhIb
+  _key: '!actors.items!zUWggfGy0lqhfWHh.kIVOtcgkV8QwHhIb'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ZaVMjL6xf84Lz8fa
+  _key: '!actors.items!zUWggfGy0lqhfWHh.ZaVMjL6xf84Lz8fa'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+effects:
+- _id: GaPJYtZcGubYsG9h
+  _key: '!actors.effects!zUWggfGy0lqhfWHh.GaPJYtZcGubYsG9h'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.stealth
+      type: add
+      value: '-5'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Quadcopter drone
+  width: 0.5
+  height: 0.5
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: EnNWx8C5O1x2Ljpw
+sort: 4500
+ownership:
+  default: 0
+flags: {}

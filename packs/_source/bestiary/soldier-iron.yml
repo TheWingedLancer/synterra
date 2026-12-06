@@ -1,0 +1,426 @@
+_id: 2bcGwuxMHBhIQnvg
+_key: '!actors!2bcGwuxMHBhIQnvg'
+name: Soldier
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 40
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 25
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 24
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: sword (1d10 + 2 Kinetic, AP 1, +10 to Parry), crossbow (2d6 Kinetic, AP 3), dagger</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: man-at-arms or levy
+  threat: seasoned
+  xpBudget: 100
+  wants: to get paid, and to live through the campaign.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: OHdMnzm0ZtuokcQJ
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.OHdMnzm0ZtuokcQJ'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 1
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: h40rpM39xhj6Tw0M
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.h40rpM39xhj6Tw0M'
+  name: Crowd Fighter
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: crowd-fighter
+    description: <p><strong>Prerequisite:</strong> Melee +20, Unarmed +20 or Martial Arts +20.</p><p>Reduce the outnumbered-in-melee
+      penalty by 10. Can be taken up to three times, which removes the penalty entirely. The prerequisite rises to +30 the
+      second time and +40 the third.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: melee
+      min: 20
+      group: melee
+    - type: skill
+      key: unarmed
+      min: 20
+      group: melee
+    - type: skill
+      key: martial-arts
+      min: 20
+      group: melee
+    timesTaken: 1
+    maxTimes: 3
+    choice: ''
+  effects: []
+  flags: {}
+- _id: NigzXHhPYNfr6g1a
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.NigzXHhPYNfr6g1a'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 1VkGlKuNzQA3CdtB
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.1VkGlKuNzQA3CdtB'
+  name: Archery
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: archery
+    description: <p>Bows and crossbows.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ISCnvKlung5TFkKv
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.ISCnvKlung5TFkKv'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: FIFm1SdP1CXaLyJQ
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.FIFm1SdP1CXaLyJQ'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 9cOhgJH0nVFTbDXO
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.9cOhgJH0nVFTbDXO'
+  name: Endurance
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: endurance
+    description: ''
+    category: general
+    era: universal
+    attribute: tou
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: tUwp0ISikHpGVd3P
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.tUwp0ISikHpGVd3P'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: UFQwoHgCjM3GtRUi
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.UFQwoHgCjM3GtRUi'
+  name: Riding
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: riding
+    description: <p>Riding, including mounted combat.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 6oK1cchUHcNDJX3M
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.6oK1cchUHcNDJX3M'
+  name: Chainmail
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: chainmail
+    description: <p>−10 Stealth.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: iron
+    enc: 3
+    quantity: 1
+    price:
+      marks: 100
+      dollars: null
+      credits: null
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: medium
+    coverage:
+    - torso
+    - arms
+    - legs
+    values:
+      kinetic: 4
+      ballistic: 2
+      energy: 1
+    encUnpowered: null
+    skillPenalties:
+    - target: stealth
+      value: -10
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: 1Be9vXLqKz4E3iBv
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.1Be9vXLqKz4E3iBv'
+  name: Sword
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: sword
+    description: <p>+10 to Parry.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - parryBonus
+  effects: []
+  flags: {}
+- _id: d2EuzD2EpQMjjCjp
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.d2EuzD2EpQMjjCjp'
+  name: Crossbow
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: crossbow
+    description: <p>1 action to reload. Can be braced.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 20
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: archery
+    damage: 2d6
+    damageType: kinetic
+    ap: 3
+    range:
+      short: 40
+      long: 120
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: bolts
+      itemId: null
+      capacity: 1
+      loaded: 1
+      perShot: 1
+      reloadActions: 1
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - braceable
+  effects: []
+  flags: {}
+- _id: b4wklo0sRA3c9F2y
+  _key: '!actors.items!2bcGwuxMHBhIQnvg.b4wklo0sRA3c9F2y'
+  name: Dagger
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: dagger
+    description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 3
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - concealable
+    - thrown
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Soldier
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 5600
+ownership:
+  default: 0
+flags: {}

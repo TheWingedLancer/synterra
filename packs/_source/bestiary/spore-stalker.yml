@@ -1,0 +1,228 @@
+_id: sVYcYL60iwGXpBcb
+_key: '!actors!sVYcYL60iwGXpBcb'
+name: Spore stalker
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 70
+      advances: 0
+    agi:
+      initial: 45
+      advances: 0
+    tou:
+      initial: 60
+      advances: 0
+    per:
+      initial: 50
+      advances: 0
+    int:
+      initial: 8
+      advances: 0
+    wil:
+      initial: 50
+      advances: 0
+    pre:
+      initial: 10
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 37
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: manyLimbed
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>On some Earths, the world itself is the enemy. These creatures fit
+    the Twist "the planet is actively hostile," and Earths where the oceans are gone or the tides are deadly.</p><p>Armor:
+    Chitinous cap (Kinetic 5, Ballistic 3, Energy 2)</p><p>Attacks: Tendrils, 1d8 + 5 Kinetic, reach 3 (Latch with 2+ net
+    DoS)</p><p><strong>Special abilities</strong></p><p>Spore burst: once per round, a cloud of spores fills a 5-yard radius
+    around it. Everyone in it tests Endurance or is Breathless for 1d3 rounds and gains a level of Fatigue.</p><p>Fungal:
+    fire deals double damage to it, and stops its Regeneration.</p>'
+  kind: fungal predator
+  threat: veteran
+  behavior: <p>it lies still as a harmless-looking mound until something comes close, then bursts its spores and drags in
+    whatever falls.</p>
+  movement:
+    mode: fixed
+    walk: 27
+    fly: null
+    swim: null
+    climb: 15
+    burrow: null
+  natural:
+    kinetic: 5
+    ballistic: 3
+    energy: 2
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: 5ITuVfnJlMp40f49
+  _key: '!actors.items!sVYcYL60iwGXpBcb.5ITuVfnJlMp40f49'
+  name: Climber
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: climber
+    description: <p>Climbs at full Move, with no test</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: LTX970QVIMwSrrlE
+  _key: '!actors.items!sVYcYL60iwGXpBcb.LTX970QVIMwSrrlE'
+  name: Eyeless
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: eyeless
+    description: <p>Senses the world without eyes. Immune to Blinded, darkness and illusions that rely on sight</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: 8wW4UrdYXJvFjSCf
+  _key: '!actors.items!sVYcYL60iwGXpBcb.8wW4UrdYXJvFjSCf'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: O1tVwvxxiFw7L2Kp
+  _key: '!actors.items!sVYcYL60iwGXpBcb.O1tVwvxxiFw7L2Kp'
+  name: Regeneration
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: regeneration
+    description: <p>Heals X Health at the start of each of its turns, unless the damage was from fire or acid</p>
+    value: 3
+    detail: ''
+  effects: []
+  flags: {}
+- _id: In8UnXvWowQ56Zxs
+  _key: '!actors.items!sVYcYL60iwGXpBcb.In8UnXvWowQ56Zxs'
+  name: Stealth
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: stealth
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: lp05yH7LqgtEeps6
+  _key: '!actors.items!sVYcYL60iwGXpBcb.lp05yH7LqgtEeps6'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ynAChsmySDBxfyE3
+  _key: '!actors.items!sVYcYL60iwGXpBcb.ynAChsmySDBxfyE3'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: AEi0C0sJBwQQk9xq
+  _key: '!actors.items!sVYcYL60iwGXpBcb.AEi0C0sJBwQQk9xq'
+  name: Tendrils
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: tendrils
+    description: <p>Tendrils, 1d8 + 5 Kinetic, reach 3 (Latch with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 3
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Spore stalker
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 5800
+ownership:
+  default: 0
+flags: {}

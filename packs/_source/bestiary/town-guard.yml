@@ -1,0 +1,362 @@
+_id: iqgzVAbWhW0hOfjD
+_key: '!actors!iqgzVAbWhW0hOfjD'
+name: Town guard
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 35
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 23
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: spear (1d10 + 1 Kinetic, AP 1, reach 2 yards), club, lantern, a horn to raise the alarm</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: watchman or gate guard
+  threat: minor
+  xpBudget: 0
+  wants: a quiet shift. Guards can be bribed, but not in front of their sergeant.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: rmk45UAkMd4RN0yV
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.rmk45UAkMd4RN0yV'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 1
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: rcezI3mNhagbd1BU
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.rcezI3mNhagbd1BU'
+  name: Iron Jaw
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: iron-jaw
+    description: <p><strong>Prerequisite:</strong> TOU 35.</p><p>Once per fight, ignore the Bloodied penalty and the Stunned
+      result of a Minor Critical Wound.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: 8hkDO65C56FepamL
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.8hkDO65C56FepamL'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: FJKUQQPuECYZfoN9
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.FJKUQQPuECYZfoN9'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: dpNSv5r9jGQKrHEW
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.dpNSv5r9jGQKrHEW'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: lfndlfRKSolsCrrd
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.lfndlfRKSolsCrrd'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: L3MJeGWJ4B7MHgMd
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.L3MJeGWJ4B7MHgMd'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 4UOIvOcNf0lScwCn
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.4UOIvOcNf0lScwCn'
+  name: Heavy leather
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: heavy-leather
+    description: <p>Armor carried rather than worn counts double its Enc.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 15
+      dollars: null
+      credits: null
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - torso
+    - arms
+    values:
+      kinetic: 2
+      ballistic: 1
+      energy: 1
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: ZeKxcPfnEaWT67j7
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.ZeKxcPfnEaWT67j7'
+  name: Spear
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: spear
+    description: <p>Reach 2 yd. +10 against charges.</p>
+    era: iron
+    enc: 3
+    quantity: 1
+    price:
+      marks: 5
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 2
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: fHamQ2xbKlaZXdt8
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.fHamQ2xbKlaZXdt8'
+  name: Club or staff
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: club-or-staff
+    description: <p>Easy to improvise from a branch, a chair leg or a pipe.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 0.25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d8
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: f2IBuCVsVqCKNk1V
+  _key: '!actors.items!iqgzVAbWhW0hOfjD.f2IBuCVsVqCKNk1V'
+  name: Lantern
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: lantern
+    description: <p>Lights a 10-yard area for a night.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 1
+      dollars: 25
+      credits: 20
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Town guard
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 6700
+ownership:
+  default: 0
+flags: {}

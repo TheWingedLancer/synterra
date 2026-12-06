@@ -11,6 +11,8 @@ import { activateTestCard, rollTest } from './helpers/roll-test.js';
 import { migrateWorld } from './migrations/index.js';
 import { registerSettings } from './settings.js';
 import CharacterSheet from './sheets/character-sheet.js';
+import NpcSheet from './sheets/npc-sheet.js';
+import VehicleSheet from './sheets/vehicle-sheet.js';
 import SynterraItemSheet from './sheets/item-sheet.js';
 
 const { SYSTEM_ID, STATUS_IDS, AUTOMATIC_STATUSES } = constants;
@@ -89,6 +91,16 @@ function registerSheets() {
     types: ['character'],
     makeDefault: true,
     label: 'SYNTERRA.Sheet.CharacterSheet',
+  });
+  Actors.registerSheet(SYSTEM_ID, NpcSheet, {
+    types: ['npc', 'creature'],
+    makeDefault: true,
+    label: 'SYNTERRA.Sheet.NpcSheet',
+  });
+  Actors.registerSheet(SYSTEM_ID, VehicleSheet, {
+    types: ['vehicle'],
+    makeDefault: true,
+    label: 'SYNTERRA.Sheet.VehicleSheet',
   });
   Items.registerSheet(SYSTEM_ID, SynterraItemSheet, { makeDefault: true, label: 'SYNTERRA.Sheet.ItemSheet' });
 }

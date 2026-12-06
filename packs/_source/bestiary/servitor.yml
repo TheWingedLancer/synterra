@@ -1,0 +1,168 @@
+_id: 8ATU3Jz0KbNrtZ2n
+_key: '!actors!8ATU3Jz0KbNrtZ2n'
+name: Servitor
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 45
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: null
+      advances: 0
+    pre:
+      initial: null
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 24
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: humanoid
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Skills: one job skill at 55 (cooking, cleaning, cargo, nursing).</p><p>Armor:
+    Casing (Kinetic 3, Ballistic 3, Energy 2)</p><p>Attacks: Grip, 1d5 + 2 Kinetic</p><p>Security: +0</p>'
+  kind: domestic or industrial robot
+  threat: minor
+  behavior: <p>a servitor is programmed never to harm a person. It will restrain someone who's hurting its owner, and call
+    for help. A hacked servitor is a cheap, strong, and very literal ally.</p>
+  movement:
+    mode: fixed
+    walk: 7
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 3
+    ballistic: 3
+    energy: 2
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: fnlll6dKCfqGrry6
+  _key: '!actors.items!8ATU3Jz0KbNrtZ2n.fnlll6dKCfqGrry6'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: hEN1FG6ISV2FADIG
+  _key: '!actors.items!8ATU3Jz0KbNrtZ2n.hEN1FG6ISV2FADIG'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: cBSD9deMhdz6G5pY
+  _key: '!actors.items!8ATU3Jz0KbNrtZ2n.cBSD9deMhdz6G5pY'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: btnTMlP7v2cG5cBt
+  _key: '!actors.items!8ATU3Jz0KbNrtZ2n.btnTMlP7v2cG5cBt'
+  name: Grip
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: grip
+    description: <p>Grip, 1d5 + 2 Kinetic</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d5
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Servitor
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: A4UxlnhZ3C6tBXa7
+sort: 5500
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,218 @@
+_id: 8Z08cxxJZqf6js0E
+_key: '!actors!8Z08cxxJZqf6js0E'
+name: Earth elemental
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 60
+      advances: 0
+    agi:
+      initial: 20
+      advances: 0
+    tou:
+      initial: 60
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 10
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 20
+      advances: 0
+    res:
+      initial: 50
+      advances: 0
+  health:
+    value: 36
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: humanoid
+  notes: '<p>Size: Medium (1 square, reach 1)</p><p>Elementals are living Earth, Air, Fire and Water, and they follow the
+    four Chains of the Elemental Tradition. Any caster can call one with Summon Elemental (Unbound, Calling Chain, Tier 4),
+    whatever their Tradition, and on Earths where mana is Wild they sometimes form on their own around volcanoes, storms and
+    deep water. Every elemental has the Elemental trait: its attacks apply its element''s effect, it''s immune to that effect,
+    and its opposing element deals double damage. Use Earthen Grasp or Earthquake against an Air elemental, Torrent against
+    a Fire elemental, and so on. These stat blocks are lesser elementals. A greater elemental is Large, with +30 STR and TOU,
+    +10 to every skill, and Veteran threat.</p><p>Armor: Stone body (Kinetic 6, Ballistic 5, Energy 3)</p><p>Attacks: Slam,
+    1d10 + 4 Kinetic, AP 2. The target is Restrained (Athletics as an Action to break free)</p>'
+  kind: living stone
+  threat: seasoned
+  behavior: <p>slow and relentless. It pins one enemy at a time and pounds them flat.</p>
+  movement:
+    mode: fixed
+    walk: 6
+    fly: null
+    swim: null
+    climb: null
+    burrow: 6
+  natural:
+    kinetic: 6
+    ballistic: 5
+    energy: 3
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: qcBxgc7lXV0Qcr46
+  _key: '!actors.items!8Z08cxxJZqf6js0E.qcBxgc7lXV0Qcr46'
+  name: Elemental
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: elemental
+    description: <p>Made of Earth, Air, Fire or Water. Its attacks apply its element's effect (Player's Handbook, Chapter
+      9), and it's immune to that effect. Its opposing element (Earth and Air, Fire and Water) deals double damage to it.
+      Immune to poison, disease, Bleeding, Fatigue and Composure tests</p>
+    value: null
+    detail: Earth
+  effects: []
+  flags: {}
+- _id: 1kVdsiYAodxAM4Oi
+  _key: '!actors.items!8Z08cxxJZqf6js0E.1kVdsiYAodxAM4Oi'
+  name: Mana-bound
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mana-bound
+    description: '<p>It exists only where there''s mana. On a Null Earth it fades away in 1d10 rounds. Faint mana: −20 to
+      all its tests. Rich: +10. Wild: +20, and Regeneration (2)</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: mubje9mu4XEyFEj7
+  _key: '!actors.items!8Z08cxxJZqf6js0E.mubje9mu4XEyFEj7'
+  name: Summoned
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: summoned
+    description: <p>Called by a spell. It returns where it came from when the spell ends, when it reaches 0 Health, or when
+      someone Banishes it</p>
+    value: null
+    detail: when called
+  effects: []
+  flags: {}
+- _id: csfJ3hfpsjBldXGc
+  _key: '!actors.items!8Z08cxxJZqf6js0E.csfJ3hfpsjBldXGc'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: p1MMfAjxD4f9zoYc
+  _key: '!actors.items!8Z08cxxJZqf6js0E.p1MMfAjxD4f9zoYc'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: mbCMHfTbYe3rirLT
+  _key: '!actors.items!8Z08cxxJZqf6js0E.mbCMHfTbYe3rirLT'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: jyBXAhyCZ8zUg89O
+  _key: '!actors.items!8Z08cxxJZqf6js0E.jyBXAhyCZ8zUg89O'
+  name: Slam
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: slam
+    description: <p>Slam, 1d10 + 4 Kinetic, AP 2. The target is Restrained (Athletics as an Action to break free)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: kinetic
+    ap: 2
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Earth elemental
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: K7MyaaEvgTiTIjhV
+sort: 2500
+ownership:
+  default: 0
+flags: {}

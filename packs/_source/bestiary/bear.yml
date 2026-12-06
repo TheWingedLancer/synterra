@@ -1,0 +1,278 @@
+_id: RMFbamwxXf4j4x7R
+_key: '!actors!RMFbamwxXf4j4x7R'
+name: Bear
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 90
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 70
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 12
+      advances: 0
+    wil:
+      initial: 45
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 44
+  strain:
+    value: 0
+  fatigue: 0
+  size: large
+  bodyPlan: quadruped
+  notes: '<p>Size: Large (2 × 2 squares, reach 2)</p><p>Armor: Thick hide (Kinetic 3, Ballistic 1, Energy 1)</p><p>Attacks:
+    Claws, 1d6 + 7 Kinetic; Bite, 1d8 + 7 Kinetic, AP 1. Both in one turn at −20 each. Trample</p>'
+  kind: apex predator
+  threat: seasoned
+  behavior: <p>defends its cubs and its food. A bear that isn't protecting either will usually leave anyone who stands still
+    and backs away slowly.</p>
+  movement:
+    mode: fixed
+    walk: 21
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 3
+    ballistic: 1
+    energy: 1
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: qiofFpLZUVBMo1mD
+  _key: '!actors.items!RMFbamwxXf4j4x7R.qiofFpLZUVBMo1mD'
+  name: Fearsome
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: fearsome
+    description: <p>Seeing it for the first time needs a Composure test at the listed penalty. A failure costs the next Action</p>
+    value: -10
+    detail: ''
+  effects: []
+  flags: {}
+- _id: eYrZFdqNN3GzXBnU
+  _key: '!actors.items!RMFbamwxXf4j4x7R.eYrZFdqNN3GzXBnU'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: smell
+  effects: []
+  flags: {}
+- _id: jhXCdyhXaCfagvmR
+  _key: '!actors.items!RMFbamwxXf4j4x7R.jhXCdyhXaCfagvmR'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 5x5PooeUpuve4y5s
+  _key: '!actors.items!RMFbamwxXf4j4x7R.5x5PooeUpuve4y5s'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 6gyDTruL9OXHMumP
+  _key: '!actors.items!RMFbamwxXf4j4x7R.6gyDTruL9OXHMumP'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: eWAc7RiBoZsVs2ko
+  _key: '!actors.items!RMFbamwxXf4j4x7R.eWAc7RiBoZsVs2ko'
+  name: Endurance
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: endurance
+    description: ''
+    category: general
+    era: universal
+    attribute: tou
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: CLvmbhRvOmaPylqJ
+  _key: '!actors.items!RMFbamwxXf4j4x7R.CLvmbhRvOmaPylqJ'
+  name: Claws
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: claws
+    description: <p>Claws, 1d6 + 7 Kinetic</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d6
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: aL3QsGybnAuwpaix
+  _key: '!actors.items!RMFbamwxXf4j4x7R.aL3QsGybnAuwpaix'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 1d8 + 7 Kinetic, AP 1. Both in one turn at −20 each. Trample</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d8
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: E5vWG5Sn3YrlEk64
+  _key: '!actors.effects!RMFbamwxXf4j4x7R.E5vWG5Sn3YrlEk64'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.athletics
+      type: add
+      value: '-30'
+    - key: system.bonuses.skills.endurance
+      type: add
+      value: '-20'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Bear
+  width: 2
+  height: 2
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: kIBEsiZeWwDvueLT
+sort: 600
+ownership:
+  default: 0
+flags: {}

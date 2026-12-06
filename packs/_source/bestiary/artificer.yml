@@ -1,0 +1,353 @@
+_id: 2lHFT3YxcQYdG3sN
+_key: '!actors!2lHFT3YxcQYdG3sN'
+name: Artificer
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 45
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: pocket fabricator, command slate, two scout drones, power cells</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: inventor and engineer
+  threat: seasoned
+  xpBudget: 100
+  wants: 'something new to take apart. Off-Era devices fascinate artificers: a flintlock or a smartphone is as exotic to them
+    as a laser pistol is to a knight.'
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: DI8aWBBAj9MTepVw
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.DI8aWBBAj9MTepVw'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: BKWqen8BbeC9WE9n
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.BKWqen8BbeC9WE9n'
+  name: Jack of All Worlds
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: jack-of-all-worlds
+    description: <p><strong>Prerequisite:</strong> INT 35.</p><p>Improvise off-era skills at −20 instead of −40.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: 3txU7uO90vktFeb0
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.3txU7uO90vktFeb0'
+  name: Nanotech
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: nanotech
+    description: <p>Programmable matter, fabricators.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: WoBpRAWn6O2OdoFc
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.WoBpRAWn6O2OdoFc'
+  name: Holo-Craft
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: holo-craft
+    description: <p>Illusions, deepfakes, synthetic identities.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ltHOSqp0s8liEetI
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.ltHOSqp0s8liEetI'
+  name: Interface
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: interface
+    description: <p>Neural links and mind-to-machine networks.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: LXnXkk7zCdfSgEja
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.LXnXkk7zCdfSgEja'
+  name: Drone Command
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drone-command
+    description: <p>Drone swarms and remote units.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: na85zwFRFURnRprt
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.na85zwFRFURnRprt'
+  name: Research (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: research-lattice
+    description: <p>Querying vast archives and predictive models.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 7lNu0bx1yp9x3oAQ
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.7lNu0bx1yp9x3oAQ'
+  name: Exo-Rig
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: exo-rig
+    description: <p>Powered armor and work frames.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 1D4eDZk1rYhpNQak
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.1D4eDZk1rYhpNQak'
+  name: Pocket fabricator
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: pocket-fabricator
+    description: <p>Make one small, simple object per hour with a Nanotech test.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 12000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: rYEssEBrJlhV6Jdv
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.rYEssEBrJlhV6Jdv'
+  name: Command slate
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: command-slate
+    description: <p>Controls linked machines, such as harvester rigs and drones. Uses Drone Command or Interface.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 3000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: SGXDL9Q17U20q7Lh
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.SGXDL9Q17U20q7Lh'
+  name: Scout drone
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: scout-drone
+    description: <p>Flies half a mile and streams video. Uses Drone Command.</p>
+    era: lattice
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1500
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: dpEZ6Y9jz1HwTs6A
+  _key: '!actors.items!2lHFT3YxcQYdG3sN.dpEZ6Y9jz1HwTs6A'
+  name: Power cell
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: power-cell
+    description: <p>Runs Lattice gear for a week. Recharges only from a Signal or Lattice power grid, with an adapter.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 200
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Artificer
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 300
+ownership:
+  default: 0
+flags: {}

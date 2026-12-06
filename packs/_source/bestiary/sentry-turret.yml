@@ -1,0 +1,170 @@
+_id: 7Za78eysq2efeRRb
+_key: '!actors!7Za78eysq2efeRRb'
+name: Sentry turret
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 30
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 50
+      advances: 0
+    per:
+      initial: 45
+      advances: 0
+    int:
+      initial: 10
+      advances: 0
+    wil:
+      initial: null
+      advances: 0
+    pre:
+      initial: null
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 28
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: machine
+  notes: '<p>Size: Medium (1 square). It can''t move</p><p>Armor: Armored housing (Kinetic 6, Ballistic 6, Energy 4)</p><p>Attacks:
+    Assault rifle, 2d8 + 2 Ballistic, AP 2, burst. It can lay down suppressing fire</p><p>Security: −10</p><p><strong>Special
+    abilities</strong></p><p>Fire arc: it covers a 180-degree arc in front of it, and can''t turn to fire behind itself.</p><p>Friend
+    or foe: it ignores anyone carrying an authorized ID tag or badge.</p>'
+  kind: automated gun
+  threat: seasoned
+  behavior: <p>warns once ("You are entering a restricted area"), then fires on anything that moves in its arc.</p>
+  movement:
+    mode: fixed
+    walk: 0
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 6
+    ballistic: 6
+    energy: 4
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: iTeq3mh2LxKdvbce
+  _key: '!actors.items!7Za78eysq2efeRRb.iTeq3mh2LxKdvbce'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: X3Rzv52XX1dO9u8y
+  _key: '!actors.items!7Za78eysq2efeRRb.X3Rzv52XX1dO9u8y'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: pIPlJr2BnICxV4g4
+  _key: '!actors.items!7Za78eysq2efeRRb.pIPlJr2BnICxV4g4'
+  name: Firearms
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: firearms
+    description: <p>Pistol, rifle, shotgun, automatic.</p><p>Choose a specialty when you train it.</p>
+    category: general
+    era: signal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: VQ9H7gjWUcs2279C
+  _key: '!actors.items!7Za78eysq2efeRRb.VQ9H7gjWUcs2279C'
+  name: Assault rifle
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: assault-rifle
+    description: '<p>Restricted.</p><p>Burst: +1d6 damage, uses 3 rounds.</p>'
+    era: signal
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: 1200
+      credits: null
+    restricted: true
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: firearms
+    damage: 2d8+2
+    damageType: ballistic
+    ap: 2
+    range:
+      short: 50
+      long: 300
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: magazine
+      itemId: null
+      capacity: 30
+      loaded: 30
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - burst
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Sentry turret
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: EnNWx8C5O1x2Ljpw
+sort: 5400
+ownership:
+  default: 0
+flags: {}

@@ -1,0 +1,356 @@
+_id: 27cBk8Xct5CMkjg7
+_key: '!actors!27cBk8Xct5CMkjg7'
+name: Proctor
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 25
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 28
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 35
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 16
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Proctors live among the locals of a Charted Earth, behind holo-masks, and steer its governments for Meridian.</p><p>Gear:
+    concealed laser pistol (3d6 Energy, AP 4), holo-mask matched to a local identity, sealed recall beacon</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: Meridian infiltrator
+  threat: veteran
+  xpBudget: 250
+  wants: to keep their Earth stable, profitable and unaware. A Proctor would rather have the Drifters arrested by the locals
+    than be seen anywhere near them.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: SZ4ehrRK4to0g4ED
+  _key: '!actors.items!27cBk8Xct5CMkjg7.SZ4ehrRK4to0g4ED'
+  name: Chameleon
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: chameleon
+    description: <p><strong>Prerequisite:</strong> Insight +10.</p><p>Locals take −20 to notice you aren't from their Earth.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: skill
+      key: insight
+      min: 10
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: NxYQhcqfJ4IMzJLm
+  _key: '!actors.items!27cBk8Xct5CMkjg7.NxYQhcqfJ4IMzJLm'
+  name: Silver Tongue
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: silver-tongue
+    description: <p><strong>Prerequisite:</strong> PRE 35.</p><p>Once per Earth, reroll a failed Persuade or Deceive test.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: ucznDAQ9F9dfxd9n
+  _key: '!actors.items!27cBk8Xct5CMkjg7.ucznDAQ9F9dfxd9n'
+  name: Deceive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: deceive
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: s3bbxKZt2W3s9eIo
+  _key: '!actors.items!27cBk8Xct5CMkjg7.s3bbxKZt2W3s9eIo'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: jSuNjJhycahoZhFd
+  _key: '!actors.items!27cBk8Xct5CMkjg7.jSuNjJhycahoZhFd'
+  name: Bureaucracy
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: bureaucracy
+    description: <p>Law, paperwork, institutions.</p>
+    category: general
+    era: signal
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: kSiK3lsuo9lp48u5
+  _key: '!actors.items!27cBk8Xct5CMkjg7.kSiK3lsuo9lp48u5'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: SsPwbklT87VnTfUW
+  _key: '!actors.items!27cBk8Xct5CMkjg7.SsPwbklT87VnTfUW'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 6FPa9zcTPyxWImmC
+  _key: '!actors.items!27cBk8Xct5CMkjg7.6FPa9zcTPyxWImmC'
+  name: Holo-Craft
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: holo-craft
+    description: <p>Illusions, deepfakes, synthetic identities.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: fZ7jWT8GkzsqY5X4
+  _key: '!actors.items!27cBk8Xct5CMkjg7.fZ7jWT8GkzsqY5X4'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: C2gpgihp7PvXrnwR
+  _key: '!actors.items!27cBk8Xct5CMkjg7.C2gpgihp7PvXrnwR'
+  name: Nanoweave
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: nanoweave
+    description: <p>Looks like normal clothing.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 6000
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: light
+    coverage:
+    - all
+    values:
+      kinetic: 4
+      ballistic: 5
+      energy: 4
+    encUnpowered: null
+    skillPenalties: []
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: mFi0cP7UPkevAkI9
+  _key: '!actors.items!27cBk8Xct5CMkjg7.mFi0cP7UPkevAkI9'
+  name: Laser pistol
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: laser-pistol
+    description: <p>Silent, no recoil.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 2500
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 3d6
+    damageType: energy
+    ap: 4
+    range:
+      short: 30
+      long: 100
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - silent
+  effects: []
+  flags: {}
+- _id: 8FnIIeqqajisuEAL
+  _key: '!actors.items!27cBk8Xct5CMkjg7.8FnIIeqqajisuEAL'
+  name: Holo-mask
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: holo-mask
+    description: <p>+20 Deceive when disguised. Uses Holo-Craft to program.</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 4000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Proctor
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: 1QMPt1AUMNVAzXLy
+sort: 4400
+ownership:
+  default: 0
+flags: {}

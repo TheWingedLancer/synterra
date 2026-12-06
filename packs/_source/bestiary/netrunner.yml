@@ -1,0 +1,395 @@
+_id: w0zRHLS8T46dznO2
+_key: '!actors!w0zRHLS8T46dznO2'
+name: Netrunner
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 20
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 45
+      advances: 0
+    wil:
+      initial: 35
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: needler, two scout drones, pocket fabricator</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: lattice
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: hacker
+  threat: seasoned
+  xpBudget: 100
+  wants: information, which is the only currency a netrunner trusts. On a networked Earth, a netrunner can find out who the
+    Drifters are not, very quickly.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: HQz9VqxGbx8xL5Jg
+  _key: '!actors.items!w0zRHLS8T46dznO2.HQz9VqxGbx8xL5Jg'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: BaOwuXqGPJLPZdHL
+  _key: '!actors.items!w0zRHLS8T46dznO2.BaOwuXqGPJLPZdHL'
+  name: Quick Study
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: quick-study
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Unlocking a skill costs 5 XP less (minimum 5).</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: PZ5hs2mNuxwr58Yn
+  _key: '!actors.items!w0zRHLS8T46dznO2.PZ5hs2mNuxwr58Yn'
+  name: Interface
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: interface
+    description: <p>Neural links and mind-to-machine networks.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ezRVFkG14euE9wPC
+  _key: '!actors.items!w0zRHLS8T46dznO2.ezRVFkG14euE9wPC'
+  name: Research (Lattice)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: research-lattice
+    description: <p>Querying vast archives and predictive models.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: oBhliWh3R7fM8RPS
+  _key: '!actors.items!w0zRHLS8T46dznO2.oBhliWh3R7fM8RPS'
+  name: Drone Command
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: drone-command
+    description: <p>Drone swarms and remote units.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: HxwqFT7Kk4JJNlLW
+  _key: '!actors.items!w0zRHLS8T46dznO2.HxwqFT7Kk4JJNlLW'
+  name: Holo-Craft
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: holo-craft
+    description: <p>Illusions, deepfakes, synthetic identities.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: b5iTzub4THmabmQb
+  _key: '!actors.items!w0zRHLS8T46dznO2.b5iTzub4THmabmQb'
+  name: Deceive
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: deceive
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ecqzd2Gy0RMicWUI
+  _key: '!actors.items!w0zRHLS8T46dznO2.ecqzd2Gy0RMicWUI'
+  name: Nanotech
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: nanotech
+    description: <p>Programmable matter, fabricators.</p>
+    category: general
+    era: lattice
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: sccib4Xc6gsV2wYd
+  _key: '!actors.items!w0zRHLS8T46dznO2.sccib4Xc6gsV2wYd'
+  name: Internal neural jack
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: internal-neural-jack
+    description: '<p>Works as a neural jack for Interface, and can''t be lost or taken.</p><p>Installing it takes surgery
+      in a proper facility and a day: a Medicine test of the implant''s Era. Mark it Installed on the sheet once it takes.
+      Each Integration point adds 1 permanent Strain and −5 to Tradition and Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 8000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: KpvrOcih1qAhTK9r
+  _key: '!actors.items!w0zRHLS8T46dznO2.KpvrOcih1qAhTK9r'
+  name: Internal comm
+  type: cyberware
+  img: icons/svg/aura.svg
+  system:
+    key: internal-comm
+    description: '<p>A radio good to 3 miles, or anywhere on a network. +20 to Language tests for languages it knows. Needs
+      a network for range.</p><p>Installing it takes surgery in a proper facility and a day: a Medicine test of the implant''s
+      Era. Mark it Installed on the sheet once it takes. Each Integration point adds 1 permanent Strain and −5 to Tradition
+      and Discipline tests.</p>'
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 8000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    integration: 1
+    implantPower: bio
+    location: ''
+    installed: true
+    recoveringUntil: null
+  effects: []
+  flags: {}
+- _id: wcXX8voTdCpm7ugn
+  _key: '!actors.items!w0zRHLS8T46dznO2.wcXX8voTdCpm7ugn'
+  name: Needler
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: needler
+    description: '<p>Can carry a sedative: TOU test or unconscious.</p>'
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1200
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 2d6
+    damageType: kinetic
+    ap: 2
+    range:
+      short: 20
+      long: 60
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: powerPack
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: ugEC3k5Cah24JmoZ
+  _key: '!actors.items!w0zRHLS8T46dznO2.ugEC3k5Cah24JmoZ'
+  name: Scout drone
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: scout-drone
+    description: <p>Flies half a mile and streams video. Uses Drone Command.</p>
+    era: lattice
+    enc: 2
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 1500
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: sFSMuO7JbrCgdV3C
+  _key: '!actors.items!w0zRHLS8T46dznO2.sFSMuO7JbrCgdV3C'
+  name: Pocket fabricator
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: pocket-fabricator
+    description: <p>Make one small, simple object per hour with a Nanotech test.</p>
+    era: lattice
+    enc: 1
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: 12000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: cell
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Netrunner
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: padRvjHkpbzLSfZY
+sort: 4000
+ownership:
+  default: 0
+flags: {}

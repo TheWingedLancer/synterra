@@ -1,0 +1,362 @@
+_id: nd16xutUj2Q2Grmh
+_key: '!actors!nd16xutUj2Q2Grmh'
+name: Knight
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 45
+      advances: 0
+    agi:
+      initial: 35
+      advances: 0
+    tou:
+      initial: 42
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 30
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 40
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 25
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: sword (1d10 + 2 Kinetic, AP 1), spear for the charge, a warhorse in barding (Chapter 4)</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: noble warrior
+  threat: veteran
+  xpBudget: 250
+  wants: honor, and the favor of their lord. A knight who gives their word keeps it, even to a Drifter.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: q6YNl61M5rTsY517
+  _key: '!actors.items!nd16xutUj2Q2Grmh.q6YNl61M5rTsY517'
+  name: Armor Drilled
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: armor-drilled
+    description: <p><strong>Prerequisite:</strong> TOU 30.</p><p>Reduce every skill penalty from worn armor by 10. Can be
+      taken twice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 30
+      group: ''
+    timesTaken: 2
+    maxTimes: 2
+    choice: ''
+  effects: []
+  flags: {}
+- _id: lUK3HW4kJLUnffKr
+  _key: '!actors.items!nd16xutUj2Q2Grmh.lUK3HW4kJLUnffKr'
+  name: Born Leader
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: born-leader
+    description: <p><strong>Prerequisite:</strong> PRE 40.</p><p>Once per fight, give an ally your Action so they can act
+      immediately.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: pre
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: HYNh3xGnrBxf0jFq
+  _key: '!actors.items!nd16xutUj2Q2Grmh.HYNh3xGnrBxf0jFq'
+  name: Hard to Kill
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: hard-to-kill
+    description: <p><strong>Prerequisite:</strong> TOU 40.</p><p>+5 Health. Roll Critical Wounds twice and take the lower.</p><p><em>Two
+      Facets at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: 17KELAq8VJlFitUv
+    _key: '!actors.items.effects!nd16xutUj2Q2Grmh.HYNh3xGnrBxf0jFq.17KELAq8VJlFitUv'
+    name: Hard to Kill
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.health
+        type: add
+        value: '5'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: db06TWGfGazbwpu9
+  _key: '!actors.items!nd16xutUj2Q2Grmh.db06TWGfGazbwpu9'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 0idCLMfz7oArJyuK
+  _key: '!actors.items!nd16xutUj2Q2Grmh.0idCLMfz7oArJyuK'
+  name: Riding
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: riding
+    description: <p>Riding, including mounted combat.</p>
+    category: general
+    era: iron
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 52c5IMoDYIMct8ja
+  _key: '!actors.items!nd16xutUj2Q2Grmh.52c5IMoDYIMct8ja'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: n7FZnEzQ3YgRe8qW
+  _key: '!actors.items!nd16xutUj2Q2Grmh.n7FZnEzQ3YgRe8qW'
+  name: Etiquette (Court)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: etiquette-court
+    description: <p>Titles, protocol, courtly intrigue.</p>
+    category: general
+    era: iron
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: gNglkA4jcMDSf0gh
+  _key: '!actors.items!nd16xutUj2Q2Grmh.gNglkA4jcMDSf0gh'
+  name: Leadership
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: leadership
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: sGDLXVcvzebKeszj
+  _key: '!actors.items!nd16xutUj2Q2Grmh.sGDLXVcvzebKeszj'
+  name: Athletics
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: athletics
+    description: ''
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: NMgoOxxgsnAzDwrX
+  _key: '!actors.items!nd16xutUj2Q2Grmh.NMgoOxxgsnAzDwrX'
+  name: Animal Handling
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: animal-handling
+    description: <p>Training, calming and driving animals.</p>
+    category: general
+    era: iron
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: wGpPc8kWgOKI7HU5
+  _key: '!actors.items!nd16xutUj2Q2Grmh.wGpPc8kWgOKI7HU5'
+  name: Plate
+  type: armor
+  img: icons/svg/shield.svg
+  system:
+    key: plate
+    description: <p>−20 Stealth, −10 Athletics.</p><p>Armor carried rather than worn counts double its Enc.</p>
+    era: iron
+    enc: 5
+    quantity: 1
+    price:
+      marks: 400
+      dollars: null
+      credits: null
+    restricted: false
+    carried: worn
+    containerId: null
+    power:
+      type: none
+      charge: null
+    class: heavy
+    coverage:
+    - all
+    values:
+      kinetic: 6
+      ballistic: 3
+      energy: 2
+    encUnpowered: null
+    skillPenalties:
+    - target: stealth
+      value: -20
+    - target: athletics
+      value: -10
+    requiresSkill: ''
+    barding: false
+  effects: []
+  flags: {}
+- _id: 0hWsVQ0VtlgKqnP8
+  _key: '!actors.items!nd16xutUj2Q2Grmh.0hWsVQ0VtlgKqnP8'
+  name: Sword
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: sword
+    description: <p>+10 to Parry.</p>
+    era: iron
+    enc: 2
+    quantity: 1
+    price:
+      marks: 25
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - parryBonus
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Knight
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 3700
+ownership:
+  default: 0
+flags: {}

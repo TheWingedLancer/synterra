@@ -1,0 +1,412 @@
+_id: H6RGt6KvxzRFdmd4
+_key: '!actors!H6RGt6KvxzRFdmd4'
+name: Court mage
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 20
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 30
+      advances: 0
+    per:
+      initial: 35
+      advances: 0
+    int:
+      initial: 40
+      advances: 0
+    wil:
+      initial: 40
+      advances: 0
+    pre:
+      initial: 35
+      advances: 0
+    res:
+      initial: 40
+      advances: 0
+  health:
+    value: 17
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: grimoire, dagger, fine robes</p><p>Strain Threshold 8.</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: scholar and advisor
+  threat: seasoned
+  xpBudget: 100
+  wants: to be indispensable to the throne. A court mage sees a Drifter as either a rival or a prize.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: tRZwc9rgBO6HtyGU
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.tRZwc9rgBO6HtyGU'
+  name: Eidetic Memory
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: eidetic-memory
+    description: <p><strong>Prerequisite:</strong> INT 40.</p><p>Recall anything you've seen with an INT test. Studying to
+      unlock a skill takes half the time.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: int
+      min: 40
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: qtZKamAVTdZrnCsV
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.qtZKamAVTdZrnCsV'
+  name: Mana Vessel
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: mana-vessel
+    description: '<p><strong>Prerequisite:</strong> RES 35; Elemental +15, Hermetic +15, Shamanic +15, Theurgy +15 or Runic
+      +15.</p><p>Your body holds a Mana Reserve, so you can cast limited spells on Null Earths. Choose Reservoir or Font (Chapter
+      9): type reservoir or font in this Facet''s Choice field. Can be taken twice to have both: add the Facet a second time
+      with the other choice.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story training
+      or practice.</em></p>'
+    prerequisites:
+    - type: attribute
+      key: res
+      min: 35
+      group: ''
+    - type: skill
+      key: elemental
+      min: 15
+      group: tradition
+    - type: skill
+      key: hermetic
+      min: 15
+      group: tradition
+    - type: skill
+      key: shamanic
+      min: 15
+      group: tradition
+    - type: skill
+      key: theurgy
+      min: 15
+      group: tradition
+    - type: skill
+      key: runic
+      min: 15
+      group: tradition
+    timesTaken: 1
+    maxTimes: 2
+    choice: reservoir
+  effects: []
+  flags: {}
+- _id: GKjDneYwHDPGOg4D
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.GKjDneYwHDPGOg4D'
+  name: Hermetic
+  type: skill
+  img: icons/svg/aura.svg
+  system:
+    key: hermetic
+    description: '<p>Magic Tradition. Style: Formulae, circles, true names. Chains: Warding, Illusion, Summoning, Transmutation.
+      Unlocked only on an Earth whose mana is Faint or better, from a teacher or a written source.</p>'
+    category: tradition
+    era: universal
+    attribute: res
+    starred: true
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: aR89ZekzDirqXbEd
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.aR89ZekzDirqXbEd'
+  name: Letters
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: letters
+    description: <p>Reading and writing. Literacy isn't assumed on Iron Earths.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: true
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: GgQ0zur2xn1wOHBH
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.GgQ0zur2xn1wOHBH'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 20
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: MGURI4aKApZVbZmk
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.MGURI4aKApZVbZmk'
+  name: Composure
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: composure
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: VkSX7XefZmvp9DGa
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.VkSX7XefZmvp9DGa'
+  name: Etiquette (Court)
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: etiquette-court
+    description: <p>Titles, protocol, courtly intrigue.</p>
+    category: general
+    era: iron
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: A1ixwC4ETKq8D2Ah
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.A1ixwC4ETKq8D2Ah'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: TQE98LVsZlSfyBfW
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.TQE98LVsZlSfyBfW'
+  name: Sense Magic
+  type: spell
+  img: icons/svg/book.svg
+  system:
+    key: sense-magic
+    description: <p>Sense spells, enchanted items and the local mana rating within 30 yards</p>
+    chain: Warding
+    tier: 1
+    difficulty: 20
+    strain: 1
+    usage: action
+    range: 30 yd
+    duration: ''
+    element: ''
+    attack:
+      mode: none
+      defense: dodge
+      damage: ''
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: ''
+      riderMinDos: 0
+    tradition: hermetic
+  effects: []
+  flags: {}
+- _id: TKGuFUK96Wl20PkX
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.TKGuFUK96Wl20PkX'
+  name: Minor Illusion
+  type: spell
+  img: icons/svg/book.svg
+  system:
+    key: minor-illusion
+    description: <p>A sound or a small image for 1 minute</p>
+    chain: Illusion
+    tier: 1
+    difficulty: 10
+    strain: 1
+    usage: action
+    range: ''
+    duration: ''
+    element: ''
+    attack:
+      mode: none
+      defense: dodge
+      damage: ''
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: ''
+      riderMinDos: 0
+    tradition: hermetic
+  effects: []
+  flags: {}
+- _id: JuC2UVVA4RbvDfmS
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.JuC2UVVA4RbvDfmS'
+  name: Glamour
+  type: spell
+  img: icons/svg/book.svg
+  system:
+    key: glamour
+    description: <p>Change your apparent face and voice for 1 hour</p>
+    chain: Illusion
+    tier: 2
+    difficulty: -10
+    strain: 2
+    usage: action
+    range: ''
+    duration: ''
+    element: ''
+    attack:
+      mode: none
+      defense: dodge
+      damage: ''
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: ''
+      riderMinDos: 0
+    tradition: hermetic
+  effects: []
+  flags: {}
+- _id: AUeXmPK703PhW8NP
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.AUeXmPK703PhW8NP'
+  name: Grimoire
+  type: gear
+  img: icons/svg/item-bag.svg
+  system:
+    key: grimoire
+    description: <p>Lets you study and unlock spells on an Earth with mana.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 5000
+      dollars: 20000
+      credits: 30000
+    restricted: false
+    carried: carried
+    containerId: null
+    power:
+      type: none
+      charge: null
+    uses:
+      value: null
+      max: null
+    toolFor:
+      skill: ''
+      penaltyWithout: 0
+    ammoKind: null
+    cellType: null
+  effects: []
+  flags: {}
+- _id: egHj3eELEBWFgjod
+  _key: '!actors.items!H6RGt6KvxzRFdmd4.egHj3eELEBWFgjod'
+  name: Dagger
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: dagger
+    description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 3
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - concealable
+    - thrown
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Court mage
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 1500
+ownership:
+  default: 0
+flags: {}

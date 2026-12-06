@@ -1,0 +1,16 @@
+<section class="tab {{tab.cssClass}}" data-tab="notes" data-group="primary">
+  {{#if isCreature}}
+    <h3>{{localize 'SYNTERRA.Sheet.Behavior'}}</h3>
+    {{formInput fields.behavior name="system.behavior" value=source.behavior enriched=enriched.behavior toggled=true disabled=(not editable)}}
+  {{else}}
+    <h3>{{localize 'SYNTERRA.Sheet.Wants'}}</h3>
+    <textarea name="system.wants" rows="3" {{disabled (not editable)}}>{{source.wants}}</textarea>
+    <label><input type="checkbox" name="system.frayed" {{checked source.frayed}} {{disabled (not editable)}} /> {{localize 'SYNTERRA.Sheet.Frayed'}}</label>
+  {{/if}}
+  <h3>{{localize 'SYNTERRA.Sheet.Notes'}}</h3>
+  {{formInput fields.notes name="system.notes" value=source.notes enriched=enriched.notes toggled=true disabled=(not editable)}}
+  {{#unless isCreature}}
+    <h3>{{localize 'SYNTERRA.Sheet.Biography'}}</h3>
+    {{formInput fields.biography name="system.biography" value=source.biography enriched=enriched.biography toggled=true disabled=(not editable)}}
+  {{/unless}}
+</section>

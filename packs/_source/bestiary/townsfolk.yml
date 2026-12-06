@@ -1,0 +1,314 @@
+_id: 67TW6zLomD8fzjga
+_key: '!actors!67TW6zLomD8fzjga'
+name: Townsfolk
+type: npc
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 35
+      advances: 0
+    agi:
+      initial: 30
+      advances: 0
+    tou:
+      initial: 40
+      advances: 0
+    per:
+      initial: 30
+      advances: 0
+    int:
+      initial: 25
+      advances: 0
+    wil:
+      initial: 30
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 25
+      advances: 0
+  health:
+    value: 23
+  strain:
+    value: 0
+  fatigue: 0
+  size: medium
+  bodyPlan: quadruped
+  notes: '<p>Gear: work clothes, a knife, a pitchfork or flail (as a spear or club)</p>'
+  movement:
+    fly: null
+    swim: null
+    climb: null
+    burrow: null
+  origin:
+    earth: ''
+    era: iron
+  money:
+    marks: 0
+    dollars: 0
+    credits: 0
+  manaReserve:
+    value: 0
+  biography: ''
+  role: farmer, laborer, or villager
+  threat: minor
+  xpBudget: 0
+  wants: to get the harvest in. Townsfolk are wary of strangers, and gossip about them travels faster than the Drifters can.
+  frayed: false
+  drift:
+    currentEarth: null
+    echoes: []
+    echoLocked: false
+    stranded: false
+items:
+- _id: ecnhbPTNpKLR2jNb
+  _key: '!actors.items!67TW6zLomD8fzjga.ecnhbPTNpKLR2jNb'
+  name: Iron Jaw
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: iron-jaw
+    description: <p><strong>Prerequisite:</strong> TOU 35.</p><p>Once per fight, ignore the Bloodied penalty and the Stunned
+      result of a Minor Critical Wound.</p><p><em>Two Facets at character creation; after that, 15 XP each plus some in-story
+      training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: tou
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects: []
+  flags: {}
+- _id: lHD5I4vJ9AAQcHro
+  _key: '!actors.items!67TW6zLomD8fzjga.lHD5I4vJ9AAQcHro'
+  name: Strong Back
+  type: facet
+  img: icons/svg/upgrade.svg
+  system:
+    key: strong-back
+    description: <p><strong>Prerequisite:</strong> STR 35.</p><p>Double your Carry Limit (Chapter 7).</p><p><em>Two Facets
+      at character creation; after that, 15 XP each plus some in-story training or practice.</em></p>
+    prerequisites:
+    - type: attribute
+      key: str
+      min: 35
+      group: ''
+    timesTaken: 1
+    maxTimes: 1
+    choice: ''
+  effects:
+  - _id: hBq71wGZwqcFubTe
+    _key: '!actors.items.effects!67TW6zLomD8fzjga.lHD5I4vJ9AAQcHro.hBq71wGZwqcFubTe'
+    name: Strong Back
+    img: icons/svg/upgrade.svg
+    type: base
+    system:
+      changes:
+      - key: system.bonuses.carryMultiplier
+        type: add
+        value: '1'
+    disabled: false
+    transfer: true
+    description: ''
+    origin: null
+    statuses: []
+    flags: {}
+  flags: {}
+- _id: ViM5CWXRRKKMMlhs
+  _key: '!actors.items!67TW6zLomD8fzjga.ViM5CWXRRKKMMlhs'
+  name: Husbandry
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: husbandry
+    description: <p>Farming, herding, weather signs.</p>
+    category: general
+    era: iron
+    attribute: int
+    starred: false
+    specialty: ''
+    training: 25
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 9PYijSWXCHorLgM9
+  _key: '!actors.items!67TW6zLomD8fzjga.9PYijSWXCHorLgM9'
+  name: Animal Handling
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: animal-handling
+    description: <p>Training, calming and driving animals.</p>
+    category: general
+    era: iron
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 15
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: kDzuaPQIffeODZJY
+  _key: '!actors.items!67TW6zLomD8fzjga.kDzuaPQIffeODZJY'
+  name: Endurance
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: endurance
+    description: ''
+    category: general
+    era: universal
+    attribute: tou
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ppTsq2PeuA1K6ToU
+  _key: '!actors.items!67TW6zLomD8fzjga.ppTsq2PeuA1K6ToU'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: qNC5H89Zc4eFIcnp
+  _key: '!actors.items!67TW6zLomD8fzjga.qNC5H89Zc4eFIcnp'
+  name: Melee
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: melee
+    description: <p>Choose a specialty when you train it.</p>
+    category: general
+    era: universal
+    attribute: str
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: cKEGuG5RuCJwVIro
+  _key: '!actors.items!67TW6zLomD8fzjga.cKEGuG5RuCJwVIro'
+  name: Dagger
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: dagger
+    description: <p>Concealable. Can be thrown (5 / 10 yd) with Thrown Weapons.</p>
+    era: iron
+    enc: 1
+    quantity: 1
+    price:
+      marks: 3
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d6
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties:
+    - concealable
+    - thrown
+  effects: []
+  flags: {}
+- _id: 2jZhoJhxLZxUWlQF
+  _key: '!actors.items!67TW6zLomD8fzjga.2jZhoJhxLZxUWlQF'
+  name: Spear
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: spear
+    description: <p>Reach 2 yd. +10 against charges.</p>
+    era: iron
+    enc: 3
+    quantity: 1
+    price:
+      marks: 5
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: melee
+    damage: 1d10
+    damageType: kinetic
+    ap: 1
+    range:
+      short: null
+      long: null
+    reach: 2
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Townsfolk
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: vaN70rAnpmolPEmi
+sort: 6800
+ownership:
+  default: 0
+flags: {}

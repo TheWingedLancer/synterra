@@ -1,0 +1,215 @@
+_id: 28UGjnUfsqDXOQ7d
+_key: '!actors!28UGjnUfsqDXOQ7d'
+name: Combat drone
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 10
+      advances: 0
+    agi:
+      initial: 60
+      advances: 0
+    tou:
+      initial: 28
+      advances: 0
+    per:
+      initial: 55
+      advances: 0
+    int:
+      initial: 20
+      advances: 0
+    wil:
+      initial: null
+      advances: 0
+    pre:
+      initial: null
+      advances: 0
+    res:
+      initial: null
+      advances: 0
+  health:
+    value: 15
+  strain:
+    value: 0
+  fatigue: 0
+  size: small
+  bodyPlan: machine
+  notes: '<p>Size: Small (1 square, 2 can share)</p><p>Armor: Plating (Kinetic 4, Ballistic 4, Energy 4)</p><p>Attacks: Laser,
+    3d6 Energy, AP 4, range 30 / 100 yards</p><p>Security: −20</p>'
+  kind: armed drone
+  threat: seasoned
+  behavior: <p>combat drones fly in groups of three to six, under a single operator or a shared program. They focus fire on
+    one target at a time.</p>
+  movement:
+    mode: fixed
+    walk: 0
+    fly: 36
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 4
+    ballistic: 4
+    energy: 4
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: 7jNDG8sumDz9Zky9
+  _key: '!actors.items!28UGjnUfsqDXOQ7d.7jNDG8sumDz9Zky9'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: ovaeF9h9HOLfLvW9
+  _key: '!actors.items!28UGjnUfsqDXOQ7d.ovaeF9h9HOLfLvW9'
+  name: Machine
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: machine
+    description: <p>Immune to Psychic damage and mind-affecting spells and powers. No magic or psionics. Immune to Composure
+      tests, Fatigue, disease, poison, Bleeding and Breathless. Repaired, not healed. Uses machine Critical Wound effects
+      (Bestiary, Chapter 1).</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: FedyhzLqUXSqdEOw
+  _key: '!actors.items!28UGjnUfsqDXOQ7d.FedyhzLqUXSqdEOw'
+  name: Energy Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: energy-weapons
+    description: <p>Lasers, plasma, particle beams.</p>
+    category: general
+    era: lattice
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: hPMb8EFGk6Naj60m
+  _key: '!actors.items!28UGjnUfsqDXOQ7d.hPMb8EFGk6Naj60m'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: BLlNbVmgYdeKmKvL
+  _key: '!actors.items!28UGjnUfsqDXOQ7d.BLlNbVmgYdeKmKvL'
+  name: Dodge
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: dodge
+    description: ''
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: apwF5QsPMWy3qchm
+  _key: '!actors.items!28UGjnUfsqDXOQ7d.apwF5QsPMWy3qchm'
+  name: Laser
+  type: weapon
+  img: icons/svg/target.svg
+  system:
+    key: laser
+    description: <p>Laser, 3d6 Energy, AP 4, range 30 / 100 yards</p>
+    era: lattice
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: energy-weapons
+    damage: 3d6
+    damageType: energy
+    ap: 4
+    range:
+      short: 30
+      long: 100
+    reach: 1
+    hands: 1
+    natural: false
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: WLYFWTDKGCWsD1N9
+  _key: '!actors.effects!28UGjnUfsqDXOQ7d.WLYFWTDKGCWsD1N9'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.dodge
+      type: add
+      value: '-10'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Combat drone
+  width: 1
+  height: 1
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: A4UxlnhZ3C6tBXa7
+sort: 1200
+ownership:
+  default: 0
+flags: {}

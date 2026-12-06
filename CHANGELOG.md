@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.8.0 (2026-12-05)
+
+### Added
+
+- NPC and creature sheet: a compact stat block with Stat block, Gear and Notes tabs. Click an attribute, skill,
+  attack, spell or power to roll it. Creatures edit natural armor, listed Move and Fly, Swim, Climb and Burrow
+  speeds, and show their traits; NPCs show role, Era, Threat, XP and Wants.
+- Vehicle sheet: Structure, Speed and Handling (with damage applied), Era, Size, power, crew and critical hits.
+  Drag a character or NPC onto it to put them aboard; the first one drives, and the Drive button rolls the
+  driver's vehicle skill with Handling.
+- Bestiary compendium: all 79 stat blocks from the Bestiary (35 people and 44 creatures), in chapter folders with
+  People and Machines split by Era. Each comes with its skills, Facets, traits, attacks, weapons, armor, implants,
+  spells and powers, built from the other compendiums, and its stat block's notes, gear, special abilities and
+  behavior.
+- Creature traits are items with their Bestiary rules text.
+
+### Changed
+
+- The character sheet now shares a base class with the NPC sheet. Nothing changes on the character sheet itself.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.7 (2026-12-05)
 
 ### Fixed

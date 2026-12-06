@@ -1,0 +1,195 @@
+_id: igjddJNoy33O0txf
+_key: '!actors!igjddJNoy33O0txf'
+name: Sand leviathan
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 250
+      advances: 0
+    agi:
+      initial: 20
+      advances: 0
+    tou:
+      initial: 200
+      advances: 0
+    per:
+      initial: 40
+      advances: 0
+    int:
+      initial: 5
+      advances: 0
+    wil:
+      initial: 60
+      advances: 0
+    pre:
+      initial: 30
+      advances: 0
+    res:
+      initial: 20
+      advances: 0
+  health:
+    value: 125
+  strain:
+    value: 0
+  fatigue: 0
+  size: colossal
+  bodyPlan: serpentine
+  notes: '<p>Size: Colossal (5 × 5 squares or more, reach 4)</p><p>On some Earths, the world itself is the enemy. These creatures
+    fit the Twist "the planet is actively hostile," and Earths where the oceans are gone or the tides are deadly.</p><p>Skills:
+    Awareness 70 (tremor sense).</p><p>Armor: Plated hide (Kinetic 8, Ballistic 6, Energy 4)</p><p>Attacks: Maw, 3d10 + 23
+    Kinetic, AP 4. Trample</p><p><strong>Special abilities</strong></p><p>Swallow: when its maw hits a Large or smaller target
+    with 2+ net DoS, it swallows them. They''re Restrained and Breathless, and take 2d10 acid damage each round, ignoring
+    armor. They escape by dealing 20 damage from inside, which ignores its armor.</p><p>Tremor sense: it feels anything moving
+    on the sand within a mile. Anyone who stands completely still gives it −40 to notice them.</p>'
+  kind: burrowing giant of a dry Earth
+  threat: legendary
+  behavior: <p>it rises beneath whatever moves, swallows it, and sinks again.</p>
+  movement:
+    mode: fixed
+    walk: 15
+    fly: null
+    swim: null
+    climb: null
+    burrow: 30
+  natural:
+    kinetic: 8
+    ballistic: 6
+    energy: 4
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: XReKjKAxKQxKnx5b
+  _key: '!actors.items!igjddJNoy33O0txf.XReKjKAxKQxKnx5b'
+  name: Eyeless
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: eyeless
+    description: <p>Senses the world without eyes. Immune to Blinded, darkness and illusions that rely on sight</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: 3h7wGRhoThi4hfQF
+  _key: '!actors.items!igjddJNoy33O0txf.3h7wGRhoThi4hfQF'
+  name: Fearsome
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: fearsome
+    description: <p>Seeing it for the first time needs a Composure test at the listed penalty. A failure costs the next Action</p>
+    value: -30
+    detail: ''
+  effects: []
+  flags: {}
+- _id: iuXOnNw1qB9HJqqU
+  _key: '!actors.items!igjddJNoy33O0txf.iuXOnNw1qB9HJqqU'
+  name: Mindless
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: mindless
+    description: <p>Immune to Composure tests, and to spells and powers that target a mind. It can't be persuaded or deceived</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: tBgJRRftdEZHFfUT
+  _key: '!actors.items!igjddJNoy33O0txf.tBgJRRftdEZHFfUT'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: Od7pYHL8xWXT1MwN
+  _key: '!actors.items!igjddJNoy33O0txf.Od7pYHL8xWXT1MwN'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 30
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: AfwBf2gn2Fx1nh5F
+  _key: '!actors.items!igjddJNoy33O0txf.AfwBf2gn2Fx1nh5F'
+  name: Maw
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: maw
+    description: <p>Maw, 3d10 + 23 Kinetic, AP 4. Trample</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 3d10
+    damageType: kinetic
+    ap: 4
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects: []
+prototypeToken:
+  name: Sand leviathan
+  width: 5
+  height: 5
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 5000
+ownership:
+  default: 0
+flags: {}

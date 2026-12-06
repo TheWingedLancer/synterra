@@ -1,0 +1,535 @@
+_id: 3yawmSzVwacj8Q9y
+_key: '!actors!3yawmSzVwacj8Q9y'
+name: Dragon
+type: creature
+img: icons/svg/mystery-man.svg
+system:
+  attributes:
+    str:
+      initial: 180
+      advances: 0
+    agi:
+      initial: 40
+      advances: 0
+    tou:
+      initial: 160
+      advances: 0
+    per:
+      initial: 70
+      advances: 0
+    int:
+      initial: 60
+      advances: 0
+    wil:
+      initial: 80
+      advances: 0
+    pre:
+      initial: 80
+      advances: 0
+    res:
+      initial: 90
+      advances: 0
+  health:
+    value: 98
+  strain:
+    value: 0
+  fatigue: 0
+  size: colossal
+  bodyPlan: winged
+  notes: '<p>Size: Colossal (5 × 5 squares, reach 4)</p><p>These live on Earths where mana is Rich or Wild. Many of them are
+    Mana-bound, so a Null Earth is the one place a Drifter is safe from them.</p><p>Armor: Dragon scale (Kinetic 8, Ballistic
+    6, Energy 6)</p><p>Attacks: Bite, 2d10 + 16 Kinetic, AP 4 (Latch with 2+ net DoS); Claws (two), 1d10 + 16 Kinetic, AP
+    2; Tail, 1d10 + 16 Kinetic, reach 5 (target falls Prone with 2+ net DoS). Trample</p><p><strong>Special abilities</strong></p><p>Fury
+    of claw and fang: a dragon can make up to four attacks in one turn, using each claw, its bite and its tail once each.
+    The first two attacks have no penalty, the third is at −10, and the fourth at −20.</p><p>Swallow: on its turn, a dragon
+    that has Latched onto a Medium or smaller target with its bite can swallow them whole, instead of making its bite attack.
+    The target gets one chance to tear free first: an Athletics, Dodge or Martial Arts test at −30. If a companion hit the
+    dragon''s head for 15 or more damage since its last turn, the test is at +0 instead.</p><p>Swallowed: the target is Restrained
+    and Breathless, and takes 2d10 Energy damage each round from the fire in the dragon''s belly, ignoring armor. They can
+    attack only with a weapon of Enc 1 or less.</p><p>Escaping: dealing 25 damage from inside (the dragon''s armor doesn''t
+    apply) cuts them free. Dealing 25 or more damage to the dragon in a single round from outside, or Stunning it, makes it
+    cough them up, Prone, at its feet.</p><p>If the dragon dies, a swallowed creature crawls out in 1d3 rounds.</p><p>Fire
+    breath: a 20-yard cone of fire, 6d10 Energy. Everyone in it tests Dodge to take half, and is Burning. It recovers its
+    breath in 1d3 rounds.</p><p>Magic-born: on an Earth with Faint mana it can''t breathe fire or fly; on a Null Earth it
+    also can''t cast spells.</p>'
+  kind: ancient wyrm
+  threat: legendary
+  behavior: <p>a dragon would rather talk than fight, because talking is how it learns things. It's proud, curious and greedy,
+    and it remembers every insult. Strangers from another world are the most interesting thing it has seen in a century.</p>
+  movement:
+    mode: fixed
+    walk: 24
+    fly: 72
+    swim: null
+    climb: null
+    burrow: null
+  natural:
+    kinetic: 8
+    ballistic: 6
+    energy: 6
+  mount:
+    speed: null
+    handling: null
+items:
+- _id: qqtEmFrTt6KJheyH
+  _key: '!actors.items!3yawmSzVwacj8Q9y.qqtEmFrTt6KJheyH'
+  name: Dark Sight
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: dark-sight
+    description: <p>No darkness penalties</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: v5IctPWsnvCdUcgG
+  _key: '!actors.items!3yawmSzVwacj8Q9y.v5IctPWsnvCdUcgG'
+  name: Fearsome
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: fearsome
+    description: <p>Seeing it for the first time needs a Composure test at the listed penalty. A failure costs the next Action</p>
+    value: -30
+    detail: ''
+  effects: []
+  flags: {}
+- _id: Bjk3vAwPax95muPV
+  _key: '!actors.items!3yawmSzVwacj8Q9y.Bjk3vAwPax95muPV'
+  name: Flyer
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: flyer
+    description: <p>Has a Fly speed. A Flyer that's Stunned or Down falls</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: Wh4YThE7zJlYZXIG
+  _key: '!actors.items!3yawmSzVwacj8Q9y.Wh4YThE7zJlYZXIG'
+  name: Keen Senses
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: keen-senses
+    description: <p>+20 to Awareness and Tracking that use that sense</p>
+    value: null
+    detail: smell
+  effects: []
+  flags: {}
+- _id: PpA8B0saeStCPXg9
+  _key: '!actors.items!3yawmSzVwacj8Q9y.PpA8B0saeStCPXg9'
+  name: Latch
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: latch
+    description: '<p>When its bite hits with 2+ net DoS, it can hold on instead of taking the extra damage. The target is
+      Restrained and can''t move away. Holding on takes the creature''s Action each turn, and it can''t bite anyone else.
+      The target breaks free with their Action: an opposed Athletics, Unarmed or Martial Arts test against the creature''s
+      Natural Weapons, with Size modifiers</p>'
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: XQDaQ26bIAlyfIUJ
+  _key: '!actors.items!3yawmSzVwacj8Q9y.XQDaQ26bIAlyfIUJ'
+  name: Sapient
+  type: trait
+  img: icons/svg/aura.svg
+  system:
+    key: sapient
+    description: <p>Thinks and reasons like a person. No limit on INT. Can learn skills, use gear, wear armor and take Facets</p>
+    value: null
+    detail: ''
+  effects: []
+  flags: {}
+- _id: 4qM2eymScuW5ytuh
+  _key: '!actors.items!3yawmSzVwacj8Q9y.4qM2eymScuW5ytuh'
+  name: Awareness
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: awareness
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 10
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: jMbQaWQFZ5sfV3Kg
+  _key: '!actors.items!3yawmSzVwacj8Q9y.jMbQaWQFZ5sfV3Kg'
+  name: Intimidate
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: intimidate
+    description: ''
+    category: general
+    era: universal
+    attribute: wil
+    starred: false
+    specialty: ''
+    training: 5
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 84t0aTmfPbkNPBPi
+  _key: '!actors.items!3yawmSzVwacj8Q9y.84t0aTmfPbkNPBPi'
+  name: Natural Weapons
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: natural-weapons
+    description: <p>Claws, bites, horns, stingers, tails, spines and sprays. Creatures attack with it; Damage Bonus applies
+      to every melee natural weapon (Bestiary, Chapter 1).</p>
+    category: general
+    era: universal
+    attribute: agi
+    starred: false
+    specialty: ''
+    training: 35
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: ry8shvyDPKBoXEdk
+  _key: '!actors.items!3yawmSzVwacj8Q9y.ry8shvyDPKBoXEdk'
+  name: Insight
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: insight
+    description: ''
+    category: general
+    era: universal
+    attribute: per
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: aWz7afPmQ1ZlhdOw
+  _key: '!actors.items!3yawmSzVwacj8Q9y.aWz7afPmQ1ZlhdOw'
+  name: Persuade
+  type: skill
+  img: icons/svg/book.svg
+  system:
+    key: persuade
+    description: ''
+    category: general
+    era: universal
+    attribute: pre
+    starred: false
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: M82lcBGbrxuUMWtg
+  _key: '!actors.items!3yawmSzVwacj8Q9y.M82lcBGbrxuUMWtg'
+  name: Elemental
+  type: skill
+  img: icons/svg/aura.svg
+  system:
+    key: elemental
+    description: '<p>Magic Tradition. Style: Will imposed on matter. Chains: Earth, Air, Fire, Water. Unlocked only on an
+      Earth whose mana is Faint or better, from a teacher or a written source.</p>'
+    category: tradition
+    era: universal
+    attribute: res
+    starred: true
+    specialty: ''
+    training: 0
+    adaptedSessions: 0
+    learningTick: false
+  effects: []
+  flags: {}
+- _id: 1aVmuQDj9Qvul3F4
+  _key: '!actors.items!3yawmSzVwacj8Q9y.1aVmuQDj9Qvul3F4'
+  name: Kindle
+  type: spell
+  img: icons/svg/book.svg
+  system:
+    key: kindle
+    description: <p>Light a fire or warm a room for a night</p>
+    chain: Fire
+    tier: 1
+    difficulty: 20
+    strain: 1
+    usage: action
+    range: ''
+    duration: ''
+    element: fire
+    attack:
+      mode: none
+      defense: dodge
+      damage: ''
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: ''
+      riderMinDos: 0
+    tradition: elemental
+  effects: []
+  flags: {}
+- _id: 0HIO4QrqM5RKQ3Oh
+  _key: '!actors.items!3yawmSzVwacj8Q9y.0HIO4QrqM5RKQ3Oh'
+  name: Firebolt
+  type: spell
+  img: icons/svg/lightning.svg
+  system:
+    key: firebolt
+    description: <p>2d8 Energy damage at up to 30 yards. On 2+ net DoS, the target is Burning</p>
+    chain: Fire
+    tier: 2
+    difficulty: 0
+    strain: 2
+    usage: action
+    range: 30 yd
+    duration: ''
+    element: fire
+    attack:
+      mode: single
+      defense: dodge
+      damage: 2d8
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: Burning
+      riderMinDos: 2
+    tradition: elemental
+  effects: []
+  flags: {}
+- _id: loShqkDKE6k7Cgj1
+  _key: '!actors.items!3yawmSzVwacj8Q9y.loShqkDKE6k7Cgj1'
+  name: Wall of Flame
+  type: spell
+  img: icons/svg/book.svg
+  system:
+    key: wall-of-flame
+    description: <p>A 10-yard wall of fire for 1 minute. Crossing it deals 2d6 Energy and sets you Burning</p>
+    chain: Fire
+    tier: 3
+    difficulty: -10
+    strain: 3
+    usage: action
+    range: ''
+    duration: ''
+    element: fire
+    attack:
+      mode: none
+      defense: dodge
+      damage: ''
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: ''
+      riderMinDos: 0
+    tradition: elemental
+  effects: []
+  flags: {}
+- _id: ig5HlfcanJE1odhj
+  _key: '!actors.items!3yawmSzVwacj8Q9y.ig5HlfcanJE1odhj'
+  name: Inferno
+  type: spell
+  img: icons/svg/explosion.svg
+  system:
+    key: inferno
+    description: <p>10-yard radius burst, 3d10 Energy. Everyone caught is Burning, and everything flammable ignites</p>
+    chain: Fire
+    tier: 4
+    difficulty: -30
+    strain: 5
+    usage: action
+    range: ''
+    duration: ''
+    element: fire
+    attack:
+      mode: area
+      defense: dodge
+      damage: 3d10
+      damageType: energy
+      ap: 0
+      armorFactor: 1
+      rider: Burning
+      riderMinDos: 0
+    tradition: elemental
+  effects: []
+  flags: {}
+- _id: 1yVozIzhNRe1BMYe
+  _key: '!actors.items!3yawmSzVwacj8Q9y.1yVozIzhNRe1BMYe'
+  name: Bite
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: bite
+    description: <p>Bite, 2d10 + 16 Kinetic, AP 4 (Latch with 2+ net DoS)</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 2d10
+    damageType: kinetic
+    ap: 4
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: gp606Tjyg1BmuZzs
+  _key: '!actors.items!3yawmSzVwacj8Q9y.gp606Tjyg1BmuZzs'
+  name: Claws
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: claws
+    description: <p>Claws (two), 1d10 + 16 Kinetic, AP 2</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: kinetic
+    ap: 2
+    range:
+      short: null
+      long: null
+    reach: 1
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+- _id: Ogx7zQAFG4gboDJI
+  _key: '!actors.items!3yawmSzVwacj8Q9y.Ogx7zQAFG4gboDJI'
+  name: Tail
+  type: weapon
+  img: icons/svg/sword.svg
+  system:
+    key: tail
+    description: <p>Tail, 1d10 + 16 Kinetic, reach 5 (target falls Prone with 2+ net DoS). Trample</p>
+    era: any
+    enc: 0
+    quantity: 1
+    price:
+      marks: null
+      dollars: null
+      credits: null
+    restricted: false
+    carried: equipped
+    containerId: null
+    power:
+      type: none
+      charge: null
+    skill: natural-weapons
+    damage: 1d10
+    damageType: kinetic
+    ap: 0
+    range:
+      short: null
+      long: null
+    reach: 5
+    hands: 1
+    natural: true
+    ammo:
+      kind: null
+      itemId: null
+      capacity: 0
+      loaded: 0
+      perShot: 1
+      reloadActions: 0
+    loadedCell: null
+    resistPenalty: 0
+    properties: []
+  effects: []
+  flags: {}
+effects:
+- _id: tkdxuM3hsqJXNfPD
+  _key: '!actors.effects!3yawmSzVwacj8Q9y.tkdxuM3hsqJXNfPD'
+  name: Stat block skill ratings
+  img: icons/svg/downgrade.svg
+  type: base
+  system:
+    changes:
+    - key: system.bonuses.skills.elemental
+      type: add
+      value: '-20'
+    - key: system.bonuses.skills.persuade
+      type: add
+      value: '-10'
+  disabled: false
+  transfer: false
+  description: <p>Some of this stat block's skill ratings are lower than the attribute they use. This effect brings them to
+    the Bestiary's numbers.</p>
+  origin: null
+  statuses: []
+  flags: {}
+prototypeToken:
+  name: Dragon
+  width: 5
+  height: 5
+  disposition: -1
+  actorLink: false
+  displayName: 20
+  displayBars: 20
+  bar1:
+    attribute: health
+folder: WNElkn1hdtfjYZQH
+sort: 2400
+ownership:
+  default: 0
+flags: {}
