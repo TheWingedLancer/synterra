@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.6 (2026-12-05)
+
+### Fixed
+
+- Synterra blue: checkbox ticks fill their box. The tick is now sized as a share of the box, and the theme's
+  checkbox rules take priority over Foundry's own checkbox size and icon.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.5 (2026-12-05)
 
 ### Fixed

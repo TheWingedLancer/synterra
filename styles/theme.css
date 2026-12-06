@@ -227,19 +227,23 @@ body.synterra-ui .synterra {
 }
 
 /* Checkboxes and radio buttons: drawn here as a plain box with a crisp silver border and a CSS tick, in place of
- * Foundry's icon, so they line up and stay sharp against the blue. */
+ * Foundry's icon, so they line up and stay sharp against the blue. The tick is sized as a share of the box, and the
+ * key rules are !important so Foundry's own checkbox sizing and icon can't shrink or replace them. */
 body.synterra-ui input[type='checkbox'],
 body.synterra-ui input[type='radio'] {
-  appearance: none;
+  appearance: none !important;
   position: relative;
   flex: none;
-  width: 18px;
-  height: 18px;
+  box-sizing: border-box !important;
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px;
   margin: 0 4px;
   padding: 0;
-  border: 1px solid var(--synterra-silver-400);
+  border: 1px solid var(--synterra-silver-400) !important;
   border-radius: 3px;
-  background: var(--synterra-blue-input);
+  background: var(--synterra-blue-input) !important;
+  font-size: 0 !important;
   cursor: pointer;
   vertical-align: middle;
 }
@@ -250,43 +254,47 @@ body.synterra-ui input[type='radio'] {
 
 body.synterra-ui input[type='checkbox']::before,
 body.synterra-ui input[type='radio']::before {
-  display: none;
+  display: none !important;
 }
 
 body.synterra-ui input[type='checkbox']::after,
 body.synterra-ui input[type='radio']::after {
-  content: none;
+  content: none !important;
 }
 
 body.synterra-ui input[type='checkbox']:checked,
 body.synterra-ui input[type='radio']:checked {
-  border-color: var(--synterra-silver-200);
-  background: var(--synterra-blue-500);
+  border-color: var(--synterra-silver-200) !important;
+  background: var(--synterra-blue-500) !important;
 }
 
 body.synterra-ui input[type='checkbox']:checked::after {
-  content: '';
-  position: absolute;
-  left: 5px;
-  top: 1px;
-  width: 4px;
-  height: 9px;
+  content: '' !important;
+  display: block !important;
+  position: absolute !important;
+  left: 33%;
+  top: 4%;
+  width: 36%;
+  height: 70%;
+  box-sizing: border-box;
   border: solid var(--synterra-silver-100);
-  border-width: 0 2px 2px 0;
+  border-width: 0 2.5px 2.5px 0;
+  background: none;
   transform: rotate(45deg);
 }
 
 body.synterra-ui input[type='radio']:checked::after {
-  content: '';
-  position: absolute;
-  inset: 4px;
+  content: '' !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 25%;
   border-radius: 50%;
   background: var(--synterra-silver-100);
 }
 
 body.synterra-ui input[type='checkbox']:hover:not(:disabled),
 body.synterra-ui input[type='radio']:hover:not(:disabled) {
-  border-color: var(--synterra-silver-200);
+  border-color: var(--synterra-silver-200) !important;
 }
 
 body.synterra-ui input[type='checkbox']:focus-visible,
