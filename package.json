@@ -1,6 +1,6 @@
 {
   "name": "synterra",
-  "version": "0.7.6",
+  "version": "0.7.7",
   "description": "FoundryVTT system for Synterra: Drifters of the Infinite Earths",
   "type": "module",
   "private": true,

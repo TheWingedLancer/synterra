@@ -268,19 +268,11 @@ body.synterra-ui input[type='radio']:checked {
   background: var(--synterra-blue-500) !important;
 }
 
-body.synterra-ui input[type='checkbox']:checked::after {
-  content: '' !important;
-  display: block !important;
-  position: absolute !important;
-  left: 33%;
-  top: 4%;
-  width: 36%;
-  height: 70%;
-  box-sizing: border-box;
-  border: solid var(--synterra-silver-100);
-  border-width: 0 2.5px 2.5px 0;
-  background: none;
-  transform: rotate(45deg);
+/* The tick is a small vector image, so it stays bold, centered and sharp at any size, zoom or screen scale. */
+body.synterra-ui input[type='checkbox']:checked {
+  background: var(--synterra-blue-500)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpolyline points='3.2,8.4 6.6,11.6 12.8,4.6' fill='none' stroke='%23eef1f5' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat !important;
 }
 
 body.synterra-ui input[type='radio']:checked::after {

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.7 (2026-12-05)
+
+### Fixed
+
+- Synterra blue: the checkbox tick is a small vector image, so it stays bold, centered and sharp at any screen
+  scale.
+
+### Schema
+
+- No change (schema version 1).
+
 ## 0.7.6 (2026-12-05)
 
 ### Fixed
